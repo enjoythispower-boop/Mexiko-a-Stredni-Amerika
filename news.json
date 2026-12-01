@@ -1,19 +1,141 @@
 {
- "updated": "2026-11-30T16:42:14+00:00",
+ "updated": "2026-12-01T23:37:09+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Balaceras y bloqueos en Nayarit: activan operativo de seguridad en zona sur",
+   "summary": "Zpráva z médií (španělsky, zdroj Expansión Política). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFFqQVRRVEZIakRfdjFTaHo3MkpPQUNYR2FFWHd6UVp0NDJLckhBR1JHVDdvNHBrOWlRT1YyXy1IT1VucEs5ak5DMGtjNnRHMFZmT3VEMms3VU43cWxuWTVBcjZnbnpMR3NVSTdSODNvbUxBVVpOZmVaX2NiRm40dVJtZlI0UjJhN1ZTd0NqVUZ4Q01Ca293czc5a1pZN0c0Y05jYUlIeVTSAbYBQVVfeXFMUDBBVzU5a3FjX3lJZ01EWlBfMkxyZkxaZkN4Y0tzVUlHc0tEb1NKOFc2TTFNNmdYeV9HQXFoUVBuaHhBS2ZUdFdldWZVdHg4aUVuLTR3Q1g0SFc5bVdqUmNJTzNXRm4tcXRneUZ4b2h3M1ktM3EwVEw3SWdVeGZCZXV2d3FBWWVVNGE5N2JENXN1UHRyNjhfbTdGcWtnZXI1VnVYejhmNHVkaWRyT010RURNeTF2T1E?oc=5",
+   "source": "Expansión Política",
+   "type": "news",
+   "expires": "2026-12-06"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Reportan bloqueos y quema de vehículos al sur de Nayarit y la carretera Tepic-Guadalajara",
+   "summary": "Zpráva z médií (španělsky, zdroj El Informador). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWNyeW9Oc2htRG5jM2o5ejltUFVjY0pOQUNwV0Q5UUUzUmR2TTd3TWQ4dTFWTldna29PSHhCakhxOEpDTFV3aTZYLXh4WHVLb0NDOXZteVozMWxVbFdobFlxWVpSajhweWU0SVVwdDFMRjdmWmt4WFhxTVpVRWtLQmthSFQyUTRDWUR5bUYyb00tM2FRV0g4ODgtalhCRWU5QURyU2Q2WXBWRW9KNkctM2NaOEZwWWY0WDBBdTJLbm9tQmhDRjhrRGhVaDctbzRZalFzQjhZcHpmZ9IB3wFBVV95cUxQMFZSY2lnSkFPME5VSUNWNHBsSF9Nbnc0by1YS3V6dm84WG0wTWRFUnVjUnBWOEFXOVk4dzVVZDhnVnlRcTk5dXVDZ0lPM1NFMFg2ekd5Vi1EeVhWQ0dtUkpYaUdYcVVSbVpzOXZ1VW5fUmdRSGxZWGFQTFpLY2p4MU1Yd2VIck1TT1JvZ0Q5Y2lkMEs0Uy0zdUNmZi1wa29yZU8zczg5QlVJM3hMTEtUN2lLQ3BJbkVDSTBJRF9GRXliSkV5cGZHTFA4cDR6TlVZN3hwUzVlRmNfa3NuSWlV?oc=5",
+   "source": "El Informador",
+   "type": "news",
+   "expires": "2026-12-06"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueo en la México-Pachuca Hoy: ¿Por Qué Está Afectado el Tráfico en la Carretera Hacia CDMX?",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjVrNW56V3daMlE1RFJjTVg4eFVNUmVsN1hnT0N2Mzd1MnJVNE5BVmNfczF5VDc1eWY4bk8yaDg2NHV2UmV4VEdRbWEzdnRUV0VDZWE2Vm91RlJkZld5SllrbWRId0JtXzFTT1laVHN3Z3FSaS1LVlpub3JJemRBazdRNVNzQW80TDhlLTZSN2VQWjVkTkZvOHBvTmtMdmQ1Rm1HTjc4dFhOMzB0M0R2OUxVeGZyelk?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2026-12-06"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Costa Rica cumple 78 años sin Ejército, entre celebración y protestas",
+   "summary": "Zpráva z médií (španělsky, zdroj ABC). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVAxai1WUGFESmpGS3czeGNJVDBRSEhtWjJWN3daTEVoQ3JWUWhCNEhfbEhtaE1LMWpCY2V1YV9zclhBZmhaZ0NJeUYtR1FqdDVsaHRHVUc0Nl9zRmN6Wm13cGZZY2VaQTV0UVNEWWZQSFBOazdKeDN1VFBfOEpZcGpleFoyYmM4MVhiUnpCNmxwQTd0YmFaNTRtdmFwOUJqWEdfRkZFb9IBrAFBVV95cUxQMkhBempEUVFtc0w1bHRRSl9QV0ZUdm1FSzRKeTZ4THU2MDdoRWtIT3lhMUVWTlM5RjU5bklVWW5qUWxFMkplUkxPV3lKZzJHVW5SenN5VFdDaWlVLUFwV0lDekgxUV9oc1FuRlREU2ZIdlo5WXIyYU94Nml4OEtFWkZhdmdtaTdGN2NxeXlkc29wZ2FPUHlZTHZEVXVaUVpUWk8tZXdrNVVidTlF?oc=5",
+   "source": "ABC",
+   "type": "news",
+   "expires": "2026-12-06"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Marcha y Plantón por el Hartazgo marcaron jornada de protestas este martes San José",
+   "summary": "Zpráva z médií (španělsky, zdroj Radio Monumental). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTnVUYmUxaUJxNGFXcTItWVNfMmNqQ1BSSnY1dVFkRGJnM2xnNDdDWEJLNzBoLUNOcm9KanFENHZNMHBZNjVoNWxldmdlSDVFQ0YzUnRWSHdOZXljdGZwTVl5MXFUU1RrWmhXTlNROWZFV0VHN1NvS205VFVSQ0o5eDktRmhwODRoSW9OeGc1MW1oWWFNLW1CWHljaVdtYkhFdHBERDF1VE56bTNKV0ZXeEF2TkNncGdPRVd4emxnbmc0UQ?oc=5",
+   "source": "Radio Monumental",
+   "type": "news",
+   "expires": "2026-12-06"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Diez rondas, ningún ganador: Grynspan suma apoyos, pero la ONU iguala su elección más larga sin romper el bloqueo",
+   "summary": "Zpráva z médií (španělsky, zdroj El Observador CR). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWdVQkVxRWMtODJ6VUZNUlZmbWs5SDFDRVRjZ1RXSy1hNUpNUWNMM1dEbmJfbDl0VTZhTDBWeUlidWN3Qzd4VUhDakFoUWxhOEtiTzlYY1E3aW9FY3JhZUY4dnBFdzY1TlhNUVhqZW9Qb1czVmhJWUVaZWtEMUFiRnBTeGcwZkhqczVZWFdsanJpc2pWV012aWFNU0pINmlxNm1rcGNkYWVFcl83SndxLUI3TWh3NUlkckhzOTVvaHlyYnhPVWs2MmVBOVREQQ?oc=5",
+   "source": "El Observador CR",
+   "type": "news",
+   "expires": "2026-12-06"
+  },
+  {
+   "country": "Guatemala",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.7 – 26 km WSW of Tiquisate, Guatemala",
+   "summary": "Zemětřesení o síle M4.7, hloubka asi 84 km (26 km WSW of Tiquisate, Guatemala). Vzdálenost od tvé aktuální zastávky (Merida): asi 780 km.",
+   "date": "2026-11-30",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-03",
+   "lat": 14.18,
+   "lon": -91.58
+  },
   {
    "country": "Mexiko",
    "category": "Přírodní katastrofa",
    "severity": "nebezpeci",
-   "title": "Zemětřesení M6.8 – 8 km WNW of Nuevo México, Mexico",
-   "summary": "Zemětřesení o síle M6.8, hloubka asi 145 km (8 km WNW of Nuevo México, Mexico). Vzdálenost od tvé aktuální zastávky (Merida): asi 650 km. Bylo vydáno varování před tsunami.",
+   "title": "Zemětřesení M6.8 – 4 km ESE of Nueva Palestina, Mexico",
+   "summary": "Zemětřesení o síle M6.8, hloubka asi 139 km (4 km ESE of Nueva Palestina, Mexico). Vzdálenost od tvé aktuální zastávky (Merida): asi 650 km. Bylo vydáno varování před tsunami.",
    "date": "2026-11-30",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
    "source": "USGS",
    "type": "eq",
    "expires": "2026-12-03",
-   "lat": 16.49,
-   "lon": -93.51
+   "lat": 16.48,
+   "lon": -93.6
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Transportistas reanudan operación hacia joya turística de Guatemala tras huelga por extorsiones",
+   "summary": "Zpráva z médií (španělsky, zdroj CR Hoy). Otevři zdroj pro podrobnosti.",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa0pNWUR6RjVNSlk0djEwdWQwaWhMeVJRQWhld3YtcEVjVDd4a01zeHd4Zks3ZUtrNGpZRGxpNXR5NVdWQlJpVWNWazZsWVdfLXFwR0F2ZDdWSGlZQTdMT2ttbUZnYmVrUlh0aFNuemdUY0NBOE8yNlJUY3pFdHY2Nk9sNTk3VXNJaTFrU0JUc2oyNEo0UnZ1YUpmVVVHdHpQdGk5OGNUUnZ4SnVnUzllbTlZeXlWajF0YkNsUw?oc=5",
+   "source": "CR Hoy",
+   "type": "news",
+   "expires": "2026-12-05"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Pescadores convocan a paro nacional para el 5 de enero de 2027 ante falta de diálogo y recorte de subsidio",
+   "summary": "Zpráva z médií (španělsky, zdroj Panamá América). Otevři zdroj pro podrobnosti.",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaDBZNGkxMEtWTXVvLTNNeTVkOW9GbUZfdmxZaVFubXJ0OXkwRGF6Vkc1X2xRdlRSMmJHcll0NTRSUzFNdGREX0FYRFpkTHNTV1QzYWR2ckg3X1JCUGdSazFwM3NBV1pFX0Ntc0cySUM5T2NfSUE1ZTY0Tmt6Y0FIejBnSUIzV2xreWJkQ0I3UVN0WjRkdXRrUEVnUUFLN0VqNjNBZVBGSVBmT1VtQzdNWGh0T2dBcXItVkxwZ0tuTkNDa3NnQ2FSLTRGR0psb1BXUHV6S3ZwazJTMXNOSkJqcEVuS2YtSy1JZ2c?oc=5",
+   "source": "Panamá América",
+   "type": "news",
+   "expires": "2026-12-05"
+  },
+  {
+   "country": "Chile",
+   "category": "Cestovní doporučení",
+   "severity": "info",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Chile)",
+   "summary": "Co se změnilo: Addition of information about El Niño weather alert (‘Warnings and insurance’ page). (text ze zdroje v angličtině)",
+   "date": "2026-11-30",
+   "url": "https://www.gov.uk/foreign-travel-advice/chile",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-07"
   },
   {
    "country": "Mexiko",
@@ -50,18 +172,6 @@
    "source": "N+",
    "type": "news",
    "expires": "2026-12-05"
-  },
-  {
-   "country": "Chile",
-   "category": "Cestovní doporučení",
-   "severity": "info",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Chile)",
-   "summary": "Co se změnilo: Addition of information about El Niño weather alert (‘Warnings and insurance’ page). (text ze zdroje v angličtině)",
-   "date": "2026-11-30",
-   "url": "https://www.gov.uk/foreign-travel-advice/chile",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-07"
   },
   {
    "country": "Panama",
@@ -342,102 +452,6 @@
    "expires": "2026-12-01"
   },
   {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Nueva Jersey declara estado de emergencia por lluvia en vísperas de Acción de Gracias",
-   "summary": "Zpráva z médií (španělsky, zdroj Diario de Centro América). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNektIblJoa0FsNGVzRVBnc1NjZ19OaVB0cG5ldENyQU5xdms0N0taSXR3OFNaYl9sSkJkcVdna2lnOXA3dXpmU2VMWGM5VHl1RWdzbFAtbkU4NGJvQWtjZE1GTFJVMXk0dXBNTFZ1eHFGTmZGbk50eS1VaFBBeEl0eDd1ME1DVWw2TDNIR0oxa2JodnRGTFgyR0lPRWZmYzFkM3RvSDRsS2cxWkUxTDJYVlQ5c0NYZHBRSWpPYm84Vlc2amNhc1RUZmpwaC02eFlYcV9pZlBsWXNYLTNhZkE0?oc=5",
-   "source": "Diario de Centro América",
-   "type": "news",
-   "expires": "2026-11-30"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Unión Médica Nacional llama a huelga general ante amenazas de privatización de la CCSS",
-   "summary": "Zpráva z médií (španělsky, zdroj El Mundo CR). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVJlYjJoYkw3aUpXZmNTTHUyazJVdk1ZQ2N5dDY3R2NGRDgzdHhSUlBUdmVra2RIYXdHZXR6cDhRSEdPR3RxYUh3UXpTZ1kzTDNoNnVydG04Wm9PQjh4NzJWbkhnNWc0UjNiXzFENkVKWG5JdnBtR242Y1hRNXlhbmpRU0RHbDd0NzViNHM3c20wVVFnQTRodF9sdURjZ1RnNEhkRm1sZmJoTEY5UkhyeE5pbzcwcWx2?oc=5",
-   "source": "El Mundo CR",
-   "type": "news",
-   "expires": "2026-11-30"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Sindicatos advierten sobre posible privatización de la CCSS y llaman a preparar huelga para inicios de 2027",
-   "summary": "Zpráva z médií (španělsky, zdroj El Observador CR). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGt2NXI3ZTFHQTQ1Q3ZVeXhVcWh2YzdtTEhZMS1tMDdVaVVLNDRlTTVCcFJodFBpdnotbm80VlJrUjZsVzlaV3ZTQjE2SnFYMUlicmlrVkVxYVltVTNKUFNWVV92d0lxUzB1ekh4VjEybmhVYTlhSFVnd2NMbnpOV2taNmM0b3A3TGRmU0w1MFhLSWlWZ0VJeWUzWUNsZ3MtUk9KaVZvWkZjejJWcHd0R19JODZCYU5KeHd1OVNsV2l2Ml90OGVPaUJB?oc=5",
-   "source": "El Observador CR",
-   "type": "news",
-   "expires": "2026-11-30"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Homenaje póstumo de agente de la PNC tras las disturbios en San Pedro Soloma, Huehuetenango, Guatemala",
-   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZW1aeHlIb00wYUJGS0FNcEh0Wm5ZWHVYejRwT0lSbV9xcF9la0Q0SE13WkFWdGxieklQbXJxd3owNVFYMjcyMGE3R1lXcGhEOXNQSEgydTdROUg5NzZHZ2RSNkdHV3dxSVQ0VnNZamlHSG1GM3RpZUpwNkxDWTBtNlVlMWZVREh6dlpkMWpvbU9pYXJQMkU5MU4xM2daN2Z3b3RPRG5SbTBQZkhWRU1oUi12SUhwUjlVNk1samtPMndYdlpHOEpsWEVrM1czbDg5aHhhUjc1Z1Q5YVJza19vZFM2NG4?oc=5",
-   "source": "Infobae",
-   "type": "news",
-   "expires": "2026-11-30"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Marchas y bloqueos en CDMX HOY 25 de noviembre: ¿Qué calles estarán afectadas y dónde habrá movilizaciones?",
-   "summary": "Zpráva z médií (španělsky, zdroj EL GRÁFICO). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS1libzE5Y0NRQUpmS2FSTDU4Tk5qTjNfUWp4djdvczNSZkRDM25qblFBZ0EzTmJ3LV9vQzVYMkxfTHZIMFYwdFd3WUQ2OUtTVG8tcmpOZ0xCTDktdnQ3eUNUSGNpUVpadmwyLU93S3Y5eG9kMERfU3M0MVNVcE1Oa0d0dzlrbW1OYUd5eUhvcDZza0hIc1c2bl9Cd3l3bVRtdk4yTXdWYzRFTXVWdEtlWFpPWmFlUE1XWGJjZS1wM2FWSldYU0YtN0JaMjNkYXRmamw1ckxpSDFSWE44SGRHSDlR0gH2AUFVX3lxTE9paFBQT0ZTSmRscWVaRDhzNXBWOU5DVmxyOXJkT2lIY1l3MklTdVFVV09HMWJKc1UzeVQzR1BnT2dndHdhWkVhMlVqcUZsdEtpWWZRQUg5eXUtT3pBaXIybWo1Q2tabGs2aEE2UVVGb1JNU2l1MldNd1Nad0pPN2tXUXFNNFJKa1FTYWloVGxxcndBY2pSSGtjWFk5YXBtZFlqQlZpV3Z3UUQ3cTNoeVB4eWEtclhyVUdqT0lEMkdyMEVYNHNxVlk4M3BFbFdaclpmMTdrZkFlZmhsRk1XNTdtWlNtUDhZOVBETjhubE01VGZBT1o5dw?oc=5",
-   "source": "EL GRÁFICO",
-   "type": "news",
-   "expires": "2026-11-30"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Bloqueos, robos y extorsiones: principales riesgos para empresas en México",
-   "summary": "Zpráva z médií (španělsky, zdroj Enfoque Noticias). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVZGdTBoRjdVNklqNVRvM3dUZTBwZDFTUUNNRUJQdTU0cW4wUGZwaUVjRFZnNDR3NHpzZlhTZVJvRjdXd3AyQVRXYlk0RzhOUEpkM0VwZDNvN0x3QTNDc1BEaFc1dW9Sc0psRTg3MThlTnFJak1BTWZuYjNDRk52TG41Sk5NeFVlVjVSUWs2dEs0SmsycWZiWXRjRQ?oc=5",
-   "source": "Enfoque Noticias",
-   "type": "news",
-   "expires": "2026-11-30"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Marcha del 25N en CdMx, protestas y bloqueos de hoy miércoles: horario, rutas, calles",
-   "summary": "Zpráva z médií (španělsky, zdroj SinEmbargo MX). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR3plR01NSGNpNkZNYmdGc2NEREJyOHdVMWtvd3hObW1oc1hSTF9OSk4wcFJzQVdNejhZbTlfVWVmZmJmbXRFSVB3OWppY3gxLTFhMlk4N0JZRjYwaFhDY29WaWFVcWRfeC1mM2lpdWRrX09kNS1vQjlwWUYxMmY0M1Yzc05NQXZteEM5d25fOVptVnZvbkxtcVBZMUZZcDZuUVpuSEVtcWE3YmJMelhjWWg0ZTNNUTQ?oc=5",
-   "source": "SinEmbargo MX",
-   "type": "news",
-   "expires": "2026-11-30"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Irán endurece bloqueo en Ormuz",
-   "summary": "Zpráva z médií (španělsky, zdroj Diario de Centro América). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNelVZZkc3XzYxU2w4WWtYUjZKc2lwS183UTBrSG44ajdiZGNubGVMa2dFWlM0czlaU2JHLWFfTEduUUdfbFZuZzB6ckRKMVQtcllEU0RMMzlYRW1QQjZ5RmhpZ0ZOWVNGbzluLXUtdkp5STN3bF93d0RnSUJiaVNsb0M4N2FPSFh1YUxQRFJSSXBzSzlMNEE?oc=5",
-   "source": "Diario de Centro América",
-   "type": "news",
-   "expires": "2026-11-30"
-  },
-  {
    "country": "Mexiko",
    "category": "Cestovní doporučení",
    "severity": "info",
@@ -448,18 +462,6 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-01"
-  },
-  {
-   "country": "Kolumbie",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Kolumbie)",
-   "summary": "Co se změnilo: Removal of information about the the temporary deployment of security forces in the city of Cucuta (‘Warnings and Insurance’ page). (text ze zdroje v angličtině)",
-   "date": "2026-11-23",
-   "url": "https://www.gov.uk/foreign-travel-advice/colombia",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-11-30"
   }
  ]
 }
