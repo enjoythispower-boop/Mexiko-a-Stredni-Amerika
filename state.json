@@ -1,6 +1,6 @@
 {
  "cur": "sj7y4hn",
- "upd": 1795708099094,
+ "upd": 1796130020273,
  "stops": [
   {
    "id": "s1",
@@ -406,6 +406,90 @@
    "date": "2026-11-25",
    "cap": "",
    "f": "photos/p97e163mwwd89hz.jpg"
+  },
+  {
+   "id": "pe86e9lmx4pevxp",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pe86e9lmx4pevxp.jpg"
+  },
+  {
+   "id": "pvd2tcjmx4pezfl",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pvd2tcjmx4pezfl.jpg"
+  },
+  {
+   "id": "pgj5ml0mx4pf1t0",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pgj5ml0mx4pf1t0.jpg"
+  },
+  {
+   "id": "pqrrphhmx4pf46z",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pqrrphhmx4pf46z.jpg"
+  },
+  {
+   "id": "p6bkf6zmx4pf6pm",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/p6bkf6zmx4pf6pm.jpg"
+  },
+  {
+   "id": "ps08bugmx4pf8tv",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/ps08bugmx4pf8tv.jpg"
+  },
+  {
+   "id": "pwvbhdamx4pfalg",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pwvbhdamx4pfalg.jpg"
+  },
+  {
+   "id": "pkyt7qrmx4pfdey",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pkyt7qrmx4pfdey.jpg"
+  },
+  {
+   "id": "pzp3z8qmx4pffqt",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pzp3z8qmx4pffqt.jpg"
+  },
+  {
+   "id": "pbznogsmx4pfiuh",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pbznogsmx4pfiuh.jpg"
+  },
+  {
+   "id": "pj54750mx4pfluw",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pj54750mx4pfluw.jpg"
+  },
+  {
+   "id": "pod9rx3mx4pfnx1",
+   "sid": "sj7y4hn",
+   "date": "2026-12-01",
+   "cap": "",
+   "f": "photos/pod9rx3mx4pfnx1.jpg"
   }
  ]
 }
