@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-03T04:44:54+00:00",
+ "updated": "2026-12-04T05:47:58+00:00",
  "items": [
+  {
+   "country": "Panama",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M5.0 – 7 km WNW of Tonosí, Panama",
+   "summary": "Zemětřesení o síle M5.0, hloubka asi 10 km (7 km WNW of Tonosí, Panama). Vzdálenost od tvé aktuální zastávky (Oaxaca): asi 2060 km.",
+   "date": "2026-12-03",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-06",
+   "lat": 7.42,
+   "lon": -80.5
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Transportistas anuncian reanudación del servicio entre Antigua Guatemala y la capital y advierten de posible paro nacion",
+   "summary": "Zpráva z médií (španělsky, zdroj Prensa Libre). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcm5mN196czQ5RzZpWHBuZzJYVUxlSDJRZUJ3RGJqWkpodklKWU9EYWxwRG9vMTl0UDJick96R1lHM3JxUWFLbnJDV2QwSDc1YWVjWEVaQXc2aURUMzRydGQweGNXV0c1WE1YNFl1MWNZR1lOaERPS0MxbUlwWi0ydW1JWmItamFuWWh6YUFPdkN6VnlISWFNd0c2aGhhYmpEdHlyRGNBU2tlTm4zYWdzdXV6b3kzY0JEUXhJRmh4MzJOVWlMUnVjZDY4ZGJLSmtyVGxPOFRCa0tOcktONHk5WWZSTUhNbmxrdi03SkJPVnJKRVB5Vy13dkFQaUpqY3I0U3dkU2N0UjJHeGlmWVMwVTZR?oc=5",
+   "source": "Prensa Libre",
+   "type": "news",
+   "expires": "2026-12-08"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "“Marcha del Hartazgo” en Costa Rica contra los recortes sociales y el giro hacia la dictadura",
+   "summary": "Zpráva z médií (španělsky, zdroj World Socialist Web Site). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwT2pxb0tMVEpJcDBPeUlOQU1MTU1QUFNHY3hKbjR2MllSQ0Z3S2RGOUpzaDZwZzFGSjA3bFY1bEpTNHJvOVhidkJ4QU44ZjhldVA4NUszZmg0YWJfREpXLS1yYXRGVkl6?oc=5",
+   "source": "World Socialist Web Site",
+   "type": "news",
+   "expires": "2026-12-08"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Pescadores organizados de varias provincias evalúan convocar a un paro nacional ante leyes y nuevas exigencias del Minsa",
+   "summary": "Zpráva z médií (španělsky, zdroj Panamá América). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRERhVGpGVVJoazNUbkd5Nk0wbTVneF9xUVNnbHZBa2tZOGhZRjAxWk43d1ROS0Ewc01wWEFtTkhkeVlHcjZzTW9OcmNpVWRzSzFtQXAwNmVzZWRUODVfYi1jOWJoaVJpTXhobG1TNEJwVGllWERtZEJycVV3OEhrd08xTTZKXy1Uc09KOUI4RnpkUmJnb3g1U2NDbjhianM2THBsdjlLazQ4UFpNSkxCbFJuRzE3ZFZzcDdIeHRsOS1ZSk5KMDM5ZUkyZHNSVHY4Q25YcGFBWThFdkFTWXp3X2YtclhVVm1RMTdqeWM5UHNtcmN1Z2k0VkQ2OUc2b1E?oc=5",
+   "source": "Panamá América",
+   "type": "news",
+   "expires": "2026-12-08"
+  },
+  {
+   "country": "Chile",
+   "category": "Cestovní doporučení",
+   "severity": "pozor",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Chile)",
+   "summary": "Co se změnilo: Updated information about El Niño weather alert (See 'Extreme weather and natural disasters' on the 'Safety and security' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-03",
+   "url": "https://www.gov.uk/foreign-travel-advice/chile",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-10"
+  },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
@@ -42,11 +104,23 @@
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Es falso que estos videos de enfrentamientos correspondan a las recientes protestas en el Perú: fueron grabados en Franc",
+   "summary": "Zpráva z médií (španělsky, zdroj Yahoo). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbmdMTV9VRjdiTGpYMm84Tko0SVZ1blgyaEwwaHM0X1dsSERkYVJSZjNyOUdlX2g5MFJGaXlucndOWTg5djNfTzFjaGxHc3VhWGRQdmhoTHhZN3hXZjd4ZDc4aUpISVlWZlpIN3JZN0JaV0tJZnpvZFRCS2xkLWZ4NzdnMUV3U2JwQ0lnNzJWaks3MVBDWjQtRU50UXhfYzE4?oc=5",
+   "source": "Yahoo",
+   "type": "news",
+   "expires": "2026-12-07"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
    "severity": "info",
    "title": "La huelga podría traer jugadores de Grandes Ligas a México",
    "summary": "Zpráva z médií (španělsky, zdroj Mediotiempo). Otevři zdroj pro podrobnosti.",
    "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenJLeFhzTXN5azZ6bjhHem4xSThLbi1EWDY4YUhrTDI1S3Y2S200VHlrMXZPQ0g0X2FIeDcwSjdxZHZKdkYzUFlkYktScWUxUGttcV85Vjh4b3d2Y3B5LWJnNXFuREd0US1BdUhyUm92b3VZdHR6NGJ2aEFhTVg4X29OYW4zU2o2dmpFZVo5N2JmRkFCcTdDY0Q3MzU0LTTSAZ8BQVVfeXFMUFlEM1I3a3RyTnJqZ1k3NkZBNjhLakdoOTY4RFUtbzduay1MaGtfS0lNUU5lSDBIMHVURHBUdjB2WjBuMmJUWldzZUpBWUZMbjBhajdnNkxmUEE2ZEtxTmNMNXNfVDJyVnF3eGtvTnBsTWhfTTNtSWc0MzlDYURNVFVIR2NianVXaG1USTU3S2RKampLMDhEZGhnRnZ3YWFv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenJLeFhzTXN5azZ6bjhHem4xSThLbi1EWDY4YUhrTDI1S3Y2S200VHlrMXZPQ0g0X2FIeDcwSjdxZHZKdkYzUFlkYktScWUxUGttcV85Vjh4b3d2Y3B5LWJnNXFuREd0US1BdUhyUm92b3VZdHR6NGJ2aEFhTVg4X29OYW4zU2o2dmpFZVo5N2JmRkFCcTdDY0Q3MzU0LTQ?oc=5",
    "source": "Mediotiempo",
    "type": "news",
    "expires": "2026-12-07"
@@ -94,7 +168,7 @@
    "title": "¡Se calienta el mar! Pescadores amenazan con paro nacional por nuevas medidas",
    "summary": "Zpráva z médií (španělsky, zdroj CRÍTICA). Otevři zdroj pro podrobnosti.",
    "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOVpRTUwtOVN0NHBfSmFkYk1jWE9sM0V5RkJIQmdXYk9KckNLUkRlMnFaWFc1Sy15X3BpNGU4cEFMdlB1aEl0azNJVmNuNkltUFdsd0JKWEJfUHE1LUdGZGtQcHpPcS04MktJZ25fU2JmaVdoakwxUkxVb0dLN2c3b0FOSXpqV2VvUkVWb1EwRU9uRG5QSk52VDBvZ2dfU1l5Zlc1RXVtSWc5LXZnc2VJeUptdFBEaXlSVkHSAb8BQVVfeXFMTl90YVhySDVZY3JNM0xQR09QdVBGWnB6dTdobEdwOFZZampDR2djdnZVNVp3SEtqMlloS2F5cVowbUZydnZxXzAybFRERnFiV2R2by1EdUJTOWpZbmxhV19fQjdCN3BORVVFRl9tTzFmZTlXdFFqTDBjeDNscVNzME5iaHdIN3VfaW5zaGZoclRHRVVqVkIwZ3daOElZa2JJYjdyQ3BxNlJyeXo4ZmlRM1RpWjkyQ2V1NG5YN0xVMHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3RhWHJINVljck0zTFBHT1B1UEZacHp1N2hsR3A4VllqakNHZ2N2dlU1WndIS2oyWWhLYXlxWjBtRnJ2dnFfMDJsVERGcWJXZHZvLUR1QlM5allubGFXX19CN0I3cE5FVUVGX21PMWZlOVd0UWpMMGN4M2xxU3MwTmJod0g3dV9pbnNoZmhyVEdFVWpWQjBnd1o4SVlrYkliN3JDcHE2UnJ5ejhmaVEzVGlaOTJDZXU0blg3TFUwd9IBvwFBVV95cUxOX3RhWHJINVljck0zTFBHT1B1UEZacHp1N2hsR3A4VllqakNHZ2N2dlU1WndIS2oyWWhLYXlxWjBtRnJ2dnFfMDJsVERGcWJXZHZvLUR1QlM5allubGFXX19CN0I3cE5FVUVGX21PMWZlOVd0UWpMMGN4M2xxU3MwTmJod0g3dV9pbnNoZmhyVEdFVWpWQjBnd1o4SVlrYkliN3JDcHE2UnJ5ejhmaVEzVGlaOTJDZXU0blg3TFUwdw?oc=5",
    "source": "CRÍTICA",
    "type": "news",
    "expires": "2026-12-07"
@@ -194,46 +268,6 @@
    "source": "El Observador CR",
    "type": "news",
    "expires": "2026-12-06"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M4.7 – 26 km WSW of Tiquisate, Guatemala",
-   "summary": "Zemětřesení o síle M4.7, hloubka asi 84 km (26 km WSW of Tiquisate, Guatemala). Vzdálenost od tvé aktuální zastávky (Oaxaca): asi 640 km.",
-   "date": "2026-11-30",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-03",
-   "lat": 14.18,
-   "lon": -91.58
-  },
-  {
-   "country": "Mexiko",
-   "category": "Přírodní katastrofa",
-   "severity": "nebezpeci",
-   "title": "Zemětřesení M6.8 – 4 km ESE of Nueva Palestina, Mexico",
-   "summary": "Zemětřesení o síle M6.8, hloubka asi 139 km (4 km ESE of Nueva Palestina, Mexico). Vzdálenost od tvé aktuální zastávky (Oaxaca): asi 340 km. Bylo vydáno varování před tsunami.",
-   "date": "2026-11-30",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-03",
-   "lat": 16.48,
-   "lon": -93.6
-  },
-  {
-   "country": "Chile",
-   "category": "Cestovní doporučení",
-   "severity": "info",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Chile)",
-   "summary": "Co se změnilo: Addition of information about El Niño weather alert (‘Warnings and insurance’ page). (text ze zdroje v angličtině)",
-   "date": "2026-11-30",
-   "url": "https://www.gov.uk/foreign-travel-advice/chile",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-07"
   },
   {
    "country": "Guatemala",
@@ -366,66 +400,6 @@
    "source": "N+",
    "type": "news",
    "expires": "2026-12-04"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Albanese deja Costa Rica tras bloqueo migratorio que desató críticas internacionales",
-   "summary": "Zpráva z médií (španělsky, zdroj Jambalaya News Louisiana). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaHpoM25FYW1CdTNncF9Gck55U3pfNnZtZkppeG5IMlNTODN6V1Z1R3NaMVlCeFJTQ0E5WHRpYms2Y2FCbmJVT0JMcVVQU2hLVEJEZ0xvb1dsdGptVEJGaUx0UU5RN1FaeG42RlVkRG1rSVFJQlFaQmJiVHJndktCVi1SelJvTDh1czh6YlB5Rk1iLXYzeXpSbEhwR1pObkQxek9feEVNM2psYzVxVFRtVlVKMWVBbHRTTlJvZnlHenp2aEZFLUU0b3hqV0lNOURsQzlTeWxfcDY1c2hMS2lfQmVhU0M4MHhiR2FxLVFmUTA4UFQyMFNJS2c0TC05MnltSzVVaF9YS3BTZ3E5T2NB?oc=5",
-   "source": "Jambalaya News Louisiana",
-   "type": "news",
-   "expires": "2026-12-03"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Iplex y Colper cuestionan bloqueo migratorio a Francesca Albanese y advierten impacto en la libertad de expresión",
-   "summary": "Zpráva z médií (španělsky, zdroj Delfino.cr). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1Mzc09STHlNQ0JQTVZyR3R4Q2xXbGlPSE5mZ282NWxXRGJCb216TUhjalBtZE5jaTBOTlMxaHJ5eGdqZ2lsd0tyNkxHRWlGYlFmZUUtTkZiTWpRSDNSR0RFcEluTS0za1FDc25wZzNHV183ZnJwT1AyNzI4eHlJbzdseExlYllfaWFVVWYyeTBMb3R0NEpxbmR2cnVnamtOcWUyUHZtSUVIUnRLaHhDWTVZWDAzUUNxTkhwUTNlUUxpQzBJc2dWUmpGLXlJQ19NTE0wai1LQQ?oc=5",
-   "source": "Delfino.cr",
-   "type": "news",
-   "expires": "2026-12-03"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "UIEM acuerda preservar logotipo original; garantiza no represalias tras protestas estudiantiles",
-   "summary": "Zpráva z médií (španělsky, zdroj Plana Mayor). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkZLRUl0WWtRSjBFcllsaGdHQjZzV1lVX2VyTmJDWGZoTV9ld0tsaE5PX0N6ZWtOZW5MaHhXUWFBME5Tbzc0SzRTd0QtZ0p1dFotTGF0NWlJRmxYcDB3S1NSR2lYVG1wUlFjalNHLTBPMHFtRm9vRFpUVU1TQ0wtbXdqWTdRendPUGFOUmotVW9fNnlqSEdkUkk3dnpmZ0otNXVmRGI3OGd2dE1ybXVJNF82VTJyUFR4Y0FvYXhB?oc=5",
-   "source": "Plana Mayor",
-   "type": "news",
-   "expires": "2026-12-03"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Da marcha atrás UIEM al cambio de logo tras protestas estudiantiles -",
-   "summary": "Zpráva z médií (španělsky, zdroj AD Noticias). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWlhUzhRVXkyUnZSTFdJTHJVMGlNWTM3ajZIOEl1dE00c1JBWjdaRjRfM2gyM2doekhJeWt2RnQtcmpTY3hsaUh0dUlXUjdJbjQ5NHJKOTRfWnZaZ3pIMl9sYTNlYnBQcDYxZkNDbm5va1lKeC1VVUo3cWNyaUY2TGc4cU00VUQxV0ptakZnbGZFczlq?oc=5",
-   "source": "AD Noticias",
-   "type": "news",
-   "expires": "2026-12-03"
-  },
-  {
-   "country": "Peru",
-   "category": "Cestovní doporučení",
-   "severity": "info",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Peru)",
-   "summary": "Co se změnilo: Removal of information about Pope Leo XIV’s visit to Peru. (text ze zdroje v angličtině)",
-   "date": "2026-11-26",
-   "url": "https://www.gov.uk/foreign-travel-advice/peru",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-03"
   }
  ]
 }
