@@ -1,6 +1,6 @@
 {
  "cur": "s49bntj",
- "upd": 1796407716346,
+ "upd": 1796407760692,
  "stops": [
   {
    "id": "s1",
@@ -65,15 +65,15 @@
    "id": "s49bntj"
   },
   {
-   "n": "Puerto Escondido",
+   "n": "Mazunte",
    "c": "Mexiko",
    "a": "",
    "o": "",
    "t": "",
    "tm": "Autobus",
    "tt": "",
-   "lat": 15.86,
-   "lon": -97.07,
+   "lat": 15.67,
+   "lon": -96.55,
    "id": "soea7kz"
   },
   {
