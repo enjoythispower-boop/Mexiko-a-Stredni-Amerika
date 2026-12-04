@@ -1,6 +1,6 @@
 {
  "cur": "s49bntj",
- "upd": 1796168712514,
+ "upd": 1796400163058,
  "stops": [
   {
    "id": "s1",
@@ -406,6 +406,13 @@
    "date": "2026-11-25",
    "cap": "",
    "f": "photos/p97e163mwwd89hz.jpg"
+  },
+  {
+   "id": "p576rsymx969r22",
+   "sid": "sj7y4hn",
+   "date": "2026-12-04",
+   "cap": "",
+   "f": "photos/p576rsymx969r22.jpg"
   }
  ]
 }
