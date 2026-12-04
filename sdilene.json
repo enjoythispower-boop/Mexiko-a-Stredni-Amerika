@@ -7,32 +7,32 @@
  "bookings": [],
  "pack": [
   {
-   "id": "kkuiyp5",
+   "id": "kl94e5u",
    "name": "Doklady a peníze",
    "items": [
     {
-     "id": "iu4d4z9",
+     "id": "ikrtsg0",
      "t": "Pas",
      "c": false,
      "q": 1,
      "w": 0
     },
     {
-     "id": "i10bl75",
+     "id": "iazqrgb",
      "t": "Platební karty",
      "c": false,
      "q": 1,
      "w": 0
     },
     {
-     "id": "ic0wi9a",
+     "id": "icb5e9e",
      "t": "Hotovost (USD)",
      "c": false,
      "q": 1,
      "w": 0
     },
     {
-     "id": "iypeztw",
+     "id": "ixdffh9",
      "t": "Pojištění",
      "c": false,
      "q": 1,
@@ -41,25 +41,25 @@
    ]
   },
   {
-   "id": "k7da2ri",
+   "id": "kz2xm4r",
    "name": "Oblečení",
    "items": [
     {
-     "id": "i3cadwc",
+     "id": "ig3bckf",
      "t": "Lehká bunda",
      "c": false,
      "q": 1,
      "w": 0
     },
     {
-     "id": "iudx9x1",
+     "id": "i6l3f71",
      "t": "Pohodlné boty",
      "c": false,
      "q": 1,
      "w": 0
     },
     {
-     "id": "i3l2744",
+     "id": "ijao7el",
      "t": "Plavky",
      "c": false,
      "q": 1,
@@ -68,25 +68,25 @@
    ]
   },
   {
-   "id": "krtzweq",
+   "id": "k7v1ba5",
    "name": "Elektronika",
    "items": [
     {
-     "id": "iv1sacj",
+     "id": "itu57q7",
      "t": "Telefon + nabíječka",
      "c": false,
      "q": 1,
      "w": 0
     },
     {
-     "id": "iei2d8t",
+     "id": "iemktk0",
      "t": "Powerbanka",
      "c": false,
      "q": 1,
      "w": 0
     },
     {
-     "id": "iahk321",
+     "id": "ijgw4k9",
      "t": "Univerzální adaptér",
      "c": false,
      "q": 1,
@@ -95,18 +95,18 @@
    ]
   },
   {
-   "id": "k98l0wx",
+   "id": "kyv72u0",
    "name": "Ostatní",
    "items": [
     {
-     "id": "itaimy9",
+     "id": "i6pftwq",
      "t": "Opalovací krém",
      "c": false,
      "q": 1,
      "w": 0
     },
     {
-     "id": "icpvgj9",
+     "id": "ibw5onb",
      "t": "Lékárnička",
      "c": false,
      "q": 1,
