@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-04T05:47:58+00:00",
+ "updated": "2026-12-05T14:06:08+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.7 – 40 km SSE of San Mateo del Mar, Mexico",
+   "summary": "Zemětřesení o síle M4.7, hloubka asi 50 km (40 km SSE of San Mateo del Mar, Mexico). Vzdálenost od tvé aktuální zastávky (Oaxaca): asi 240 km.",
+   "date": "2026-12-05",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-08",
+   "lat": 15.86,
+   "lon": -94.86
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "El bloqueo en la ONU, el papel de Panamá y la esperanza del consenso",
+   "summary": "Zpráva z médií (španělsky, zdroj Destino Panamá). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUF2U3cwUmtRQkNucUFiWU0yRG5paGd2eWpySEduN2Q3ZndUc2MxbXpxRzJJbTZ0dEcyQVBGVXdkcUI0d2puOEtxaGNHVjlXVFdMWTNFTUFXalBTano0TlVtMHFURDZiNWJzY2ZtUHg2ZDJwS2MxbW96NWtuT3o2WmRHSmsxRndPeU5scE9hSlFMVkotTXBaWVQ5TXJXaExhOEtLbnVXaFo?oc=5",
+   "source": "Destino Panamá",
+   "type": "news",
+   "expires": "2026-12-10"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "EE.UU. alerta a sus ciudadanos por violencia y bloqueos en México: ¿qué recomienda?",
+   "summary": "Zpráva z médií (španělsky, zdroj Reto Diario). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSkZydTZzSE0yamhQSldiSDBFRS1EdEV1cVY0OTVMNXdKSWJtVl9kRm9CVnhNWmdFVkFzWVZ2NmhEbG1ZRTROeFZCTlIzZndIMmlFYnR3MmJwejk3V1dGejBESnUzRlZxQXJBdXIweWxMRlFEUURtUkhzaTd0Rm1xdVhfUEd4Q0RpVWVXNE53WnQ1ZlU5bkYxN2V1TU9jME9hNkY5UUlHSzdlVGt5NjduTnJEOURCV0xiQTVtLXpQX1dJU3hzMWI0?oc=5",
+   "source": "Reto Diario",
+   "type": "news",
+   "expires": "2026-12-09"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Integrantes-del-SUTCSEIIO-mantienen-protestas-en-la-CIudad-de-Mexico",
+   "summary": "Zpráva z médií (španělsky, zdroj Cuarta Plana). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNUtWV0dBNTAtQWx6WW1LYUliWDlrNURhUUlyYlU3TlY2TWo1aXBUbjZGYU1QdXlsazRnYmc0cnlpX3Z3cnBsN29GcmtmUFBvQkxxeDZwSHRITDRLMDNtdWxiLV9IeE5XX05xMlE5MzN3VWVXOUI4anh0enhHMnUxalVwajZjdDA5TGd6QktsZlk4YjRQMWRGSHllcG5OLUctblpj?oc=5",
+   "source": "Cuarta Plana",
+   "type": "news",
+   "expires": "2026-12-09"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "México cosecha entre protestas: los bajos precios golpean a productores de granos",
+   "summary": "Zpráva z médií (španělsky, zdroj AgroLatam). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMzB2MHN6ZDVCZVE2RkVsZzV0ZzRCV2E3SGl4N25xbTFjaERSVWxkUHQ1amM0eGktaWZlRjF2S2lZeUludTZOWlR5blgxcGVTSE03cmEybEdBNW9vWl9DdExYQmU4T3dna2R0cGlUYkJuWWR1Zkd6dTI4aG90STNub0ZrVTh2NW9IZmVEZ2VMYmVHY1B6T0FrOU80bmJ3R3JoSFBUTlh4Zl9RVElSVk9ZRlhCVU5qb1JuaVlOSWtKRFFqamUtUXhGUFlR?oc=5",
+   "source": "AgroLatam",
+   "type": "news",
+   "expires": "2026-12-09"
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Transportistas retoman servicio entre Antigua y la capital, pero advierten posible paro nacional",
+   "summary": "Zpráva z médií (španělsky, zdroj Publinews). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOenhiazhmRzRhMjB3N1dfQVhTcmY2XzRyZzJoMDk0TGJTQmR3dEZlU0JuOExub2VYU196VGNjdEYwTGJabjZoT2xqa1p0Z2ZscDNoaWV5YVRRUzBGUUFQaFhQT1UwT3ZUNG1wUng4SUh2YU1iNTltOGlpeEM2RGVfV0c4WU9BTjdrQzdKTEtDcU50bm9GOFlTNVhva3pTTEtHSXJPNWV3bkpOX1BsdlRCTEM3cVB0eGJkejM4WDZtZHRnZUR2Y2NHNDR0LXJtZ2o3Sm1RVVpoTWItZ1E?oc=5",
+   "source": "Publinews",
+   "type": "news",
+   "expires": "2026-12-09"
+  },
   {
    "country": "Panama",
    "category": "Přírodní katastrofa",
@@ -28,6 +102,18 @@
    "expires": "2026-12-08"
   },
   {
+   "country": "Chile",
+   "category": "Cestovní doporučení",
+   "severity": "pozor",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Chile)",
+   "summary": "Co se změnilo: Updated information about El Niño weather alert (See 'Extreme weather and natural disasters' on the 'Safety and security' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-03",
+   "url": "https://www.gov.uk/foreign-travel-advice/chile",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-10"
+  },
+  {
    "country": "Kostarika",
    "category": "Protesty a stávky",
    "severity": "info",
@@ -50,18 +136,6 @@
    "source": "Panamá América",
    "type": "news",
    "expires": "2026-12-08"
-  },
-  {
-   "country": "Chile",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Chile)",
-   "summary": "Co se změnilo: Updated information about El Niño weather alert (See 'Extreme weather and natural disasters' on the 'Safety and security' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-03",
-   "url": "https://www.gov.uk/foreign-travel-advice/chile",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-10"
   },
   {
    "country": "Mexiko",
@@ -88,6 +162,18 @@
    "expires": "2026-12-05",
    "lat": 8.68,
    "lon": -77.71
+  },
+  {
+   "country": "Bolívie",
+   "category": "Cestovní doporučení",
+   "severity": "pozor",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Bolívie)",
+   "summary": "Co se změnilo: Addition of information about an ongoing public transport strike ('Warnings and insurance’ page). (text ze zdroje v angličtině)",
+   "date": "2026-12-02",
+   "url": "https://www.gov.uk/foreign-travel-advice/bolivia",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-09"
   },
   {
    "country": "Mexiko",
@@ -174,18 +260,6 @@
    "expires": "2026-12-07"
   },
   {
-   "country": "Bolívie",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Bolívie)",
-   "summary": "Co se změnilo: Addition of information about an ongoing public transport strike ('Warnings and insurance’ page). (text ze zdroje v angličtině)",
-   "date": "2026-12-02",
-   "url": "https://www.gov.uk/foreign-travel-advice/bolivia",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-09"
-  },
-  {
    "country": "Kostarika",
    "category": "Protesty a stávky",
    "severity": "info",
@@ -270,6 +344,21 @@
    "expires": "2026-12-06"
   },
   {
+   "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Záplavy – Flood in Mexico",
+   "summary": "Záplavy: výstraha GDACS (zelená). Magnitude 0 . Vzdálenost od tvé aktuální zastávky (Oaxaca): asi 330 km. (text ze zdroje v angličtině)",
+   "date": "2026-11-30",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1104313&episodeid=1&eventtype=FL",
+   "source": "GDACS",
+   "type": "fl",
+   "ongoing": true,
+   "lat": 19.21,
+   "lon": -98.87,
+   "expires": "2026-12-09"
+  },
+  {
    "country": "Guatemala",
    "category": "Protesty a stávky",
    "severity": "info",
@@ -328,78 +417,6 @@
    "source": "N+",
    "type": "news",
    "expires": "2026-12-05"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Protestas y amparo judicial en Guatemala contra iniciativa de ley de innovación agrícola",
-   "summary": "Zpráva z médií (španělsky, zdroj CRprensa.com). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVVwZGhOMnh6NDhSWWlXT1lYeEp1bW1mVS1FVmdUSEFUd3ZpWlM2aW80OFpZR2I3YUVSNWlkNVFaR1hXNHlzQ0p0bFVRMWNrUlRjdHUweTJ4VVFJUG5NWGZpRjRHcFRMX1VBWGE0UDVzQlJvbjNMWHp6YXlKMXYtT1d2dC1QUmNtUFdXWml5aHpITmd5N180V2JYUHBzMTBLU1pzUHZvcWRLME41NVE2UXQtdlRHYng0Y0ZIbG9n?oc=5",
-   "source": "CRprensa.com",
-   "type": "news",
-   "expires": "2026-12-04"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "La llamada 'nueva Ley Monsanto' que dividió Guatemala: un bloqueo en la capital, un amparo ante la CC y diputados retira",
-   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOanhWNG8zT1RUV1pXdDV4X2g3aUJiRlpoMDRuN0VxSGtMYTZJVzlza2pmdDRrZWc1U2p0SDJ6YVZrOVVwRE9mZnlHQ250YmJkd0xfV1NFX19IeFVMQldXSVlpVG9oQW5yQmpjcFl4RlhhUmdPOWd5RG9EZzMxSXBfT1hyVzVqNXJUVlE4czJEWk5rS04zMXA4VHZGcWl4QmVjZUtmeVNSbXpwY2M0RHlENk1nOGh6cmlBdFB4MnpBemozSm5TeGRUNGJoTHRvX3AxclhnWm1xV3RDZEphZEl4bWdmUlJ5dkZVUlZfbERCNlZHRW5xZVZXZGZQdjdOR3NKQXVpY9IBnwJBVV95cUxPbWhlLWs0eFRaeXZseEN5a3N3MWN1YlNIYkNVYVNrenQxTEtCb18wbjNHZnNGWGZSaXZGSXVCWjhrQlNxbkhtRmNvWXBnQjNaVWN0RFVMbW1abGZNeVJJOS1nVERmOFdNWU15aUNlY3ZOM09iUEhSeTJLX3diU1NJbHduUGdPQVh4WXhaTzdCNGJWVXZmMHZvVDRMM2NldFBBM0RqS0xFRHdHVTdlODFYWkxpZk03NUJ1RHJ1QXpBR0N5U0hSREF5ZE11OWNXcTN6SzUteWdWOGJ0cVNGVW5WMjJFSGI2UllMNFBLd3VRbkgxdWdvODM4T3RBR2RZR0MwanV2M2lPRUQ3d2NHQ2VrREphZndKWWtlRzF1cHNfdw?oc=5",
-   "source": "Infobae",
-   "type": "news",
-   "expires": "2026-12-04"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Bloqueo de tránsito vehicular por un colectivo atravesado en plena vía pública en Guatemala",
-   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU2M1aVhPaU5QZmpGVGVBOFgtY1VHOUJ2VXNQd3BwSmcwRnoxTlI2UGJPSFV2TTRPVVdfdWdjVVFWWXZfT1QtdGNxQ1czVTlycENkUjJJUTg0TmQ4NU5pRU5nZjJFYVAwN2NBLUFaWlpUenRqYmpvd2lzZlJ3dHh0Um0wM0VXelRudk00dXhqQ1ByQzlBRUdLakhTU29jME1jTHpDeFJnb28wZXJ5dHVUQnlMaEt0UXg3SWwxTzVFS3VxZWVfMUd1elRQV21EVHhaeENDZjF5UUg?oc=5",
-   "source": "Infobae",
-   "type": "news",
-   "expires": "2026-12-04"
-  },
-  {
-   "country": "Nikaragua",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Manifestantes disfrazados huyen de los gases lacrimógenos durante protestas en Francia",
-   "summary": "Zpráva z médií (španělsky, zdroj TN8). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDJyek84ZExwdFhPeTRucHJDalRDQk1nd2RVTTUyczVMVUFObHdrTlBpa0p2VGtlT3NHZEZuSDFyLTNKUjY4V2pfSmxkdjBtOU1zNnhBWFlldGRhWDJtTlBXbVdiMW9CRUFBSFBqN2pLTlBzUFlyTVZYTjloOEdVU2hoWl82dWhFbGIyTXJQd2c0OFFlcmpMVDdZaUxTLXhiUkpITUdtbm1xYzM5VGJxWlc1WQ?oc=5",
-   "source": "TN8",
-   "type": "news",
-   "expires": "2026-12-04"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "La Chorrera celebra los 205 años de independencia con desfile de bandas, homenajes y consignas de protestas",
-   "summary": "Zpráva z médií (španělsky, zdroj Día a Día). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnM0NlFubjc1YWY4c3VjM0c2eURWbjNqZUhtSmMyTXljN0RUM2U5RnJ2MVhiXzBmRFVpSFRGaVZLTXoydnVsdnpQcWZMdE1TMHBKSTZDNE9rWXNqN2hxMVlTOV84eHVHdFk5WG9KUWhaX1I1NEsxNXk4SDFjYi1sTmt3STBZNVMwOGZreUd1bEJyZy01ZDRtUmkxWlYzbEVubzJrSXJORnU2TFFDdTR4OWF5eFU3aTJZaVHSAb4BQVVfeXFMTk5NVUhucDUwMW9SUHo0ZVdJZmVza0xkU0d0Sll1bS1lM1pJNXB5UVcxYVU0WXZMbGVZbk9VemRjT0w3cUNXQUR2NkV6MEFJUkhwMHRsMFU1S0JseDM2VE03Yy0yRlUwdlp6Y01Ec3dxc1J1VklqNHJPNWluYXlXcFdrd25hMU9kOE12Rlo2ZjFqeGV1LTJpcmd6alNRRkNxeTlLZzFWY04xdllXcUV6a0Z2eDVPdnZqa3FIckRvQQ?oc=5",
-   "source": "Día a Día",
-   "type": "news",
-   "expires": "2026-12-04"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Marchas en CDMX Hoy Domingo 29 de Noviembre: Calles y Avenidas con Bloqueos",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeEh3bmRRdUQzejluaENLMVFSOEtKOEZoM1JTalI4UlJvRl9IRGQ2ZWdxdndzY0NuYnQwai05eWJaYWVLNEtXb2tQaTE1R1Q1SXN1anVGSFBPRVVaLUk4TlNoaUpZcm1YQWVQazlLaTRwZFBXM1phZk5qUnpaSk9zaW55Q1BBWmFFMVBGMVk1SkZOTDB0bjdKcHgtN2swT09ka0dZRlR4VVR2a01kcmpXZHBuSGx2SXk4S24xLXBxY0w2aTMteU5IUWtSSFdKYTVjS2htNXRB?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-04"
   }
  ]
 }
