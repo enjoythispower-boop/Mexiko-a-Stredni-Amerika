@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T14:06:08+00:00",
+ "updated": "2026-12-06T14:15:43+00:00",
  "items": [
+  {
+   "country": "Guatemala",
+   "category": "Cestovní doporučení",
+   "severity": "info",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Guatemala)",
+   "summary": "Co se změnilo: Armed attacks in Guatemala City; risk of further attacks in popular tourist areas (Warnings and insurance) (text ze zdroje v angličtině)",
+   "date": "2026-12-06",
+   "url": "https://www.gov.uk/foreign-travel-advice/guatemala",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-13"
+  },
   {
    "country": "Mexiko",
    "category": "Přírodní katastrofa",
@@ -16,6 +28,54 @@
    "lon": -94.86
   },
   {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Busca SEP mesa de diálogo ante bloqueo de SUTCSEIIO",
+   "summary": "Zpráva z médií (španělsky, zdroj Quadratín México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTzEyWDlSbFZPSzFROVpObld0UG1LMVkyNWVTVGhSVlpaTnM2d1UxYTBxSWRKMWZKUkhmUjVHb09HYnhuTUdfZGk3c1hEaHFOMm5HNGhsTnNqR3FManNuM2FTem42N0d5cFRGWTVmUG1XYzRLTXNGYUV3MWhlams0R3d5SFVVQzhhc1VQZw?oc=5",
+   "source": "Quadratín México",
+   "type": "news",
+   "expires": "2026-12-10"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Supera Manchester United bloqueo y retraso de juego, pero ya como último",
+   "summary": "Zpráva z médií (španělsky, zdroj Quadratín México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFhdUpJbkg2cFFOSEdsdVNpM1Fta0N5cWE0cXFQOEVDbC03Mnc5WS1qdzdsakZpV25EeDE2SkY2bzBlRVM2ak9TSUhCb2dYQUpRRHJIRkFXMmowcGhjOE9TUm9Kd0NJbzNyejBjcEZJam1PQi1oc3o3dDZCUm9WejNzeVJNOGxjcEExRmx2X0psdk5LZU9Xb1E3cC1zQ3NpZzlkYnpEdw?oc=5",
+   "source": "Quadratín México",
+   "type": "news",
+   "expires": "2026-12-10"
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "How did the 1837 cholera outbreak contribute to political unrest in Guatemala?",
+   "summary": "Zpráva z médií (anglicky, zdroj Britannica). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2hKZ3VVLTlFZnN4dlM3SUdHcGVqbWtVMnU1d3pkZ3d0Ti1YVi01ajhhUDk1Z3Jobk9oOGcxTGgtU3JZaURtZm53RTFVSXJ1OGdLdmU2NjgzV2RsdDF4V2R6TWp3QVZSMldsTEswM0ktS296S2NMYzdmc1RWdkVjdW1jVV8tY0RUUG1tcmpiSUd6TXI4eDZfa2NDd09rb2NmbDNFY1hXSG9nci1sMlM4?oc=5",
+   "source": "Britannica",
+   "type": "news",
+   "expires": "2026-12-10"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "SEC rechaza intento del Estado de cobrar costas judiciales por huelga del 11 de noviembre",
+   "summary": "Zpráva z médií (španělsky, zdroj El Mundo CR). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa3Y3ZzZSVGlRNnNiUVl0UVF4YU1EZlZfczhzY2x5aFAzbldJOElXZlNOWWtYVldLSTR0UG9fVGZFZDNQZ3ZsYWFlQjI5VXhubFZuZ24zc2t3ZkFBZ3NoazdwSW5jVTl1SW50bzJ4TlB5dkQ2X1o1bWJNZm9RS2NwNU5jWUI3c2haWnFEQUNCN0tyM1ZUMGp3bjE5RkhsMUhYSkhDblNSVkU4d1VwSC1nS2piSlVRbE5HWTEwbA?oc=5",
+   "source": "El Mundo CR",
+   "type": "news",
+   "expires": "2026-12-10"
+  },
+  {
    "country": "Panama",
    "category": "Protesty a stávky",
    "severity": "pozor",
@@ -28,6 +88,18 @@
    "expires": "2026-12-10"
   },
   {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Armadores panameños niegan bloqueo en solicitud de membresía ante organismo naviero",
+   "summary": "Zpráva z médií (španělsky, zdroj El Siglo Panamá). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS25PSUUwZExvWXZtZHVKbVEtOGFXZGpxLVJBNVBJejdSR0EzcXpvbHZWQ205UHBNbEpjRS1Ca1RMRjV2SnN2X1NTRUJmazJuQ1dZWGdMS0JyMmZzVEE1Ylh4bFZHd1VmbzVmZ0xnSm9Md1RzdDNrcUxPTHN1RkJBajNuSUxDNWYwRzJkV3FhUkhPcDRWQUJxQXpjdTZURGRxNURlZi1Dc0NweGZuVVBsSDdGWVBuRnE1ckpoTVJIOWI2dGJx0gHKAUFVX3lxTE9zWEc4VGdjdVBsY0hNUmJ6eWpNb1JwR2Q4eFFZSGdfT09ZZVE1WlFhSTlvSTdycGlNZDZtcFlMdW5ocTBNanFqOWZmR2FzVVFwbmprZE9SMkZlRklrekZmeVo0QTUzT2lfR3hRd0dGb3RCYlA2aGFDaVM4b19Xc1Y2OFpUWktwSzRiOGY4Wjd0VFdsMHI5UzRjaldPSi1INHlCV0hrYWxITGpxN2lueDdUd1NNQWVUSUlKcnNIMFJ1UmFLd0ZKQXFNZGc?oc=5",
+   "source": "El Siglo Panamá",
+   "type": "news",
+   "expires": "2026-12-10"
+  },
+  {
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "pozor",
@@ -36,6 +108,18 @@
    "date": "2026-12-04",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSkZydTZzSE0yamhQSldiSDBFRS1EdEV1cVY0OTVMNXdKSWJtVl9kRm9CVnhNWmdFVkFzWVZ2NmhEbG1ZRTROeFZCTlIzZndIMmlFYnR3MmJwejk3V1dGejBESnUzRlZxQXJBdXIweWxMRlFEUURtUkhzaTd0Rm1xdVhfUEd4Q0RpVWVXNE53WnQ1ZlU5bkYxN2V1TU9jME9hNkY5UUlHSzdlVGt5NjduTnJEOURCV0xiQTVtLXpQX1dJU3hzMWI0?oc=5",
    "source": "Reto Diario",
+   "type": "news",
+   "expires": "2026-12-09"
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Transportistas retoman servicio entre Antigua y la capital, pero advierten posible paro nacional",
+   "summary": "Zpráva z médií (španělsky, zdroj Publinews). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOenhiazhmRzRhMjB3N1dfQVhTcmY2XzRyZzJoMDk0TGJTQmR3dEZlU0JuOExub2VYU196VGNjdEYwTGJabjZoT2xqa1p0Z2ZscDNoaWV5YVRRUzBGUUFQaFhQT1UwT3ZUNG1wUng4SUh2YU1iNTltOGlpeEM2RGVfV0c4WU9BTjdrQzdKTEtDcU50bm9GOFlTNVhva3pTTEtHSXJPNWV3bkpOX1BsdlRCTEM3cVB0eGJkejM4WDZtZHRnZUR2Y2NHNDR0LXJtZ2o3Sm1RVVpoTWItZ1E?oc=5",
+   "source": "Publinews",
    "type": "news",
    "expires": "2026-12-09"
   },
@@ -64,18 +148,6 @@
    "expires": "2026-12-09"
   },
   {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Transportistas retoman servicio entre Antigua y la capital, pero advierten posible paro nacional",
-   "summary": "Zpráva z médií (španělsky, zdroj Publinews). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-04",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOenhiazhmRzRhMjB3N1dfQVhTcmY2XzRyZzJoMDk0TGJTQmR3dEZlU0JuOExub2VYU196VGNjdEYwTGJabjZoT2xqa1p0Z2ZscDNoaWV5YVRRUzBGUUFQaFhQT1UwT3ZUNG1wUng4SUh2YU1iNTltOGlpeEM2RGVfV0c4WU9BTjdrQzdKTEtDcU50bm9GOFlTNVhva3pTTEtHSXJPNWV3bkpOX1BsdlRCTEM3cVB0eGJkejM4WDZtZHRnZUR2Y2NHNDR0LXJtZ2o3Sm1RVVpoTWItZ1E?oc=5",
-   "source": "Publinews",
-   "type": "news",
-   "expires": "2026-12-09"
-  },
-  {
    "country": "Panama",
    "category": "Přírodní katastrofa",
    "severity": "info",
@@ -90,18 +162,6 @@
    "lon": -80.5
   },
   {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Transportistas anuncian reanudación del servicio entre Antigua Guatemala y la capital y advierten de posible paro nacion",
-   "summary": "Zpráva z médií (španělsky, zdroj Prensa Libre). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcm5mN196czQ5RzZpWHBuZzJYVUxlSDJRZUJ3RGJqWkpodklKWU9EYWxwRG9vMTl0UDJick96R1lHM3JxUWFLbnJDV2QwSDc1YWVjWEVaQXc2aURUMzRydGQweGNXV0c1WE1YNFl1MWNZR1lOaERPS0MxbUlwWi0ydW1JWmItamFuWWh6YUFPdkN6VnlISWFNd0c2aGhhYmpEdHlyRGNBU2tlTm4zYWdzdXV6b3kzY0JEUXhJRmh4MzJOVWlMUnVjZDY4ZGJLSmtyVGxPOFRCa0tOcktONHk5WWZSTUhNbmxrdi03SkJPVnJKRVB5Vy13dkFQaUpqY3I0U3dkU2N0UjJHeGlmWVMwVTZR?oc=5",
-   "source": "Prensa Libre",
-   "type": "news",
-   "expires": "2026-12-08"
-  },
-  {
    "country": "Chile",
    "category": "Cestovní doporučení",
    "severity": "pozor",
@@ -112,6 +172,18 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-10"
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Transportistas anuncian reanudación del servicio entre Antigua Guatemala y la capital y advierten de posible paro nacion",
+   "summary": "Zpráva z médií (španělsky, zdroj Prensa Libre). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcm5mN196czQ5RzZpWHBuZzJYVUxlSDJRZUJ3RGJqWkpodklKWU9EYWxwRG9vMTl0UDJick96R1lHM3JxUWFLbnJDV2QwSDc1YWVjWEVaQXc2aURUMzRydGQweGNXV0c1WE1YNFl1MWNZR1lOaERPS0MxbUlwWi0ydW1JWmItamFuWWh6YUFPdkN6VnlISWFNd0c2aGhhYmpEdHlyRGNBU2tlTm4zYWdzdXV6b3kzY0JEUXhJRmh4MzJOVWlMUnVjZDY4ZGJLSmtyVGxPOFRCa0tOcktONHk5WWZSTUhNbmxrdi03SkJPVnJKRVB5Vy13dkFQaUpqY3I0U3dkU2N0UjJHeGlmWVMwVTZR?oc=5",
+   "source": "Prensa Libre",
+   "type": "news",
+   "expires": "2026-12-08"
   },
   {
    "country": "Kostarika",
@@ -148,20 +220,6 @@
    "source": "N+",
    "type": "news",
    "expires": "2026-12-08"
-  },
-  {
-   "country": "Panama",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M5.0 – 30 km S of Mulatupo, Panama",
-   "summary": "Zemětřesení o síle M5.0, hloubka asi 10 km (30 km S of Mulatupo, Panama). Vzdálenost od tvé aktuální zastávky (Oaxaca): asi 2260 km.",
-   "date": "2026-12-02",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4v",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-05",
-   "lat": 8.68,
-   "lon": -77.71
   },
   {
    "country": "Bolívie",
@@ -357,66 +415,6 @@
    "lat": 19.21,
    "lon": -98.87,
    "expires": "2026-12-09"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Transportistas reanudan operación hacia joya turística de Guatemala tras huelga por extorsiones",
-   "summary": "Zpráva z médií (španělsky, zdroj CR Hoy). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa0pNWUR6RjVNSlk0djEwdWQwaWhMeVJRQWhld3YtcEVjVDd4a01zeHd4Zks3ZUtrNGpZRGxpNXR5NVdWQlJpVWNWazZsWVdfLXFwR0F2ZDdWSGlZQTdMT2ttbUZnYmVrUlh0aFNuemdUY0NBOE8yNlJUY3pFdHY2Nk9sNTk3VXNJaTFrU0JUc2oyNEo0UnZ1YUpmVVVHdHpQdGk5OGNUUnZ4SnVnUzllbTlZeXlWajF0YkNsUw?oc=5",
-   "source": "CR Hoy",
-   "type": "news",
-   "expires": "2026-12-05"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Pescadores convocan a paro nacional para el 5 de enero de 2027 ante falta de diálogo y recorte de subsidio",
-   "summary": "Zpráva z médií (španělsky, zdroj Panamá América). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaDBZNGkxMEtWTXVvLTNNeTVkOW9GbUZfdmxZaVFubXJ0OXkwRGF6Vkc1X2xRdlRSMmJHcll0NTRSUzFNdGREX0FYRFpkTHNTV1QzYWR2ckg3X1JCUGdSazFwM3NBV1pFX0Ntc0cySUM5T2NfSUE1ZTY0Tmt6Y0FIejBnSUIzV2xreWJkQ0I3UVN0WjRkdXRrUEVnUUFLN0VqNjNBZVBGSVBmT1VtQzdNWGh0T2dBcXItVkxwZ0tuTkNDa3NnQ2FSLTRGR0psb1BXUHV6S3ZwazJTMXNOSkJqcEVuS2YtSy1JZ2c?oc=5",
-   "source": "Panamá América",
-   "type": "news",
-   "expires": "2026-12-05"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "¿Dónde Hay Bloqueos Hoy en CDMX? Puntos Afectados por Cierres este 30 de Noviembre",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT3FMczViLU1QMUItclJxQWdXVlNDd0NTUmJCTmJLZF9KQ0daeUJsd2NRREg1azBTX2lTSVVudEJ1aENlOVg5TG5lcHBSdnhIakEyeThHdzVzbm9MSHVmbmNjalRneGhMMkNldm5lbmg1bldMd2tZOElIeXBjTUoyMHU0Wmd1Y3FnTlVSTzhlaVNxRURqWm9fX2tXNVJEZEFDdXQyTUg2QjYxeEJORjNqc2k4THAzVUdDaHlYRXc5S3ljYnNGejNuNWkyYnl0OVg1?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-05"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Marchas y bloqueos en CdMx hoy 30 de noviembre de 2026: horarios y calles afectadas",
-   "summary": "Zpráva z médií (španělsky, zdroj Sin Embargo). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTURTekxMdmpYT0hvckFUdjV0Vnk0ZTFJanJXSXFiWEJLb2hmZzdTU2F0MHRtc25RY3lSRDdLOXVuSDhCYlRPSXVWbjJ2ZDVuNVZLQnppUVVIMG8xUmtTUDAtemNHTHdwZi12eFVlOGFVMTBSQklsbURCR2ZmdExyRlBzMGR3U00tNkJVT054UkxZLVJlX0p3cUY0V09kN0JESTRXUW03Rm13eERkSE1vLTY3SW5XcnY5?oc=5",
-   "source": "Sin Embargo",
-   "type": "news",
-   "expires": "2026-12-05"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Marchas en CDMX Hoy Lunes 30 de Noviembre: Calles y Avenidas con Bloqueos",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbFFzZ2FXRlppVWRGRU5KeTVESVpiQWlMbDdVYlBCOWxsUk85TVVxR1FRRE0yUk1fdGNtQUlCajRQMlpjaUxxOUlnVk9sSXV4UWpaZjR3Z241NVpGS2p3Tkt5Rm16NlNWQlZjM2xZeTlpbWx2TnF4ZlkwbW9jMUhyczlmQWNWV0tKY3FmbDVpVDAwTl9BUmYzNVpwTjdWM0Y2d25IOFphTlFRUEhVNDl0X0ZwOVVieWd1aWI5Z3NHSy1RNXBzYUpMZGd3cVpXcjh0dWI0?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-05"
   }
  ]
 }
