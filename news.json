@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-06T14:15:43+00:00",
+ "updated": "2026-12-07T16:45:31+00:00",
  "items": [
+  {
+   "country": "Guatemala",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M5.0 – 6 km WNW of Santa Ana Huista, Guatemala",
+   "summary": "Zemětřesení o síle M5.0, hloubka asi 223 km (6 km WNW of Santa Ana Huista, Guatemala). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 500 km.",
+   "date": "2026-12-07",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-10",
+   "lat": 15.7,
+   "lon": -91.88
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Declara Arkansas estado de emergencia tras devastador tornado",
+   "summary": "Zpráva z médií (španělsky, zdroj Quadratín México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEJGZ3NqWUNfN2UyeTlkajVWcWFpWHprQ2VRZDVwUVYwNk1NMkhVZDJVVlRRcFUwVHF1ZERQTERQTU90b2ZkVGdIbm5OSHpVc1dJOE8tTmFYTV96d0owVW9ENkhIS2laVXIzYVUxOXJLdlpoVDFoRC1mT2l3YTJTMEtuZjBGcUtxX3V4RDRsRl90UWJGaE1VWWpn?oc=5",
+   "source": "Quadratín México",
+   "type": "news",
+   "expires": "2026-12-12"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Transportistas, Comuneros y Maestros Afectan Tráfico en CDMX: ¿Dónde Hay Bloqueo Hoy?",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVlBia0J3QVJTcUNQTFJrMV9aeWQ1YnlLeFBiMHpMREhoZnBLLTJhVkJIYWhSSzhjMXFOdG4wQU5ya1ZKWmxCMHg0bkVNeUxvRE9VUXJpb1pnTUtJYUZKaURiTU5fdHNfNE1iMDNfc2lSWE5CMWF2bTZHd3ZwcE50YW5OcVdhN0Y0OEhYRnVTX1F2c0UwQWUtb0Frb2VyQlJmc1VIWmg2Y2c5ZGppQklWWGJxbTZDZDNkTkxOd3QtYkhyR1psZHkyZjBwNFl2UmU2LXJ5cw?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2026-12-12"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "La desconfianza hacia el INE genera protestas en México y en EE.UU. rumbo a las elecciones de 2027",
+   "summary": "Zpráva z médií (španělsky, zdroj Telemundo). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNOEdRV21oS1BDZ1V2SlZ5bXJVdHE3LWlzZ1FXMWxRd3RpVmEzeFNYSmU4RFRJT2lkVjJhRFBXSnpEMlBHbGZuU3pPLXlqRW41SXlkN0wwNkloUS00OGl6cU0yZUh3S1Boa3N2cFhxdXJiMWVFSWxrYjVnV0lvWVF4Q203dVBqbjV1bHNuOFVNVTNobDMwN29hcDJYUEtKQWwtcHQ1cnBUUkRhX3FoOXNxNWNrV0RjY19qRC1MSDlBUndtT1lUeFFFalJsc1hQazVSNHhwYUFWWGRiNTZqeUo3YUdDOGxOTTNIQ3VWUENPVXRlY1ZyWFd5NjZwSS1kb2lIdVZhLXY1SUVKZTVLQ1k5VEdFQjhfeFdSZm5ONHVodXdFZw?oc=5",
+   "source": "Telemundo",
+   "type": "news",
+   "expires": "2026-12-11"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Veraguas: AEVE condena asesinato de educadora y anuncia protestas contra la violencia de género",
+   "summary": "Zpráva z médií (španělsky, zdroj Panamá América). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNG9DLWlrdWI1OU9JR2N3VElnY2phc0pwa3VGNkxCRmZCZmlJb0VXOVRXejZYWlh4QmF3OFc1XzUtcDdTVFRJbHVaYnk5bFFUV213aU80WElva3pVS2FzNEdxc3hEblB3cW5qNzdybi1ubVN5TXg3X2J2RmVfRDZ5UFpzZURwZHFFcTEtb1oxMk9sUkYzZHhfS0RpOUU5TS14d0FkbktQVzNCTkt0TFJBU3JwVGhPTXZGUkpHdXE1ek9yZTNaQmtlckVIVFlrYlRKa1BkZlpBNzVlRTdYZU1j?oc=5",
+   "source": "Panamá América",
+   "type": "news",
+   "expires": "2026-12-11"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Magisterio se levanta por crimen de docente! AEVE anuncia protestas",
+   "summary": "Zpráva z médií (španělsky, zdroj CRÍTICA). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONkRoN21yY2tyNXhVZFdMNW5mbUVZaktxWkZ5b0tucGdFWXlvY0hpQWlTV3g5a0JaaElISkZMUlUxTG9pa3RtNTFpdzgtdXNUdzlRaVRxbndad09yRG1lSTZNYzE2djVKbjB5cm1GUU03NF90SzlKd0lhTlpPRnJMQVFjNkUzVlNQU3lMV3hiSTFZUnN1R0QwaE0zbDZ5dVh4Q09BSDMyQzRyWS1xLThzV3lBNNIBswFBVV95cUxONkRoN21yY2tyNXhVZFdMNW5mbUVZaktxWkZ5b0tucGdFWXlvY0hpQWlTV3g5a0JaaElISkZMUlUxTG9pa3RtNTFpdzgtdXNUdzlRaVRxbndad09yRG1lSTZNYzE2djVKbjB5cm1GUU03NF90SzlKd0lhTlpPRnJMQVFjNkUzVlNQU3lMV3hiSTFZUnN1R0QwaE0zbDZ5dVh4Q09BSDMyQzRyWS1xLThzV3lBNA?oc=5",
+   "source": "CRÍTICA",
+   "type": "news",
+   "expires": "2026-12-11"
+  },
   {
    "country": "Guatemala",
    "category": "Cestovní doporučení",
@@ -18,7 +92,7 @@
    "category": "Přírodní katastrofa",
    "severity": "info",
    "title": "Zemětřesení M4.7 – 40 km SSE of San Mateo del Mar, Mexico",
-   "summary": "Zemětřesení o síle M4.7, hloubka asi 50 km (40 km SSE of San Mateo del Mar, Mexico). Vzdálenost od tvé aktuální zastávky (Oaxaca): asi 240 km.",
+   "summary": "Zemětřesení o síle M4.7, hloubka asi 50 km (40 km SSE of San Mateo del Mar, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 180 km.",
    "date": "2026-12-05",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
    "source": "USGS",
@@ -26,6 +100,30 @@
    "expires": "2026-12-08",
    "lat": 15.86,
    "lon": -94.86
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "How did the 1837 cholera outbreak contribute to political unrest in Guatemala?",
+   "summary": "Zpráva z médií (anglicky, zdroj Britannica). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2hKZ3VVLTlFZnN4dlM3SUdHcGVqbWtVMnU1d3pkZ3d0Ti1YVi01ajhhUDk1Z3Jobk9oOGcxTGgtU3JZaURtZm53RTFVSXJ1OGdLdmU2NjgzV2RsdDF4V2R6TWp3QVZSMldsTEswM0ktS296S2NMYzdmc1RWdkVjdW1jVV8tY0RUUG1tcmpiSUd6TXI4eDZfa2NDd09rb2NmbDNFY1hXSG9nci1sMlM4?oc=5",
+   "source": "Britannica",
+   "type": "news",
+   "expires": "2026-12-10"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Armadores panameños niegan bloqueo en solicitud de membresía ante organismo naviero",
+   "summary": "Zpráva z médií (španělsky, zdroj El Siglo Panamá). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS25PSUUwZExvWXZtZHVKbVEtOGFXZGpxLVJBNVBJejdSR0EzcXpvbHZWQ205UHBNbEpjRS1Ca1RMRjV2SnN2X1NTRUJmazJuQ1dZWGdMS0JyMmZzVEE1Ylh4bFZHd1VmbzVmZ0xnSm9Md1RzdDNrcUxPTHN1RkJBajNuSUxDNWYwRzJkV3FhUkhPcDRWQUJxQXpjdTZURGRxNURlZi1Dc0NweGZuVVBsSDdGWVBuRnE1ckpoTVJIOWI2dGJx0gHKAUFVX3lxTE9zWEc4VGdjdVBsY0hNUmJ6eWpNb1JwR2Q4eFFZSGdfT09ZZVE1WlFhSTlvSTdycGlNZDZtcFlMdW5ocTBNanFqOWZmR2FzVVFwbmprZE9SMkZlRklrekZmeVo0QTUzT2lfR3hRd0dGb3RCYlA2aGFDaVM4b19Xc1Y2OFpUWktwSzRiOGY4Wjd0VFdsMHI5UzRjaldPSi1INHlCV0hrYWxITGpxN2lueDdUd1NNQWVUSUlKcnNIMFJ1UmFLd0ZKQXFNZGc?oc=5",
+   "source": "El Siglo Panamá",
+   "type": "news",
+   "expires": "2026-12-10"
   },
   {
    "country": "Mexiko",
@@ -52,18 +150,6 @@
    "expires": "2026-12-10"
   },
   {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "How did the 1837 cholera outbreak contribute to political unrest in Guatemala?",
-   "summary": "Zpráva z médií (anglicky, zdroj Britannica). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2hKZ3VVLTlFZnN4dlM3SUdHcGVqbWtVMnU1d3pkZ3d0Ti1YVi01ajhhUDk1Z3Jobk9oOGcxTGgtU3JZaURtZm53RTFVSXJ1OGdLdmU2NjgzV2RsdDF4V2R6TWp3QVZSMldsTEswM0ktS296S2NMYzdmc1RWdkVjdW1jVV8tY0RUUG1tcmpiSUd6TXI4eDZfa2NDd09rb2NmbDNFY1hXSG9nci1sMlM4?oc=5",
-   "source": "Britannica",
-   "type": "news",
-   "expires": "2026-12-10"
-  },
-  {
    "country": "Kostarika",
    "category": "Protesty a stávky",
    "severity": "info",
@@ -84,18 +170,6 @@
    "date": "2026-12-05",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUF2U3cwUmtRQkNucUFiWU0yRG5paGd2eWpySEduN2Q3ZndUc2MxbXpxRzJJbTZ0dEcyQVBGVXdkcUI0d2puOEtxaGNHVjlXVFdMWTNFTUFXalBTano0TlVtMHFURDZiNWJzY2ZtUHg2ZDJwS2MxbW96NWtuT3o2WmRHSmsxRndPeU5scE9hSlFMVkotTXBaWVQ5TXJXaExhOEtLbnVXaFo?oc=5",
    "source": "Destino Panamá",
-   "type": "news",
-   "expires": "2026-12-10"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Armadores panameños niegan bloqueo en solicitud de membresía ante organismo naviero",
-   "summary": "Zpráva z médií (španělsky, zdroj El Siglo Panamá). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS25PSUUwZExvWXZtZHVKbVEtOGFXZGpxLVJBNVBJejdSR0EzcXpvbHZWQ205UHBNbEpjRS1Ca1RMRjV2SnN2X1NTRUJmazJuQ1dZWGdMS0JyMmZzVEE1Ylh4bFZHd1VmbzVmZ0xnSm9Md1RzdDNrcUxPTHN1RkJBajNuSUxDNWYwRzJkV3FhUkhPcDRWQUJxQXpjdTZURGRxNURlZi1Dc0NweGZuVVBsSDdGWVBuRnE1ckpoTVJIOWI2dGJx0gHKAUFVX3lxTE9zWEc4VGdjdVBsY0hNUmJ6eWpNb1JwR2Q4eFFZSGdfT09ZZVE1WlFhSTlvSTdycGlNZDZtcFlMdW5ocTBNanFqOWZmR2FzVVFwbmprZE9SMkZlRklrekZmeVo0QTUzT2lfR3hRd0dGb3RCYlA2aGFDaVM4b19Xc1Y2OFpUWktwSzRiOGY4Wjd0VFdsMHI5UzRjaldPSi1INHlCV0hrYWxITGpxN2lueDdUd1NNQWVUSUlKcnNIMFJ1UmFLd0ZKQXFNZGc?oc=5",
-   "source": "El Siglo Panamá",
    "type": "news",
    "expires": "2026-12-10"
   },
@@ -146,20 +220,6 @@
    "source": "AgroLatam",
    "type": "news",
    "expires": "2026-12-09"
-  },
-  {
-   "country": "Panama",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M5.0 – 7 km WNW of Tonosí, Panama",
-   "summary": "Zemětřesení o síle M5.0, hloubka asi 10 km (7 km WNW of Tonosí, Panama). Vzdálenost od tvé aktuální zastávky (Oaxaca): asi 2060 km.",
-   "date": "2026-12-03",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-06",
-   "lat": 7.42,
-   "lon": -80.5
   },
   {
    "country": "Chile",
@@ -316,90 +376,6 @@
    "source": "CRÍTICA",
    "type": "news",
    "expires": "2026-12-07"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Costa Rica cumple 78 años sin Ejército, entre celebración del hecho histórico y protestas",
-   "summary": "Zpráva z médií (španělsky, zdroj HolaNews). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcE9PdUJxLWVUSFg3ZUZ3RlBYRUFYelU5MHlsMEpaX1dJR1ZqRmpSOHkyQnVETHZ3SDRjVHpGc0UtejR5UEhUOVBna2J6b1R2a056bGZQTVluLXF2WGtCUXlzb0JHX3BfY3R1LVd2aHh5ZTBCTmNLUTJwUVc0QzNwNjZhYnNnamJfTXNuVlAtVklJOTg5cEtBYjRybnpKTEtrQ3RQeUhRMzRZNmdoNkw2bGZB?oc=5",
-   "source": "HolaNews",
-   "type": "news",
-   "expires": "2026-12-06"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Balaceras y bloqueos en Nayarit: activan operativo de seguridad en zona sur",
-   "summary": "Zpráva z médií (španělsky, zdroj Expansión Política). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFFqQVRRVEZIakRfdjFTaHo3MkpPQUNYR2FFWHd6UVp0NDJLckhBR1JHVDdvNHBrOWlRT1YyXy1IT1VucEs5ak5DMGtjNnRHMFZmT3VEMms3VU43cWxuWTVBcjZnbnpMR3NVSTdSODNvbUxBVVpOZmVaX2NiRm40dVJtZlI0UjJhN1ZTd0NqVUZ4Q01Ca293czc5a1pZN0c0Y05jYUlIeVTSAbYBQVVfeXFMUDBBVzU5a3FjX3lJZ01EWlBfMkxyZkxaZkN4Y0tzVUlHc0tEb1NKOFc2TTFNNmdYeV9HQXFoUVBuaHhBS2ZUdFdldWZVdHg4aUVuLTR3Q1g0SFc5bVdqUmNJTzNXRm4tcXRneUZ4b2h3M1ktM3EwVEw3SWdVeGZCZXV2d3FBWWVVNGE5N2JENXN1UHRyNjhfbTdGcWtnZXI1VnVYejhmNHVkaWRyT010RURNeTF2T1E?oc=5",
-   "source": "Expansión Política",
-   "type": "news",
-   "expires": "2026-12-06"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Reportan bloqueos y quema de vehículos al sur de Nayarit y la carretera Tepic-Guadalajara",
-   "summary": "Zpráva z médií (španělsky, zdroj El Informador). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWNyeW9Oc2htRG5jM2o5ejltUFVjY0pOQUNwV0Q5UUUzUmR2TTd3TWQ4dTFWTldna29PSHhCakhxOEpDTFV3aTZYLXh4WHVLb0NDOXZteVozMWxVbFdobFlxWVpSajhweWU0SVVwdDFMRjdmWmt4WFhxTVpVRWtLQmthSFQyUTRDWUR5bUYyb00tM2FRV0g4ODgtalhCRWU5QURyU2Q2WXBWRW9KNkctM2NaOEZwWWY0WDBBdTJLbm9tQmhDRjhrRGhVaDctbzRZalFzQjhZcHpmZ9IB3wFBVV95cUxQMFZSY2lnSkFPME5VSUNWNHBsSF9Nbnc0by1YS3V6dm84WG0wTWRFUnVjUnBWOEFXOVk4dzVVZDhnVnlRcTk5dXVDZ0lPM1NFMFg2ekd5Vi1EeVhWQ0dtUkpYaUdYcVVSbVpzOXZ1VW5fUmdRSGxZWGFQTFpLY2p4MU1Yd2VIck1TT1JvZ0Q5Y2lkMEs0Uy0zdUNmZi1wa29yZU8zczg5QlVJM3hMTEtUN2lLQ3BJbkVDSTBJRF9GRXliSkV5cGZHTFA4cDR6TlVZN3hwUzVlRmNfa3NuSWlV?oc=5",
-   "source": "El Informador",
-   "type": "news",
-   "expires": "2026-12-06"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Bloqueo en la México-Pachuca Hoy: ¿Por Qué Está Afectado el Tráfico en la Carretera Hacia CDMX?",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjVrNW56V3daMlE1RFJjTVg4eFVNUmVsN1hnT0N2Mzd1MnJVNE5BVmNfczF5VDc1eWY4bk8yaDg2NHV2UmV4VEdRbWEzdnRUV0VDZWE2Vm91RlJkZld5SllrbWRId0JtXzFTT1laVHN3Z3FSaS1LVlpub3JJemRBazdRNVNzQW80TDhlLTZSN2VQWjVkTkZvOHBvTmtMdmQ1Rm1HTjc4dFhOMzB0M0R2OUxVeGZyelk?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-06"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Costa Rica cumple 78 años sin Ejército, entre celebración y protestas",
-   "summary": "Zpráva z médií (španělsky, zdroj ABC). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVAxai1WUGFESmpGS3czeGNJVDBRSEhtWjJWN3daTEVoQ3JWUWhCNEhfbEhtaE1LMWpCY2V1YV9zclhBZmhaZ0NJeUYtR1FqdDVsaHRHVUc0Nl9zRmN6Wm13cGZZY2VaQTV0UVNEWWZQSFBOazdKeDN1VFBfOEpZcGpleFoyYmM4MVhiUnpCNmxwQTd0YmFaNTRtdmFwOUJqWEdfRkZFb9IBrAFBVV95cUxQMkhBempEUVFtc0w1bHRRSl9QV0ZUdm1FSzRKeTZ4THU2MDdoRWtIT3lhMUVWTlM5RjU5bklVWW5qUWxFMkplUkxPV3lKZzJHVW5SenN5VFdDaWlVLUFwV0lDekgxUV9oc1FuRlREU2ZIdlo5WXIyYU94Nml4OEtFWkZhdmdtaTdGN2NxeXlkc29wZ2FPUHlZTHZEVXVaUVpUWk8tZXdrNVVidTlF?oc=5",
-   "source": "ABC",
-   "type": "news",
-   "expires": "2026-12-06"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Marcha y Plantón por el Hartazgo marcaron jornada de protestas este martes San José",
-   "summary": "Zpráva z médií (španělsky, zdroj Radio Monumental). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTnVUYmUxaUJxNGFXcTItWVNfMmNqQ1BSSnY1dVFkRGJnM2xnNDdDWEJLNzBoLUNOcm9KanFENHZNMHBZNjVoNWxldmdlSDVFQ0YzUnRWSHdOZXljdGZwTVl5MXFUU1RrWmhXTlNROWZFV0VHN1NvS205VFVSQ0o5eDktRmhwODRoSW9OeGc1MW1oWWFNLW1CWHljaVdtYkhFdHBERDF1VE56bTNKV0ZXeEF2TkNncGdPRVd4emxnbmc0UQ?oc=5",
-   "source": "Radio Monumental",
-   "type": "news",
-   "expires": "2026-12-06"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Diez rondas, ningún ganador: Grynspan suma apoyos, pero la ONU iguala su elección más larga sin romper el bloqueo",
-   "summary": "Zpráva z médií (španělsky, zdroj El Observador CR). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWdVQkVxRWMtODJ6VUZNUlZmbWs5SDFDRVRjZ1RXSy1hNUpNUWNMM1dEbmJfbDl0VTZhTDBWeUlidWN3Qzd4VUhDakFoUWxhOEtiTzlYY1E3aW9FY3JhZUY4dnBFdzY1TlhNUVhqZW9Qb1czVmhJWUVaZWtEMUFiRnBTeGcwZkhqczVZWFdsanJpc2pWV012aWFNU0pINmlxNm1rcGNkYWVFcl83SndxLUI3TWh3NUlkckhzOTVvaHlyYnhPVWs2MmVBOVREQQ?oc=5",
-   "source": "El Observador CR",
-   "type": "news",
-   "expires": "2026-12-06"
   },
   {
    "country": "Mexiko",
