@@ -1,6 +1,6 @@
 {
  "cur": "soea7kz",
- "upd": 1796736945233,
+ "upd": 1796736975142,
  "stops": [
   {
    "id": "s1",
@@ -98,6 +98,15 @@
    "id": "svmd9g8"
   },
   {
+   "id": "s4",
+   "n": "Antigua",
+   "c": "Guatemala",
+   "lat": 14.56,
+   "lon": -90.73,
+   "d": "",
+   "t": ""
+  },
+  {
    "n": "Atitlán",
    "c": "Guatemala",
    "a": "",
@@ -110,13 +119,16 @@
    "id": "s55ffcq"
   },
   {
-   "id": "s4",
-   "n": "Antigua",
+   "n": "El Paredon",
    "c": "Guatemala",
-   "lat": 14.56,
-   "lon": -90.73,
-   "d": "",
-   "t": ""
+   "a": "",
+   "o": "",
+   "t": "",
+   "tm": "Autobus",
+   "tt": "",
+   "lat": 13.8,
+   "lon": -90.26,
+   "id": "sojhlyf"
   },
   {
    "n": "San Salvador",
