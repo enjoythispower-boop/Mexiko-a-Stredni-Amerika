@@ -1,6 +1,6 @@
 {
  "cur": "soea7kz",
- "upd": 1796736844235,
+ "upd": 1796736874653,
  "stops": [
   {
    "id": "s1",
@@ -86,15 +86,15 @@
    "t": ""
   },
   {
-   "n": "La Nueva Guatemala de la Asunción",
+   "n": "Guatemala City",
    "c": "Guatemala",
    "a": "",
    "o": "",
    "t": "",
    "tm": "Letadlo",
    "tt": "",
-   "lat": 15.5,
-   "lon": -90.25,
+   "lat": 14.64,
+   "lon": -90.51,
    "id": "svmd9g8"
   },
   {
