@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-07T16:45:31+00:00",
+ "updated": "2026-12-08T16:25:46+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Estados Unidos suspende inspecciones de aguacates en el oeste de México debido a protestas",
+   "summary": "Zpráva z médií (španělsky, zdroj Primera Hora). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUDE1ekdmUEhSSGgxR0lTaVMxNmg2Y0FpNENyN0xfQWNIQ1ljTV9qVjZKN0FhVWd6c1RacGtkem5hY2NPcGZXRTM4a2RpcmJtMjNIZTQ1UWVVcXFfZFRCbXRtU3VhYWlXNGgyZk00UXdKeF8zRk5yOFZmRHJhblRneV9VQ0tLX2M5ZEpEU0ViOXdaRHN6UGtxY09yNnpiNVB0bGZwUGRJMkRmWUxPM2FQamUyMHVRVmhuMEVrcE9HanRhZkRCb09tcjB0bkhuQVJGbXZsem1wTQ?oc=5",
+   "source": "Primera Hora",
+   "type": "news",
+   "expires": "2026-12-13"
+  },
   {
    "country": "Guatemala",
    "category": "Přírodní katastrofa",
@@ -14,6 +26,30 @@
    "expires": "2026-12-10",
    "lat": 15.7,
    "lon": -91.88
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Inspecciones de EEUU de aguacate en México operan con normalidad tras suspensión por protestas",
+   "summary": "Zpráva z médií (španělsky, zdroj WPLG Local 10). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdmxGSEhoZjZudlZKbUlfUno1QzBXempvdjVWLUFibllvNGhFeWhDTkZlQTluT2VONmpvQVlSX3ZkSlBXTWZZcUduWm5rVGg1RzYxM21KYkRTM0EyWUJfYXpUWV84bE9rVHh4U2NWNHhSVmNNOUxCMlZKQXZnazg5bzhMbHVVLVBBNERjU2E5N2w3bTJHTXc1S0hNTEVqSmZaYUlaNWpSc05iNzhFS0gwUTg5RDRaSWZpeXN4a0dodnQ1dWE5UHg3ZDR0YzloczY3eGowTUVHMEs?oc=5",
+   "source": "WPLG Local 10",
+   "type": "news",
+   "expires": "2026-12-12"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "La desconfianza hacia el INE genera protestas en México y en EE.UU. rumbo a las elecciones de 2027",
+   "summary": "Zpráva z médií (španělsky, zdroj Yahoo). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkJXaGtPblZvYmROT0hnbW9lTXFlc2hOMVg1YmNHdy10SEpndmZJZE5qdGlPallJR3RmckF1TDJkT0VVVHJUWWpsOEx3REo0a1M3OEpIMXZhWThJM3RtOG9nMU5fdzVScnQ2WTRPeDFldXNueE1sRUV6T3lPM2RGbXpRVlRXQ1NMRVpNdkJIQmFwUnNtZlFPUQ?oc=5",
+   "source": "Yahoo",
+   "type": "news",
+   "expires": "2026-12-12"
   },
   {
    "country": "Mexiko",
@@ -38,18 +74,6 @@
    "source": "N+",
    "type": "news",
    "expires": "2026-12-12"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "La desconfianza hacia el INE genera protestas en México y en EE.UU. rumbo a las elecciones de 2027",
-   "summary": "Zpráva z médií (španělsky, zdroj Telemundo). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-06",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNOEdRV21oS1BDZ1V2SlZ5bXJVdHE3LWlzZ1FXMWxRd3RpVmEzeFNYSmU4RFRJT2lkVjJhRFBXSnpEMlBHbGZuU3pPLXlqRW41SXlkN0wwNkloUS00OGl6cU0yZUh3S1Boa3N2cFhxdXJiMWVFSWxrYjVnV0lvWVF4Q203dVBqbjV1bHNuOFVNVTNobDMwN29hcDJYUEtKQWwtcHQ1cnBUUkRhX3FoOXNxNWNrV0RjY19qRC1MSDlBUndtT1lUeFFFalJsc1hQazVSNHhwYUFWWGRiNTZqeUo3YUdDOGxOTTNIQ3VWUENPVXRlY1ZyWFd5NjZwSS1kb2lIdVZhLXY1SUVKZTVLQ1k5VEdFQjhfeFdSZm5ONHVodXdFZw?oc=5",
-   "source": "Telemundo",
-   "type": "news",
-   "expires": "2026-12-11"
   },
   {
    "country": "Panama",
@@ -292,90 +316,6 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-09"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Estados Unidos emite alerta de viaje por violencia y bloqueos en Nayarit, México",
-   "summary": "Zpráva z médií (španělsky, zdroj Univision). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVA3UFNvV0NLM0duZlpRV3RJTHhfTTNFV1lpRk1XbzJmSlpFTnB5N1EyQ0loaXY2NV9HQzBjdTU2MC14aHM1QXQxTXVOY0hBS1g5YlQ4OEZjcGY3bUpLVGFTUXJKSkRzbHlzVnBiVzd2M1RWMTRVbmk4MDVZTTEyOUVrb21SMEpxbk0tREJCS3V4enhrV2NybkpWNk5PREhKcWxhejctVXNvUHZ0ZGlzTjF0STF2bjBJQnFzV1FyUy1CTEprajB0TERJNDhiMkZhWG53?oc=5",
-   "source": "Univision",
-   "type": "news",
-   "expires": "2026-12-07"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Es falso que estos videos de enfrentamientos correspondan a las recientes protestas en el Perú: fueron grabados en Franc",
-   "summary": "Zpráva z médií (španělsky, zdroj Yahoo). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbmdMTV9VRjdiTGpYMm84Tko0SVZ1blgyaEwwaHM0X1dsSERkYVJSZjNyOUdlX2g5MFJGaXlucndOWTg5djNfTzFjaGxHc3VhWGRQdmhoTHhZN3hXZjd4ZDc4aUpISVlWZlpIN3JZN0JaV0tJZnpvZFRCS2xkLWZ4NzdnMUV3U2JwQ0lnNzJWaks3MVBDWjQtRU50UXhfYzE4?oc=5",
-   "source": "Yahoo",
-   "type": "news",
-   "expires": "2026-12-07"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "La huelga podría traer jugadores de Grandes Ligas a México",
-   "summary": "Zpráva z médií (španělsky, zdroj Mediotiempo). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenJLeFhzTXN5azZ6bjhHem4xSThLbi1EWDY4YUhrTDI1S3Y2S200VHlrMXZPQ0g0X2FIeDcwSjdxZHZKdkYzUFlkYktScWUxUGttcV85Vjh4b3d2Y3B5LWJnNXFuREd0US1BdUhyUm92b3VZdHR6NGJ2aEFhTVg4X29OYW4zU2o2dmpFZVo5N2JmRkFCcTdDY0Q3MzU0LTQ?oc=5",
-   "source": "Mediotiempo",
-   "type": "news",
-   "expires": "2026-12-07"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Cierre de frontera de Estonia hace resurgir Telón de Acero",
-   "summary": "Zpráva z médií (španělsky, zdroj Diario de Centro América). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY3BXdTB6ZUJ0SldJbFJGWkJQbmQ4Tjk3dVlLVTZXRFpvRHhNRVZVNkxUZGJxcmZ0YUFsWS1BUTNfTnc2b2Q0SG5BY2RsMm5Bc205NjR5VVc5R0Q0bnozbDlFbnhTTE1oODZrdHNfdVd4cVdzVjRMMFhVYk41aFZSek1mVTNkM0tBbGFWZkF3Z1BDSU10Tl94a3pPa1pzRFRmY0REVUhpWjlIVFVqLXhpdGl6eXZtNHRXY29J?oc=5",
-   "source": "Diario de Centro América",
-   "type": "news",
-   "expires": "2026-12-07"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Segundo Plantón del Hartazgo en Costa Rica: protestas, recortes y Chaves",
-   "summary": "Zpráva z médií (španělsky, zdroj GatoEncerrado). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcW1mTl9KQk82TjMwb0xZWHJ6NmlLbDZtSjNwdWhJOWJnbEtyTEstc1piWWxNQ3FQb2xnYzZmWW1lRUtTa1pwY0dVUXB3OHRHUTVvY24teGMwSGNMNnFUeUdBNjJ0dnBJZlFPVVBzdGdxWW8yaUkzWktEVElseXllQk9HQThWREUtRTdLSWdpNjZTUQ?oc=5",
-   "source": "GatoEncerrado",
-   "type": "news",
-   "expires": "2026-12-07"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Costa Rica vive una nueva jornada de protestas contra el gobierno de Fernández: organizaciones denuncian recortes y amen",
-   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNVktKbFRwZGg0Ty14TDJsMF9Fc3UtQ0xuVG1YWmN5WVI2am5vNFlOeElEbkpObS1RaWpTMU5iLUo3cGNIMDVoTEh5WXR4WWZHTXNQTlM2RmktUnZZQS1UY0RNSTVaR0Z6OVZYTHdYVUR0RWJlOUlEb2RXdzNYb1B1UlhtNFlqUVFoVVBuZjFpOERGY2d5cUxXNjdXdmdRWVRSMTVvdGFDbngzQlJaSkZYeGUyYVRiQWJ5TGRMM1FSVjRRZUFCR3h5bjhvN0NVTENhbV9rSUdpQURRZ2Y3M05yOXVaY3pITmRQbWZXQWptMFA2REVWQ2luNy1hNlVGaHhILS1tWmJPZEthTlpZLVFqVmZNX27SAa8CQVVfeXFMTzE3U2N2cmU0eDRwMU9mQktzU1dLTFlrM0g3eF9mR0RUSm0yLUNaazBUc2o2enpZQ2tCcHRxQmRRSTJldGhLT1RPcnJUM21sOXBoVWNpU2VvNk53SXhSQjVYODc2cGJoYWEzVG0yM0ZfRHpJQjMxc3ozRXJYamdLRnc2YncyMmpKSERFdldjZlhSZDZkbWNSMEFUSFZXQXhxOHR5QmZVcFZvalg3Yzc3am16Mi1rZDNWUkUtNlpjLWNkcG9WLVIwSXVMSEhvNVpXb0tRNjJaZEFlZFFUN0w2QTdFaGJVUmtDcGY2R1pPNnNsSFNkV2pOTksyQ0NTTzBOMF9HS1ZManpzV2h2OFB1Ylc2YTlmRHd2RGVnbzVBTGZSR2RJTnRUYUVvRHlPN0RN?oc=5",
-   "source": "Infobae",
-   "type": "news",
-   "expires": "2026-12-07"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "¡Se calienta el mar! Pescadores amenazan con paro nacional por nuevas medidas",
-   "summary": "Zpráva z médií (španělsky, zdroj CRÍTICA). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3RhWHJINVljck0zTFBHT1B1UEZacHp1N2hsR3A4VllqakNHZ2N2dlU1WndIS2oyWWhLYXlxWjBtRnJ2dnFfMDJsVERGcWJXZHZvLUR1QlM5allubGFXX19CN0I3cE5FVUVGX21PMWZlOVd0UWpMMGN4M2xxU3MwTmJod0g3dV9pbnNoZmhyVEdFVWpWQjBnd1o4SVlrYkliN3JDcHE2UnJ5ejhmaVEzVGlaOTJDZXU0blg3TFUwd9IBvwFBVV95cUxOX3RhWHJINVljck0zTFBHT1B1UEZacHp1N2hsR3A4VllqakNHZ2N2dlU1WndIS2oyWWhLYXlxWjBtRnJ2dnFfMDJsVERGcWJXZHZvLUR1QlM5allubGFXX19CN0I3cE5FVUVGX21PMWZlOVd0UWpMMGN4M2xxU3MwTmJod0g3dV9pbnNoZmhyVEdFVWpWQjBnd1o4SVlrYkliN3JDcHE2UnJ5ejhmaVEzVGlaOTJDZXU0blg3TFUwdw?oc=5",
-   "source": "CRÍTICA",
-   "type": "news",
-   "expires": "2026-12-07"
   },
   {
    "country": "Mexiko",
