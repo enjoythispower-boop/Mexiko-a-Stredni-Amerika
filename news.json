@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-08T16:25:46+00:00",
+ "updated": "2026-12-09T18:44:51+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "EEUU suspende temporalmente inspecciones de aguacate en el occidente de México debido a protestas",
+   "summary": "Zpráva z médií (španělsky, zdroj América TeVé). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd3JGWEJva2h2OUpKVklkSThYYk42X0dmT09kNGhHNzZwaFc0MDZNUXlsbDhtZ1ZtWTBReHNVZ2RnQUlCSnpxeHQyUEpJc0QxY0o4WlFJcnRteFVwQnBxeFJ1ck54aVF3NHlxSTVoZVV5T09NQ29BbWhCb21GU1Vfamh3OU45YkVRNjQ4R3VKcVF1NFdqUngyWEU4eVFuVTQtVWdFeDB5b05Ya183RHlDWHp0YXdaaEM5dGNsczdxVlFNNWlVd2fSAcYBQVVfeXFMTndyRlhCb2todjlKSlZJZEk4WGJONl9HZk9PZDRoRzc2cGhXNDA2TVF5bGw4bWdWbVkwUXhzVWdkZ0FJQkp6cXh0MlBKSXNEMWNKOFpRSXJ0bXhVcEJwcXhSdXJOeGlRdzR5cUk1aGVVeU9PTUNvQW1oQm9tRlNVX2podzlOOWJFUTY0OEd1SnFRdTRXalJ4MlhFOHlRblU0LVVnRXgweW9OWGtfN0R5Q1h6dGF3WmhDOXRjbHM3cVZRTTVpVXdn?oc=5",
+   "source": "América TeVé",
+   "type": "news",
+   "expires": "2026-12-13"
+  },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
@@ -10,6 +22,30 @@
    "date": "2026-12-08",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUDE1ekdmUEhSSGgxR0lTaVMxNmg2Y0FpNENyN0xfQWNIQ1ljTV9qVjZKN0FhVWd6c1RacGtkem5hY2NPcGZXRTM4a2RpcmJtMjNIZTQ1UWVVcXFfZFRCbXRtU3VhYWlXNGgyZk00UXdKeF8zRk5yOFZmRHJhblRneV9VQ0tLX2M5ZEpEU0ViOXdaRHN6UGtxY09yNnpiNVB0bGZwUGRJMkRmWUxPM2FQamUyMHVRVmhuMEVrcE9HanRhZkRCb09tcjB0bkhuQVJGbXZsem1wTQ?oc=5",
    "source": "Primera Hora",
+   "type": "news",
+   "expires": "2026-12-13"
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "24 hours in pictures: Protest targets AfD leader, Guatemala burns the devil and more",
+   "summary": "Zpráva z médií (anglicky, zdroj The Citizen). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZk5ySy1BbTBDYkFoTEkyV3MzeEVyT3lydW5PYmkya1ZvcGJvX2hRd0xyUV9xSmlyMHpNU3RzcUNsRHVUQ24xNWh2WXZtQlpJUDlKSWtLQ0JEVUFjLTFSRGw2MmJ0bzRCb25kZGVKd2RtSXZEc1QwXzJpWFMteXduX2Fja3lrUEZ5ZGlnd0lWa1phelc2Mnh0cXlkUXBxNFpSSVFtRTE1aE5EQl9YVzFTWVBYYUVqVmppVkp5dQ?oc=5",
+   "source": "The Citizen",
+   "type": "news",
+   "expires": "2026-12-13"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Andrea Rudín a Laura Fernández: “Ustedes pasaron de ser los bloqueados a ser los reyes del bloqueo”",
+   "summary": "Zpráva z médií (španělsky, zdroj El Mundo CR). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmU1bWM2dG5DcnZscGtYZnp3R2dtZjBWUG9Jb2dwdmk3dUtDRU1QcVJaTGtKWXo5a19tU0IzQkJqUmVIQms5ek9rS3UzSEwtSVNYVktnbDBGYkN4SHZTLTA4aFhRbmhGbDhjSG9fYzhnSm43TjQtemFXSW9oaTlIVE1PWVIyNVpDZ3ZxeW13WUZGU1Q1U3doUm8wVlJleXZZcTVQQXFjQklQNHFKRVRxQU1UMHVTTXdIdEoyTkZHdEdNeWRTWGc?oc=5",
+   "source": "El Mundo CR",
    "type": "news",
    "expires": "2026-12-13"
   },
@@ -76,6 +112,18 @@
    "expires": "2026-12-12"
   },
   {
+   "country": "Guatemala",
+   "category": "Cestovní doporučení",
+   "severity": "info",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Guatemala)",
+   "summary": "Co se změnilo: Armed attacks in Guatemala City; risk of further attacks in popular tourist areas (Warnings and insurance) (text ze zdroje v angličtině)",
+   "date": "2026-12-06",
+   "url": "https://www.gov.uk/foreign-travel-advice/guatemala",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-13"
+  },
+  {
    "country": "Panama",
    "category": "Protesty a stávky",
    "severity": "info",
@@ -98,32 +146,6 @@
    "source": "CRÍTICA",
    "type": "news",
    "expires": "2026-12-11"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Cestovní doporučení",
-   "severity": "info",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Guatemala)",
-   "summary": "Co se změnilo: Armed attacks in Guatemala City; risk of further attacks in popular tourist areas (Warnings and insurance) (text ze zdroje v angličtině)",
-   "date": "2026-12-06",
-   "url": "https://www.gov.uk/foreign-travel-advice/guatemala",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-13"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M4.7 – 40 km SSE of San Mateo del Mar, Mexico",
-   "summary": "Zemětřesení o síle M4.7, hloubka asi 50 km (40 km SSE of San Mateo del Mar, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 180 km.",
-   "date": "2026-12-05",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-08",
-   "lat": 15.86,
-   "lon": -94.86
   },
   {
    "country": "Guatemala",
@@ -256,54 +278,6 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-10"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Transportistas anuncian reanudación del servicio entre Antigua Guatemala y la capital y advierten de posible paro nacion",
-   "summary": "Zpráva z médií (španělsky, zdroj Prensa Libre). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcm5mN196czQ5RzZpWHBuZzJYVUxlSDJRZUJ3RGJqWkpodklKWU9EYWxwRG9vMTl0UDJick96R1lHM3JxUWFLbnJDV2QwSDc1YWVjWEVaQXc2aURUMzRydGQweGNXV0c1WE1YNFl1MWNZR1lOaERPS0MxbUlwWi0ydW1JWmItamFuWWh6YUFPdkN6VnlISWFNd0c2aGhhYmpEdHlyRGNBU2tlTm4zYWdzdXV6b3kzY0JEUXhJRmh4MzJOVWlMUnVjZDY4ZGJLSmtyVGxPOFRCa0tOcktONHk5WWZSTUhNbmxrdi03SkJPVnJKRVB5Vy13dkFQaUpqY3I0U3dkU2N0UjJHeGlmWVMwVTZR?oc=5",
-   "source": "Prensa Libre",
-   "type": "news",
-   "expires": "2026-12-08"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "“Marcha del Hartazgo” en Costa Rica contra los recortes sociales y el giro hacia la dictadura",
-   "summary": "Zpráva z médií (španělsky, zdroj World Socialist Web Site). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwT2pxb0tMVEpJcDBPeUlOQU1MTU1QUFNHY3hKbjR2MllSQ0Z3S2RGOUpzaDZwZzFGSjA3bFY1bEpTNHJvOVhidkJ4QU44ZjhldVA4NUszZmg0YWJfREpXLS1yYXRGVkl6?oc=5",
-   "source": "World Socialist Web Site",
-   "type": "news",
-   "expires": "2026-12-08"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Pescadores organizados de varias provincias evalúan convocar a un paro nacional ante leyes y nuevas exigencias del Minsa",
-   "summary": "Zpráva z médií (španělsky, zdroj Panamá América). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRERhVGpGVVJoazNUbkd5Nk0wbTVneF9xUVNnbHZBa2tZOGhZRjAxWk43d1ROS0Ewc01wWEFtTkhkeVlHcjZzTW9OcmNpVWRzSzFtQXAwNmVzZWRUODVfYi1jOWJoaVJpTXhobG1TNEJwVGllWERtZEJycVV3OEhrd08xTTZKXy1Uc09KOUI4RnpkUmJnb3g1U2NDbjhianM2THBsdjlLazQ4UFpNSkxCbFJuRzE3ZFZzcDdIeHRsOS1ZSk5KMDM5ZUkyZHNSVHY4Q25YcGFBWThFdkFTWXp3X2YtclhVVm1RMTdqeWM5UHNtcmN1Z2k0VkQ2OUc2b1E?oc=5",
-   "source": "Panamá América",
-   "type": "news",
-   "expires": "2026-12-08"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Protestas en el Centro Histórico Hoy: ¿Dónde Hay Bloqueo en CDMX?",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcnF4aThxbWZ3UUFJdzN4SEg0UDUyOTF5Nlp1NkRBeS1aTDlLMDVyTUIweldoV2FMVE9iazM4dV84cVhpRlY5NkN1endfdnJvLS1KV213NWp2Wl92SzBBT1daMTR3ZE9KN3ZjVHNTN2pERWhIR25qVG5HUVEwS2U5QlR3UkxQend4VjNDbnNJeVZsQy1wZ1czNEhhWE9MUmRleWJ2SkNrR1ZsMjFRZ1FqUEV3WWtXdXNpNDdycWQ2d0laZXN4WU14Vm5NZ1VWSVppM2tpSEhpMA?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-08"
   },
   {
    "country": "Bolívie",
