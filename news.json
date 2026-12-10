@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-09T18:44:51+00:00",
+ "updated": "2026-12-10T20:41:23+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Mineros en huelga en México se abren a negociar con First Majestic",
+   "summary": "Zpráva z médií (španělsky, zdroj BNamericas). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2dSM1g2THNtYmxmaUZ3eVppVjlLMGUyNDhWakFyNjlaaVNaM1pxdXNIMFpIbzJzRmhNb3RjQzVYZGNuUGdZZGMyVENHOEIzS3lOOXJDS3F0Z21NdDJJbXhzUUdjOWpLUk1CMWhOaGRzZEpSNEJ3eGZtd0IxY1RCNHY3cGJzUnJPQ2tocmFrQzY1TXNNS2NybG9QT011U0VMdjljNzZ5UjA?oc=5",
+   "source": "BNamericas",
+   "type": "news",
+   "expires": "2026-12-15"
+  },
+  {
+   "country": "Paraguay",
+   "category": "Cestovní doporučení",
+   "severity": "info",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Paraguay)",
+   "summary": "Co se změnilo: Updated information about a severe storm on 8 December ('Warnings and insurance' page) (text ze zdroje v angličtině)",
+   "date": "2026-12-10",
+   "url": "https://www.gov.uk/foreign-travel-advice/paraguay",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-17"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Fraude Con Disfraces, Corte Suprema y Protestas en México",
+   "summary": "Zpráva z médií (španělsky, zdroj Fox News). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPbkk5bDZkSmxzZThuRE05Ym1sSHVzUVZhdUYzcGV0ZDhPN0JLeExXOFBZQ1dWcGdEUmluLVZFbG1SckJibXN6bG55cDRvMVJQWjVSUU9n?oc=5",
+   "source": "Fox News",
+   "type": "news",
+   "expires": "2026-12-14"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "🔴Protestas en la Terminal 1 del Aeropuerto de la Ciudad de México, por familiares de Jorge Raúl Tirado, quien es acusado",
+   "summary": "Zpráva z médií (španělsky, zdroj Facebook). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc2w3YTk5ejFVNXphUHBBYWNSSnR1dWlKdFpVaFBadWFQX1JHME1ZdkxVVVBtaHV5bGlQbXVET0IybTJGVklEZmRYR3h4UTBBczh6TXpVN242WDRGd0xBYkRuMjQ1dTUtczBBR3UzWE1HNXZlaVpVUWkzS3MwRFZXa0tQamZsVlVSZFZ5WkFYcF9Sc0QxV3hnS2VvUjJ1UlRoOXZpbmcyaDRtMnBEUHY3VG9jSkNZU1htN1dNejR2RXV1clAySEVQOXN1QVRITVRQd3hrVkpYaU9RRnlnV2NKbA?oc=5",
+   "source": "Facebook",
+   "type": "news",
+   "expires": "2026-12-14"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Protestas en el Bundestag tras toma de poder de ultraderechistas",
+   "summary": "Zpráva z médií (španělsky, zdroj El Mundo CR). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjRMTWswbUFKSS1NeWpJWUhmN0hMNFEzaG1sTzViTlVrcDl6T0FLdWhYSkdMY0E0dWFlLXJ5ZVRuTnBEMmpEd0RmQVhtVkhrSnZmbWVtdjRGXzItaWtZT0RPbjlIUXcyUzk3QTd3SGotdExTcU43Tk8tU0RYV1o4Mk1EVER0OTJ1OFFJY3pfRzJFUkNI?oc=5",
+   "source": "El Mundo CR",
+   "type": "news",
+   "expires": "2026-12-14"
+  },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
@@ -220,54 +280,6 @@
    "expires": "2026-12-10"
   },
   {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "EE.UU. alerta a sus ciudadanos por violencia y bloqueos en México: ¿qué recomienda?",
-   "summary": "Zpráva z médií (španělsky, zdroj Reto Diario). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-04",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSkZydTZzSE0yamhQSldiSDBFRS1EdEV1cVY0OTVMNXdKSWJtVl9kRm9CVnhNWmdFVkFzWVZ2NmhEbG1ZRTROeFZCTlIzZndIMmlFYnR3MmJwejk3V1dGejBESnUzRlZxQXJBdXIweWxMRlFEUURtUkhzaTd0Rm1xdVhfUEd4Q0RpVWVXNE53WnQ1ZlU5bkYxN2V1TU9jME9hNkY5UUlHSzdlVGt5NjduTnJEOURCV0xiQTVtLXpQX1dJU3hzMWI0?oc=5",
-   "source": "Reto Diario",
-   "type": "news",
-   "expires": "2026-12-09"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Transportistas retoman servicio entre Antigua y la capital, pero advierten posible paro nacional",
-   "summary": "Zpráva z médií (španělsky, zdroj Publinews). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-04",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOenhiazhmRzRhMjB3N1dfQVhTcmY2XzRyZzJoMDk0TGJTQmR3dEZlU0JuOExub2VYU196VGNjdEYwTGJabjZoT2xqa1p0Z2ZscDNoaWV5YVRRUzBGUUFQaFhQT1UwT3ZUNG1wUng4SUh2YU1iNTltOGlpeEM2RGVfV0c4WU9BTjdrQzdKTEtDcU50bm9GOFlTNVhva3pTTEtHSXJPNWV3bkpOX1BsdlRCTEM3cVB0eGJkejM4WDZtZHRnZUR2Y2NHNDR0LXJtZ2o3Sm1RVVpoTWItZ1E?oc=5",
-   "source": "Publinews",
-   "type": "news",
-   "expires": "2026-12-09"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Integrantes-del-SUTCSEIIO-mantienen-protestas-en-la-CIudad-de-Mexico",
-   "summary": "Zpráva z médií (španělsky, zdroj Cuarta Plana). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-04",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNUtWV0dBNTAtQWx6WW1LYUliWDlrNURhUUlyYlU3TlY2TWo1aXBUbjZGYU1QdXlsazRnYmc0cnlpX3Z3cnBsN29GcmtmUFBvQkxxeDZwSHRITDRLMDNtdWxiLV9IeE5XX05xMlE5MzN3VWVXOUI4anh0enhHMnUxalVwajZjdDA5TGd6QktsZlk4YjRQMWRGSHllcG5OLUctblpj?oc=5",
-   "source": "Cuarta Plana",
-   "type": "news",
-   "expires": "2026-12-09"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "México cosecha entre protestas: los bajos precios golpean a productores de granos",
-   "summary": "Zpráva z médií (španělsky, zdroj AgroLatam). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-04",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMzB2MHN6ZDVCZVE2RkVsZzV0ZzRCV2E3SGl4N25xbTFjaERSVWxkUHQ1amM0eGktaWZlRjF2S2lZeUludTZOWlR5blgxcGVTSE03cmEybEdBNW9vWl9DdExYQmU4T3dna2R0cGlUYkJuWWR1Zkd6dTI4aG90STNub0ZrVTh2NW9IZmVEZ2VMYmVHY1B6T0FrOU80bmJ3R3JoSFBUTlh4Zl9RVElSVk9ZRlhCVU5qb1JuaVlOSWtKRFFqamUtUXhGUFlR?oc=5",
-   "source": "AgroLatam",
-   "type": "news",
-   "expires": "2026-12-09"
-  },
-  {
    "country": "Chile",
    "category": "Cestovní doporučení",
    "severity": "pozor",
@@ -278,33 +290,6 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-10"
-  },
-  {
-   "country": "Bolívie",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Bolívie)",
-   "summary": "Co se změnilo: Addition of information about an ongoing public transport strike ('Warnings and insurance’ page). (text ze zdroje v angličtině)",
-   "date": "2026-12-02",
-   "url": "https://www.gov.uk/foreign-travel-advice/bolivia",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-09"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Záplavy – Flood in Mexico",
-   "summary": "Záplavy: výstraha GDACS (zelená). Magnitude 0 . Vzdálenost od tvé aktuální zastávky (Oaxaca): asi 330 km. (text ze zdroje v angličtině)",
-   "date": "2026-11-30",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104313&episodeid=1&eventtype=FL",
-   "source": "GDACS",
-   "type": "fl",
-   "ongoing": true,
-   "lat": 19.21,
-   "lon": -98.87,
-   "expires": "2026-12-09"
   }
  ]
 }
