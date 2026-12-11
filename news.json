@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-10T20:41:23+00:00",
+ "updated": "2026-12-11T21:48:51+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueo Hoy en Buenavista y Otras Zonas en CDMX: Alternativa Vial a Cierre de Calles y Avenidas",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOHpTTnNkSnV3Zk5kTUgxUkVHZzMyLUdpTTFOaFUza3p2RmlBbmpfY0lPUnpKQnBjYzdtQ2FSYVZ6alVIZGFJRlJPMjNHemZ1TldxZ2xCcHA5SDQ5UklEOXFRVHdOZmpFWlF0S3JGem13ZFQzYXgtVUNLUjFxZTlhd2ZIeXFYNmx0cmd6WGRYaXlmYVRzbHE3NDItMDhHRjFNa2JzMjVCMkpFMHUyWWpXYmpzRHVfVGdPSmY1dGlLZlFBLXNxMWtjNHREWTJIRTgxY2hWZXNVNWNEcFVuT09qOUNR?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2026-12-16"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueos en Oaxaca hoy viernes 11 de diciembre: Carreteras libres y cierres por obras en calles",
+   "summary": "Zpráva z médií (španělsky, zdroj El Heraldo Oaxaca). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHg5ZjdXTjl4Yjdtc3Q5SU1PMUZ5akQ4V2ltMlVvdVg0STYwcE5lbTNXUXR4ZlpRbU1rTTNITXpUZy1iZk1oYzg1NG1HQVhfekhzamMtWmNBYl9kc2VtT2xlamkxTkhsUGxNQTdHWG00Ykc1Q2RyTG5Nb2VtTlNrbWhxaEQtZENlMVZQSUpWRHJjR0toWFE5WHAxNXdxQU5ONWFMdUg0YVZfNXoxbjZadmkxZ0ZDd0dZRUZJMzFIMVc?oc=5",
+   "source": "El Heraldo Oaxaca",
+   "type": "news",
+   "expires": "2026-12-16"
+  },
+  {
+   "country": "Salvador",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Haiti - FLASH : El Salvador uses attack drones to locate, track and strike terrorists with precision (video)",
+   "summary": "Zpráva z médií (anglicky, zdroj HaitiLibre.com). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYU9HaW5NRTBNWTBjcUx2TEx3WXFnRF9wVWhQODRjUTVRRVJGeFlqUW1yMXRtLU1rMHZvY1hQU09UakFBcVVZaEZsS0pUckgwUndadmoyaXNIRjEwZHlvTFJER2RVa3FqSm9DZkxxMU9zQVltLTlpUmxCZWwxTGJBQzI2UXJpTW9NellyYl9TdlN3aHk1NmRPR0RSdXNhUnlzR1ZfRG1nbG1BaHBpSmpGRThpM0RDM1Zha0RIZDFlaklXYVhyc19FNkdIVlJvREp1S3ZvUFI1RTVDZmhOdEk5Qw?oc=5",
+   "source": "HaitiLibre.com",
+   "type": "news",
+   "expires": "2026-12-16"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "¿Apoyan los costarricenses las protestas contra el Gobierno? Dos encuestas revelan la importancia de cómo se formula una",
+   "summary": "Zpráva z médií (španělsky, zdroj El Mundo CR). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRjRmQmNZYWQyWXo1bTE1ODRZYkVkXzRHY2V3ZzR1WE9PbENvcTgzR0pCUEoyazI1TkJnUHMwbmFMNGJhSGtYOS11cU1DdUc3QlI5M3ZPU3RxQW9CN3luS2wtVXdsakFqYXBaeTBBUHRwOERrTWxabmdIby1MZW1UNF92a18zWV8xN3BRcEJrMjJrcVIxejdCRnhabVkxazU4dzd4NGJMS3VFcTY4RkFVck01RUNBOWVlYTlDeEtLcUNmTVZtd3hVUGdnQ21UeGRqSjN4dnNENlc0dEk3ZUdQYzk4ODBoN3ZBUXg5VTdmQQ?oc=5",
+   "source": "El Mundo CR",
+   "type": "news",
+   "expires": "2026-12-16"
+  },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
@@ -10,6 +58,18 @@
    "date": "2026-12-10",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2dSM1g2THNtYmxmaUZ3eVppVjlLMGUyNDhWakFyNjlaaVNaM1pxdXNIMFpIbzJzRmhNb3RjQzVYZGNuUGdZZGMyVENHOEIzS3lOOXJDS3F0Z21NdDJJbXhzUUdjOWpLUk1CMWhOaGRzZEpSNEJ3eGZtd0IxY1RCNHY3cGJzUnJPQ2tocmFrQzY1TXNNS2NybG9QT011U0VMdjljNzZ5UjA?oc=5",
    "source": "BNamericas",
+   "type": "news",
+   "expires": "2026-12-15"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Idespo-UNA: 3 de cada 4 personas consideran que las protestas y manifestaciones fortalecen la democracia",
+   "summary": "Zpráva z médií (španělsky, zdroj Delfino.cr). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTdlNGlIeHZ4X1JXaHU5NTN5TjVtMnhjMVYzZ1BBdF96WEQ2dWwzZVk3TXlBN3A4NC02akZkVTVqU0VmaHg3MmZ5R0EtUXdjdnVvZDNoOHZfTVRZZHJsUzBjYnNaUWItWDNKSHpubnEyZE5KLUowLVp3MlRfbXB0cVpfTjkxLXdhZGtTNzRoOU9MQ2lfcG9hQlk1ZzVpZkJSaFdwZjBtWEdCa0xNWExtdHB6TFNES09Nd2VrZVAzMVQyTk9Gc0F6U1V3?oc=5",
+   "source": "Delfino.cr",
    "type": "news",
    "expires": "2026-12-15"
   },
@@ -110,20 +170,6 @@
    "expires": "2026-12-13"
   },
   {
-   "country": "Guatemala",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M5.0 – 6 km WNW of Santa Ana Huista, Guatemala",
-   "summary": "Zemětřesení o síle M5.0, hloubka asi 223 km (6 km WNW of Santa Ana Huista, Guatemala). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 500 km.",
-   "date": "2026-12-07",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-10",
-   "lat": 15.7,
-   "lon": -91.88
-  },
-  {
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "info",
@@ -206,90 +252,6 @@
    "source": "CRÍTICA",
    "type": "news",
    "expires": "2026-12-11"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "How did the 1837 cholera outbreak contribute to political unrest in Guatemala?",
-   "summary": "Zpráva z médií (anglicky, zdroj Britannica). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2hKZ3VVLTlFZnN4dlM3SUdHcGVqbWtVMnU1d3pkZ3d0Ti1YVi01ajhhUDk1Z3Jobk9oOGcxTGgtU3JZaURtZm53RTFVSXJ1OGdLdmU2NjgzV2RsdDF4V2R6TWp3QVZSMldsTEswM0ktS296S2NMYzdmc1RWdkVjdW1jVV8tY0RUUG1tcmpiSUd6TXI4eDZfa2NDd09rb2NmbDNFY1hXSG9nci1sMlM4?oc=5",
-   "source": "Britannica",
-   "type": "news",
-   "expires": "2026-12-10"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Armadores panameños niegan bloqueo en solicitud de membresía ante organismo naviero",
-   "summary": "Zpráva z médií (španělsky, zdroj El Siglo Panamá). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS25PSUUwZExvWXZtZHVKbVEtOGFXZGpxLVJBNVBJejdSR0EzcXpvbHZWQ205UHBNbEpjRS1Ca1RMRjV2SnN2X1NTRUJmazJuQ1dZWGdMS0JyMmZzVEE1Ylh4bFZHd1VmbzVmZ0xnSm9Md1RzdDNrcUxPTHN1RkJBajNuSUxDNWYwRzJkV3FhUkhPcDRWQUJxQXpjdTZURGRxNURlZi1Dc0NweGZuVVBsSDdGWVBuRnE1ckpoTVJIOWI2dGJx0gHKAUFVX3lxTE9zWEc4VGdjdVBsY0hNUmJ6eWpNb1JwR2Q4eFFZSGdfT09ZZVE1WlFhSTlvSTdycGlNZDZtcFlMdW5ocTBNanFqOWZmR2FzVVFwbmprZE9SMkZlRklrekZmeVo0QTUzT2lfR3hRd0dGb3RCYlA2aGFDaVM4b19Xc1Y2OFpUWktwSzRiOGY4Wjd0VFdsMHI5UzRjaldPSi1INHlCV0hrYWxITGpxN2lueDdUd1NNQWVUSUlKcnNIMFJ1UmFLd0ZKQXFNZGc?oc=5",
-   "source": "El Siglo Panamá",
-   "type": "news",
-   "expires": "2026-12-10"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Busca SEP mesa de diálogo ante bloqueo de SUTCSEIIO",
-   "summary": "Zpráva z médií (španělsky, zdroj Quadratín México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTzEyWDlSbFZPSzFROVpObld0UG1LMVkyNWVTVGhSVlpaTnM2d1UxYTBxSWRKMWZKUkhmUjVHb09HYnhuTUdfZGk3c1hEaHFOMm5HNGhsTnNqR3FManNuM2FTem42N0d5cFRGWTVmUG1XYzRLTXNGYUV3MWhlams0R3d5SFVVQzhhc1VQZw?oc=5",
-   "source": "Quadratín México",
-   "type": "news",
-   "expires": "2026-12-10"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Supera Manchester United bloqueo y retraso de juego, pero ya como último",
-   "summary": "Zpráva z médií (španělsky, zdroj Quadratín México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFhdUpJbkg2cFFOSEdsdVNpM1Fta0N5cWE0cXFQOEVDbC03Mnc5WS1qdzdsakZpV25EeDE2SkY2bzBlRVM2ak9TSUhCb2dYQUpRRHJIRkFXMmowcGhjOE9TUm9Kd0NJbzNyejBjcEZJam1PQi1oc3o3dDZCUm9WejNzeVJNOGxjcEExRmx2X0psdk5LZU9Xb1E3cC1zQ3NpZzlkYnpEdw?oc=5",
-   "source": "Quadratín México",
-   "type": "news",
-   "expires": "2026-12-10"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "SEC rechaza intento del Estado de cobrar costas judiciales por huelga del 11 de noviembre",
-   "summary": "Zpráva z médií (španělsky, zdroj El Mundo CR). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa3Y3ZzZSVGlRNnNiUVl0UVF4YU1EZlZfczhzY2x5aFAzbldJOElXZlNOWWtYVldLSTR0UG9fVGZFZDNQZ3ZsYWFlQjI5VXhubFZuZ24zc2t3ZkFBZ3NoazdwSW5jVTl1SW50bzJ4TlB5dkQ2X1o1bWJNZm9RS2NwNU5jWUI3c2haWnFEQUNCN0tyM1ZUMGp3bjE5RkhsMUhYSkhDblNSVkU4d1VwSC1nS2piSlVRbE5HWTEwbA?oc=5",
-   "source": "El Mundo CR",
-   "type": "news",
-   "expires": "2026-12-10"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "El bloqueo en la ONU, el papel de Panamá y la esperanza del consenso",
-   "summary": "Zpráva z médií (španělsky, zdroj Destino Panamá). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUF2U3cwUmtRQkNucUFiWU0yRG5paGd2eWpySEduN2Q3ZndUc2MxbXpxRzJJbTZ0dEcyQVBGVXdkcUI0d2puOEtxaGNHVjlXVFdMWTNFTUFXalBTano0TlVtMHFURDZiNWJzY2ZtUHg2ZDJwS2MxbW96NWtuT3o2WmRHSmsxRndPeU5scE9hSlFMVkotTXBaWVQ5TXJXaExhOEtLbnVXaFo?oc=5",
-   "source": "Destino Panamá",
-   "type": "news",
-   "expires": "2026-12-10"
-  },
-  {
-   "country": "Chile",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Chile)",
-   "summary": "Co se změnilo: Updated information about El Niño weather alert (See 'Extreme weather and natural disasters' on the 'Safety and security' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-03",
-   "url": "https://www.gov.uk/foreign-travel-advice/chile",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-10"
   }
  ]
 }
