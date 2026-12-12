@@ -1,27 +1,65 @@
 {
- "updated": "2026-12-11T21:48:51+00:00",
+ "updated": "2026-12-12T20:31:02+00:00",
  "items": [
   {
    "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Bloqueo Hoy en Buenavista y Otras Zonas en CDMX: Alternativa Vial a Cierre de Calles y Avenidas",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOHpTTnNkSnV3Zk5kTUgxUkVHZzMyLUdpTTFOaFUza3p2RmlBbmpfY0lPUnpKQnBjYzdtQ2FSYVZ6alVIZGFJRlJPMjNHemZ1TldxZ2xCcHA5SDQ5UklEOXFRVHdOZmpFWlF0S3JGem13ZFQzYXgtVUNLUjFxZTlhd2ZIeXFYNmx0cmd6WGRYaXlmYVRzbHE3NDItMDhHRjFNa2JzMjVCMkpFMHUyWWpXYmpzRHVfVGdPSmY1dGlLZlFBLXNxMWtjNHREWTJIRTgxY2hWZXNVNWNEcFVuT09qOUNR?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-16"
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.8 – 29 km SW of San Luqueño, Mexico",
+   "summary": "Zemětřesení o síle M4.8, hloubka asi 82 km (29 km SW of San Luqueño, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 270 km.",
+   "date": "2026-12-12",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-15",
+   "lat": 15.84,
+   "lon": -94.06
   },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "pozor",
-   "title": "Bloqueos en Oaxaca hoy viernes 11 de diciembre: Carreteras libres y cierres por obras en calles",
-   "summary": "Zpráva z médií (španělsky, zdroj El Heraldo Oaxaca). Otevři zdroj pro podrobnosti.",
+   "title": "Auditoría de México pide bloqueo de cuentas bancarias de gobernadores por corrupción",
+   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOURVSExVYTlWcnFhR0xocEdsRzJqSUI2czRBRmJYT3FXSWdUd3N6RGhVR1UyQWMtQjFNUTZ3T05vNzVEOXNlLXhET21tWVhpc0ozd0hWaVJpRXhSRWZxNUZUNmRvbWwzS3c2OXhTSUFJRFBCN28tdzRLX2hjMkh1MFcxa1UxWDNtNGlhS21SVTZ6M3lVTy1NUTBfYUIyZ2hpNVpIY191RmJfMEl3ekhMbm5IazZlRWdXdDB4dzJXd2M1NlRCZDc2SnExUS1ZbjN5MHhF0gHuAUFVX3lxTFB5RVVwNG1zWDdHX09QeWVpQXp4OTZhamxzOF9VUzR1a2dNQXAzTzRESUFqT0hLYWwwbUpRV0Z4TlVvV0tQRng0U3BEUHRxZ0Zqcm1IMU1vNzFGUUk5Ujc0NmtaVEhIUHFNcFFSZzFweFk0bXN4SnBKSnYtdWF3VFg4dkpoYVJOVWxuVFNmcklTYnNTbjZUZlk0aktpQlpsRW1WdnlWbl96WWZ4bV9KNGZnRzlCamJMYS1vWG5acE9PRGNuSkNjNHh4clZ1WWMtRUx2LWd1clUzN1BZc2hjWGY3enlSWDc0VDVVQ3Ntd2c?oc=5",
+   "source": "Infobae",
+   "type": "news",
+   "expires": "2026-12-17"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "México solicita el bloqueo de las cuentas de dos gobernadores por presunta corrupción",
+   "summary": "Zpráva z médií (španělsky, zdroj MarketScreener España). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ0FIekluRTYwSHluZG90ZWpvNDBuMnc5ZUtNTFNLN1FXWnFjY3d6OHphMkY2RklwZ3k2TEk2bDhHZm9JZnJqdUtlN2JYNnJ3TXdPaXFNdnN1aUxVWHgxaWlVZ2Q5dlJ6LWpvY1BpT05uWXZZTlI3cjFmcFNISGRsQWg1U2h0V1FNOU5XMTNTZ1REQmJlemVzTklqcV9DbzBvTVRfT1kxRjA4Tjk1MXhZS096b1IxYm5uU3RWVllDTk5RSkRwbVN2VnJlSnA1c05sRWR6WmVONFY?oc=5",
+   "source": "MarketScreener España",
+   "type": "news",
+   "expires": "2026-12-17"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "La Auditoría de México pide el bloqueo de las cuentas bancarias de los gobernadores de Nuevo León y de Sinaloa",
+   "summary": "Zpráva z médií (španělsky, zdroj Europa Press). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaFlOVUpEWE5RLUJTZmthcF9rNkdKRi1BOWo4SHFHSXhoa3cwVGVlVUZzejZ5elJsa0xveUdrMWFmTjhIZEF0b3UzOVRMRGQtU0lXRy1iOEpQVW16OXhNRmVTQnFnUjRBcjM2X09BMVhZTlRtM2wwV0tzUlFpb2RZcVEtOVB3cWE4Y05oSVhPNjU2UTNRUVRKTkZRNkdOV2VZUFRtYmJFM3dJSGJXYl9xODhITGVJSTEyT0oxeDN6bW91NW1zSnU1ZTRqazlPOHlyanhwVHBBUXNXZi1CQ0FESUNB?oc=5",
+   "source": "Europa Press",
+   "type": "news",
+   "expires": "2026-12-17"
+  },
+  {
+   "country": "Salvador",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "El estado de Maryland declara un estado de emergencia sin precedentes en EE.UU. por ataques informáticos",
+   "summary": "Zpráva z médií (španělsky, zdroj Diario El Mundo). Otevři zdroj pro podrobnosti.",
    "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHg5ZjdXTjl4Yjdtc3Q5SU1PMUZ5akQ4V2ltMlVvdVg0STYwcE5lbTNXUXR4ZlpRbU1rTTNITXpUZy1iZk1oYzg1NG1HQVhfekhzamMtWmNBYl9kc2VtT2xlamkxTkhsUGxNQTdHWG00Ykc1Q2RyTG5Nb2VtTlNrbWhxaEQtZENlMVZQSUpWRHJjR0toWFE5WHAxNXdxQU5ONWFMdUg0YVZfNXoxbjZadmkxZ0ZDd0dZRUZJMzFIMVc?oc=5",
-   "source": "El Heraldo Oaxaca",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS00zUlFSdWJfYzAza195MXJweGtlaFlDQy1NSmZXVDZfQTJSdEtJWUF0VXljTFBFY1o2OTlTTGhiTl9LLW11Vm5EMkNCYUdxUXBqdHRBN3hVQm1xMjFLVzJNdnBDU1MxUnM5elRkUjNSVUVSNk9zVU45aElYSHdtN0VZUTBoQ0pkTXJRNzlqQzB2RnJUbUM0bFpXOU5YLWdDMGdaNGpKNjIwMW82dHNFZTR2Zlc3cWhpd2RNVGN6N1czdm9scmJnbUR4Q2JGeDlfM25qcUozamxGSHZyNXg40gHfAUFVX3lxTE9LTTNSUVJ1Yl9jMDNrX3kxcnB4a2VoWUNDLU1KZldUNl9BMlJ0S0lZQXRVeWNMUEVjWjY5OVNMaGJOX0stbXVWbkQyQ0JhR3FRcGp0dEE3eFVCbXEyMUtXMk12cENTUzFSczl6VGRSM1JVRVI2T3NVTjloSVhId203RVlRMGhDSmRNclE3OWpDMHZGclRtQzRsWlc5TlgtZ0MwZ1o0ako2MjAxbzZ0c0VlNHZmVzdxaGl3ZE1UY3o3VzN2b2xyYmdtRHhDYkZ4OV8zbmpxSjNqbEZIdnI1eDg?oc=5",
+   "source": "Diario El Mundo",
    "type": "news",
    "expires": "2026-12-16"
   },
@@ -50,16 +88,40 @@
    "expires": "2026-12-16"
   },
   {
-   "country": "Mexiko",
+   "country": "Panama",
    "category": "Protesty a stávky",
    "severity": "info",
-   "title": "Mineros en huelga en México se abren a negociar con First Majestic",
-   "summary": "Zpráva z médií (španělsky, zdroj BNamericas). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2dSM1g2THNtYmxmaUZ3eVppVjlLMGUyNDhWakFyNjlaaVNaM1pxdXNIMFpIbzJzRmhNb3RjQzVYZGNuUGdZZGMyVENHOEIzS3lOOXJDS3F0Z21NdDJJbXhzUUdjOWpLUk1CMWhOaGRzZEpSNEJ3eGZtd0IxY1RCNHY3cGJzUnJPQ2tocmFrQzY1TXNNS2NybG9QT011U0VMdjljNzZ5UjA?oc=5",
-   "source": "BNamericas",
+   "title": "Panama car dealers strike recycling agreements",
+   "summary": "Zpráva z médií (anglicky, zdroj Recycling International). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTN1YkZGeFZCUlhfTmY0SzAtelZoLVpTTk10TWN0Tnh3YXRuczJnWTAwSFB0d25tbW5OZ2ZWLXc5VnJPMGlsYzBEdDAyTHlsM0wyU2xsQTh2Mi1qQmhZOUJaX1VwRHR5amJDRllNQTN4U1JjOGR0SEJqdXFQdzNldkdXRURRbGsxWlVlRnVhcTFqYkJpTHpSa0lGTzF2TC1hYm9SZ3FVWGYyNnlaRlZzamVhUmp4TjlpbGRaX0FTbGs4SUJmYzBz?oc=5",
+   "source": "Recycling International",
    "type": "news",
-   "expires": "2026-12-15"
+   "expires": "2026-12-16"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueo Hoy en Buenavista y Otras Zonas en CDMX: Alternativa Vial a Cierre de Calles y Avenidas",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOHpTTnNkSnV3Zk5kTUgxUkVHZzMyLUdpTTFOaFUza3p2RmlBbmpfY0lPUnpKQnBjYzdtQ2FSYVZ6alVIZGFJRlJPMjNHemZ1TldxZ2xCcHA5SDQ5UklEOXFRVHdOZmpFWlF0S3JGem13ZFQzYXgtVUNLUjFxZTlhd2ZIeXFYNmx0cmd6WGRYaXlmYVRzbHE3NDItMDhHRjFNa2JzMjVCMkpFMHUyWWpXYmpzRHVfVGdPSmY1dGlLZlFBLXNxMWtjNHREWTJIRTgxY2hWZXNVNWNEcFVuT09qOUNR?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2026-12-16"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueos en Oaxaca hoy viernes 11 de diciembre: Carreteras libres y cierres por obras en calles",
+   "summary": "Zpráva z médií (španělsky, zdroj El Heraldo Oaxaca). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHg5ZjdXTjl4Yjdtc3Q5SU1PMUZ5akQ4V2ltMlVvdVg0STYwcE5lbTNXUXR4ZlpRbU1rTTNITXpUZy1iZk1oYzg1NG1HQVhfekhzamMtWmNBYl9kc2VtT2xlamkxTkhsUGxNQTdHWG00Ykc1Q2RyTG5Nb2VtTlNrbWhxaEQtZENlMVZQSUpWRHJjR0toWFE5WHAxNXdxQU5ONWFMdUg0YVZfNXoxbjZadmkxZ0ZDd0dZRUZJMzFIMVc?oc=5",
+   "source": "El Heraldo Oaxaca",
+   "type": "news",
+   "expires": "2026-12-16"
   },
   {
    "country": "Kostarika",
@@ -84,6 +146,18 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-17"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Mineros en huelga en México se abren a negociar con First Majestic",
+   "summary": "Zpráva z médií (španělsky, zdroj BNamericas). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2dSM1g2THNtYmxmaUZ3eVppVjlLMGUyNDhWakFyNjlaaVNaM1pxdXNIMFpIbzJzRmhNb3RjQzVYZGNuUGdZZGMyVENHOEIzS3lOOXJDS3F0Z21NdDJJbXhzUUdjOWpLUk1CMWhOaGRzZEpSNEJ3eGZtd0IxY1RCNHY3cGJzUnJPQ2tocmFrQzY1TXNNS2NybG9QT011U0VMdjljNzZ5UjA?oc=5",
+   "source": "BNamericas",
+   "type": "news",
+   "expires": "2026-12-15"
   },
   {
    "country": "Mexiko",
@@ -228,30 +302,6 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-13"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Veraguas: AEVE condena asesinato de educadora y anuncia protestas contra la violencia de género",
-   "summary": "Zpráva z médií (španělsky, zdroj Panamá América). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-06",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNG9DLWlrdWI1OU9JR2N3VElnY2phc0pwa3VGNkxCRmZCZmlJb0VXOVRXejZYWlh4QmF3OFc1XzUtcDdTVFRJbHVaYnk5bFFUV213aU80WElva3pVS2FzNEdxc3hEblB3cW5qNzdybi1ubVN5TXg3X2J2RmVfRDZ5UFpzZURwZHFFcTEtb1oxMk9sUkYzZHhfS0RpOUU5TS14d0FkbktQVzNCTkt0TFJBU3JwVGhPTXZGUkpHdXE1ek9yZTNaQmtlckVIVFlrYlRKa1BkZlpBNzVlRTdYZU1j?oc=5",
-   "source": "Panamá América",
-   "type": "news",
-   "expires": "2026-12-11"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Magisterio se levanta por crimen de docente! AEVE anuncia protestas",
-   "summary": "Zpráva z médií (španělsky, zdroj CRÍTICA). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-06",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONkRoN21yY2tyNXhVZFdMNW5mbUVZaktxWkZ5b0tucGdFWXlvY0hpQWlTV3g5a0JaaElISkZMUlUxTG9pa3RtNTFpdzgtdXNUdzlRaVRxbndad09yRG1lSTZNYzE2djVKbjB5cm1GUU03NF90SzlKd0lhTlpPRnJMQVFjNkUzVlNQU3lMV3hiSTFZUnN1R0QwaE0zbDZ5dVh4Q09BSDMyQzRyWS1xLThzV3lBNNIBswFBVV95cUxONkRoN21yY2tyNXhVZFdMNW5mbUVZaktxWkZ5b0tucGdFWXlvY0hpQWlTV3g5a0JaaElISkZMUlUxTG9pa3RtNTFpdzgtdXNUdzlRaVRxbndad09yRG1lSTZNYzE2djVKbjB5cm1GUU03NF90SzlKd0lhTlpPRnJMQVFjNkUzVlNQU3lMV3hiSTFZUnN1R0QwaE0zbDZ5dVh4Q09BSDMyQzRyWS1xLThzV3lBNA?oc=5",
-   "source": "CRÍTICA",
-   "type": "news",
-   "expires": "2026-12-11"
   }
  ]
 }
