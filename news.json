@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-12T20:31:02+00:00",
+ "updated": "2026-12-13T19:47:37+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.5 – 110 km SW of Brisas Barra de Suchiate, Mexico",
+   "summary": "Zemětřesení o síle M4.5, hloubka asi 10 km (110 km SW of Brisas Barra de Suchiate, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 430 km.",
+   "date": "2026-12-13",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zs",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-16",
+   "lat": 13.86,
+   "lon": -92.98
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Sin paso en carreteras de México por bloqueos hoy 13 de diciembre",
+   "summary": "Zpráva z médií (španělsky, zdroj ADN 40). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXlwbTBFemJybnZseUh6YjRRaEdkRkR2U2tRZzJlYWRBTDVTWlZTempKZUZib2dHUVlJSTFRMlNUWkJZcjNZUWczaGxDUmhIR2x3cENkLVczZFlORUFGcmU4RzRVVXNYdXgwWFVlWko3MTVjYmw2bkotY2xOb2Z6YXdZOVhTR1JDYlBpSkpkV3YtdmlNVVM3RHoxZUx1ME53?oc=5",
+   "source": "ADN 40",
+   "type": "news",
+   "expires": "2026-12-18"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Gobernación niega intervención de Sheinbaum en bloqueo de cuentas a Samuel García y Rubén Rocha",
+   "summary": "Zpráva z médií (španělsky, zdroj Noroeste). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMEZpUHZSU2lOTlVsVlRzeVlfeFBIcnBjNU1ma1F0c2JrVEFGdmQtd201cE1nTlJUODFwYUZKS0d4Ym9rWWtaRWtVUEpTRWQ0SU9TTDlhcXh5d1ZFV0EzSG1tRnhsRHBoOHdRNW51WDdwVThKWV9leDUwMGltYXdwdlFKdE1URWNRWm5CR2J1NkxlR1hDclJCcElIb25WVkZmcTMxanUwRy0xQVI2aGVucXFkaVgzMDFXLVh1MjFzcmhoNTh5YVFaRHhHbmlWR3U4OXdILS1HLVNoZw?oc=5",
+   "source": "Noroeste",
+   "type": "news",
+   "expires": "2026-12-18"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "M3.5 earthquake strikes near Las Tablas, Panama",
+   "summary": "Zpráva z médií (anglicky, zdroj cedarnews.net). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2w2R054OFg5WjFkQkFFMEhBNjdUYmRQNEhicWR2SWl3d3ZmRkh0MlhTQlJrcWk1Ml9mMmItQjg0R0xvNFZZWHktckFxcm5JeUhNb2pwOXNLOE1nRWJ6dVJwOHFvRTEyODc3Z0pqSU55d3JiMlhrT3AzanRmU2lqZDRraHlISkVGa2dhQjZ4MHpybkZM?oc=5",
+   "source": "cedarnews.net",
+   "type": "news",
+   "expires": "2026-12-18"
+  },
   {
    "country": "Mexiko",
    "category": "Přírodní katastrofa",
@@ -19,11 +69,23 @@
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "pozor",
-   "title": "Auditoría de México pide bloqueo de cuentas bancarias de gobernadores por corrupción",
-   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
+   "title": "México solicita el bloqueo de las cuentas de dos gobernadores por presunta corrupción",
+   "summary": "Zpráva z médií (španělsky, zdroj MarketScreener España). Otevři zdroj pro podrobnosti.",
    "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOURVSExVYTlWcnFhR0xocEdsRzJqSUI2czRBRmJYT3FXSWdUd3N6RGhVR1UyQWMtQjFNUTZ3T05vNzVEOXNlLXhET21tWVhpc0ozd0hWaVJpRXhSRWZxNUZUNmRvbWwzS3c2OXhTSUFJRFBCN28tdzRLX2hjMkh1MFcxa1UxWDNtNGlhS21SVTZ6M3lVTy1NUTBfYUIyZ2hpNVpIY191RmJfMEl3ekhMbm5IazZlRWdXdDB4dzJXd2M1NlRCZDc2SnExUS1ZbjN5MHhF0gHuAUFVX3lxTFB5RVVwNG1zWDdHX09QeWVpQXp4OTZhamxzOF9VUzR1a2dNQXAzTzRESUFqT0hLYWwwbUpRV0Z4TlVvV0tQRng0U3BEUHRxZ0Zqcm1IMU1vNzFGUUk5Ujc0NmtaVEhIUHFNcFFSZzFweFk0bXN4SnBKSnYtdWF3VFg4dkpoYVJOVWxuVFNmcklTYnNTbjZUZlk0aktpQlpsRW1WdnlWbl96WWZ4bV9KNGZnRzlCamJMYS1vWG5acE9PRGNuSkNjNHh4clZ1WWMtRUx2LWd1clUzN1BZc2hjWGY3enlSWDc0VDVVQ3Ntd2c?oc=5",
-   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ0FIekluRTYwSHluZG90ZWpvNDBuMnc5ZUtNTFNLN1FXWnFjY3d6OHphMkY2RklwZ3k2TEk2bDhHZm9JZnJqdUtlN2JYNnJ3TXdPaXFNdnN1aUxVWHgxaWlVZ2Q5dlJ6LWpvY1BpT05uWXZZTlI3cjFmcFNISGRsQWg1U2h0V1FNOU5XMTNTZ1REQmJlemVzTklqcV9DbzBvTVRfT1kxRjA4Tjk1MXhZS096b1IxYm5uU3RWVllDTk5RSkRwbVN2VnJlSnA1c05sRWR6WmVONFY?oc=5",
+   "source": "MarketScreener España",
+   "type": "news",
+   "expires": "2026-12-17"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Federación Nacional de Pescadores de Panamá convoca a paro nacional desde el 5 de enero de 2027",
+   "summary": "Zpráva z médií (španělsky, zdroj Panamá América). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTUxQN3pGd1FhLVQxLVhQbXlXWHhnMXlpU042QWhaSnBHSmVYVGNYcVVRQlNqd0xmcFlQdDJmbThNNGJfYWFBTVJjazVqRXhhT1Y1MTNMZWUxVlpIcUZXLURvYzN0clAwbU5VNFpwQ3JYZWNfN0JLSmRxeVBJbk9RNHhFZGg3ZEE1NndnLTZRQXJvVVhrQ3hqVzhybEsyZzFmOEJjNFJxdVlja0IteVNEZjg1V2ZoOFBjSUZMaC1NS040M3RCVE5sQzRndXhtRzlKamgyWHA5Y1dGQ0ZUcFE?oc=5",
+   "source": "Panamá América",
    "type": "news",
    "expires": "2026-12-17"
   },
@@ -31,11 +93,11 @@
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "pozor",
-   "title": "México solicita el bloqueo de las cuentas de dos gobernadores por presunta corrupción",
-   "summary": "Zpráva z médií (španělsky, zdroj MarketScreener España). Otevři zdroj pro podrobnosti.",
+   "title": "Auditoría de México pide bloqueo de cuentas bancarias de gobernadores por corrupción",
+   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
    "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ0FIekluRTYwSHluZG90ZWpvNDBuMnc5ZUtNTFNLN1FXWnFjY3d6OHphMkY2RklwZ3k2TEk2bDhHZm9JZnJqdUtlN2JYNnJ3TXdPaXFNdnN1aUxVWHgxaWlVZ2Q5dlJ6LWpvY1BpT05uWXZZTlI3cjFmcFNISGRsQWg1U2h0V1FNOU5XMTNTZ1REQmJlemVzTklqcV9DbzBvTVRfT1kxRjA4Tjk1MXhZS096b1IxYm5uU3RWVllDTk5RSkRwbVN2VnJlSnA1c05sRWR6WmVONFY?oc=5",
-   "source": "MarketScreener España",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOURVSExVYTlWcnFhR0xocEdsRzJqSUI2czRBRmJYT3FXSWdUd3N6RGhVR1UyQWMtQjFNUTZ3T05vNzVEOXNlLXhET21tWVhpc0ozd0hWaVJpRXhSRWZxNUZUNmRvbWwzS3c2OXhTSUFJRFBCN28tdzRLX2hjMkh1MFcxa1UxWDNtNGlhS21SVTZ6M3lVTy1NUTBfYUIyZ2hpNVpIY191RmJfMEl3ekhMbm5IazZlRWdXdDB4dzJXd2M1NlRCZDc2SnExUS1ZbjN5MHhF0gHuAUFVX3lxTFB5RVVwNG1zWDdHX09QeWVpQXp4OTZhamxzOF9VUzR1a2dNQXAzTzRESUFqT0hLYWwwbUpRV0Z4TlVvV0tQRng0U3BEUHRxZ0Zqcm1IMU1vNzFGUUk5Ujc0NmtaVEhIUHFNcFFSZzFweFk0bXN4SnBKSnYtdWF3VFg4dkpoYVJOVWxuVFNmcklTYnNTbjZUZlk0aktpQlpsRW1WdnlWbl96WWZ4bV9KNGZnRzlCamJMYS1vWG5acE9PRGNuSkNjNHh4clZ1WWMtRUx2LWd1clUzN1BZc2hjWGY3enlSWDc0VDVVQ3Ntd2c?oc=5",
+   "source": "Infobae",
    "type": "news",
    "expires": "2026-12-17"
   },
@@ -124,18 +186,6 @@
    "expires": "2026-12-16"
   },
   {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Idespo-UNA: 3 de cada 4 personas consideran que las protestas y manifestaciones fortalecen la democracia",
-   "summary": "Zpráva z médií (španělsky, zdroj Delfino.cr). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTdlNGlIeHZ4X1JXaHU5NTN5TjVtMnhjMVYzZ1BBdF96WEQ2dWwzZVk3TXlBN3A4NC02akZkVTVqU0VmaHg3MmZ5R0EtUXdjdnVvZDNoOHZfTVRZZHJsUzBjYnNaUWItWDNKSHpubnEyZE5KLUowLVp3MlRfbXB0cVpfTjkxLXdhZGtTNzRoOU9MQ2lfcG9hQlk1ZzVpZkJSaFdwZjBtWEdCa0xNWExtdHB6TFNES09Nd2VrZVAzMVQyTk9Gc0F6U1V3?oc=5",
-   "source": "Delfino.cr",
-   "type": "news",
-   "expires": "2026-12-15"
-  },
-  {
    "country": "Paraguay",
    "category": "Cestovní doporučení",
    "severity": "info",
@@ -146,6 +196,18 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-17"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Idespo-UNA: 3 de cada 4 personas consideran que las protestas y manifestaciones fortalecen la democracia",
+   "summary": "Zpráva z médií (španělsky, zdroj Delfino.cr). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTdlNGlIeHZ4X1JXaHU5NTN5TjVtMnhjMVYzZ1BBdF96WEQ2dWwzZVk3TXlBN3A4NC02akZkVTVqU0VmaHg3MmZ5R0EtUXdjdnVvZDNoOHZfTVRZZHJsUzBjYnNaUWItWDNKSHpubnEyZE5KLUowLVp3MlRfbXB0cVpfTjkxLXdhZGtTNzRoOU9MQ2lfcG9hQlk1ZzVpZkJSaFdwZjBtWEdCa0xNWExtdHB6TFNES09Nd2VrZVAzMVQyTk9Gc0F6U1V3?oc=5",
+   "source": "Delfino.cr",
+   "type": "news",
+   "expires": "2026-12-15"
   },
   {
    "country": "Mexiko",
@@ -242,54 +304,6 @@
    "source": "El Mundo CR",
    "type": "news",
    "expires": "2026-12-13"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Inspecciones de EEUU de aguacate en México operan con normalidad tras suspensión por protestas",
-   "summary": "Zpráva z médií (španělsky, zdroj WPLG Local 10). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdmxGSEhoZjZudlZKbUlfUno1QzBXempvdjVWLUFibllvNGhFeWhDTkZlQTluT2VONmpvQVlSX3ZkSlBXTWZZcUduWm5rVGg1RzYxM21KYkRTM0EyWUJfYXpUWV84bE9rVHh4U2NWNHhSVmNNOUxCMlZKQXZnazg5bzhMbHVVLVBBNERjU2E5N2w3bTJHTXc1S0hNTEVqSmZaYUlaNWpSc05iNzhFS0gwUTg5RDRaSWZpeXN4a0dodnQ1dWE5UHg3ZDR0YzloczY3eGowTUVHMEs?oc=5",
-   "source": "WPLG Local 10",
-   "type": "news",
-   "expires": "2026-12-12"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "La desconfianza hacia el INE genera protestas en México y en EE.UU. rumbo a las elecciones de 2027",
-   "summary": "Zpráva z médií (španělsky, zdroj Yahoo). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkJXaGtPblZvYmROT0hnbW9lTXFlc2hOMVg1YmNHdy10SEpndmZJZE5qdGlPallJR3RmckF1TDJkT0VVVHJUWWpsOEx3REo0a1M3OEpIMXZhWThJM3RtOG9nMU5fdzVScnQ2WTRPeDFldXNueE1sRUV6T3lPM2RGbXpRVlRXQ1NMRVpNdkJIQmFwUnNtZlFPUQ?oc=5",
-   "source": "Yahoo",
-   "type": "news",
-   "expires": "2026-12-12"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Declara Arkansas estado de emergencia tras devastador tornado",
-   "summary": "Zpráva z médií (španělsky, zdroj Quadratín México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEJGZ3NqWUNfN2UyeTlkajVWcWFpWHprQ2VRZDVwUVYwNk1NMkhVZDJVVlRRcFUwVHF1ZERQTERQTU90b2ZkVGdIbm5OSHpVc1dJOE8tTmFYTV96d0owVW9ENkhIS2laVXIzYVUxOXJLdlpoVDFoRC1mT2l3YTJTMEtuZjBGcUtxX3V4RDRsRl90UWJGaE1VWWpn?oc=5",
-   "source": "Quadratín México",
-   "type": "news",
-   "expires": "2026-12-12"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Transportistas, Comuneros y Maestros Afectan Tráfico en CDMX: ¿Dónde Hay Bloqueo Hoy?",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVlBia0J3QVJTcUNQTFJrMV9aeWQ1YnlLeFBiMHpMREhoZnBLLTJhVkJIYWhSSzhjMXFOdG4wQU5ya1ZKWmxCMHg0bkVNeUxvRE9VUXJpb1pnTUtJYUZKaURiTU5fdHNfNE1iMDNfc2lSWE5CMWF2bTZHd3ZwcE50YW5OcVdhN0Y0OEhYRnVTX1F2c0UwQWUtb0Frb2VyQlJmc1VIWmg2Y2c5ZGppQklWWGJxbTZDZDNkTkxOd3QtYkhyR1psZHkyZjBwNFl2UmU2LXJ5cw?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-12"
   },
   {
    "country": "Guatemala",
