@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-16T00:57:45+00:00",
+ "updated": "2026-12-16T15:52:02+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M5.4 – 91 km SW of El Palmarcito, Mexico",
+   "summary": "Zemětřesení o síle M5.4, hloubka asi 48 km (91 km SW of El Palmarcito, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 300 km.",
+   "date": "2026-12-16",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-19",
+   "lat": 14.99,
+   "lon": -93.89
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Accidentes, Choques y Bloqueos: Estas Son las Afectaciones en la México-Querétaro",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTFpLdzV3SnJyaDhMUnVCQ0VkR3VwckNITVoxZlJtbVdkWjBEMWxLOWJMa0RLRXlwZEJRZlpvS3RhMlh3UWw5LWNWUEZBWHNsUXlvei1rdTNWbjBIN2p0VDhKcUloeHNHTVp1eVlXU3ctRGZyVnVvMlliS29BRkhhS25YNkI0bmJXazFxMFpldnZmSTRxQUw3ZWVEWV8wSDVldXdyMWYzNENsbE90bHFkaFg2U1p4cUNNcksyRTNWVDZOMFpKRUVYdHJDN283alRJeFlPZk84R1RsZkc3Wm9rLUk3ZURlemxRX2pVZ0lQVl9UYWJnczhpRGR0N1M4Q3c?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2026-12-21"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Protestas paralizan el Centro Histórico; jubilados del IPN y vecinos toman las calles",
+   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWtXcFUzOUJRX01VdGp3T2trenByb25sZzVCSjE5ekczNzhRdFJTV21YSWZwbWZEbVZmVDFuQTNfZFlvcEp3bFBuYnRVU0FYejJiM1ZtT3R1ZE9wMFczZ0VVZ0NQZ0Y2YlhBcUR0a1VvVExHNjJ5d050eXlrbllpSURReC1CbUZDQU1BVkxVbjJYeGxPZW1TRjZmT1YxMkJLWFlUcC1ISF9VWVd3REhjX3ZQYlhDUVkxaHNlXzg1alhxZVRvVTdHRl9OZkE?oc=5",
+   "source": "El Sol de México",
+   "type": "news",
+   "expires": "2026-12-21"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Samuel García acude a la ASF tras bloqueo de cuentas de la UIF",
+   "summary": "Zpráva z médií (španělsky, zdroj El Informador). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdUdVUnlzejFoTEtsWVNxb20xd0NJM0pnMGRXVi01TnllajZ0UzBDLW5uX2lRWVlteXRQQTlDZnFBQXduUUEwdldMM01wS0hvSTcwQVpTQnhaOFZQZ09YNHYtMWN2V0J3ejAySDI1Y1dueUhmeUtQN2R0cXAtOFBPVUh0MWtSdDNaQ0o5LVZJanBUUGQtamVpdkZqNzlNRXE0UkFoQktLZWVCV1BlS09TMnNrNzZROVY1b2lhNEE2MFhMbjZmZzhfeDg2TzBiMkV6aEZwWWFLSdIB3AFBVV95cUxQZk00akVvaE03bU1xdXNQUnNES1NvazBvQkhHVHhEVHZGdnVZNUF4bFNBZzd1LS1kVUZBc29RMWs5NGFRaWk2Wm9GdnBZUlNleVVsTU1aWE5LSEJxMXNudVVJd1l5dHBseHh6RndyWnJKX0xhX1phSklIT3p1aVNsdVNfSTAyTU5PRmlQR3VPbGUta0lZUlZjZ0gyZi1YRWJCdXdUTnNqbUhXdXE5cVg3aUxaQ05GcnlWU0pQb1N5SXJyVmNIeTRpV29qaGxwZ0M3d2pHTS0zM0FxdU9V?oc=5",
+   "source": "El Informador",
+   "type": "news",
+   "expires": "2026-12-21"
+  },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
@@ -12,30 +62,6 @@
    "source": "Quadratín México",
    "type": "news",
    "expires": "2026-12-21"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "¿Dónde Hay Bloqueo Hoy en CDMX? Marchas y Protestas Afectan Estas Zonas el 15 de Diciembre 2026",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQXy1pQW11bV9pLWpqUk92aFlMT1FtV0VuUlNiRlk2Y1RQTDgtTWdYclZJWEhrclZOeGE1UjU3ak5wRE5TTG9UYjRhX1lnUGlqM09BVmZ6MFJvMWRXdTJ6eDFzSURENWlNUmVzRlVVUGxhbE5sSm82UkxWQTNuUjBLQWM3SWl0blFMOWZURmtjRW5XS0pVTGdfd3FUVk1EMXZqd0M0UXE2eEdYY3k3R3loQ08tLUkyX1BkOFU1ZWVqRGpham94dkZFZDdPTUFlalVXakZvYnpPaw?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-20"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Hacienda confirma que UIF promovió bloqueo de cuentas a ocho personas y ocho empresas",
-   "summary": "Zpráva z médií (španělsky, zdroj La Jornada Maya). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVVhdGdVcFNIdEs3S0NFeThkX2NKTzhJLWwxengwZ1NSMHdSa1V6U0NGOUFNTEpBZ2E1aGdxTWRxdkVuUTV3bVZONkJMUUxmamE2dm0zSXg0S0t4M2E0LUI5d1pDMzU3OG1WY0cxNE1RbUN0dmREakVYSHFvRWpGb0JjLUIzbDg4SXA4cXRERmd5MEt4ZFhSQ2hUVzl5RkVyNWhxbjFfWHBCdHRqZHpFd1NEbFdfZUNRcHFVMVVOZkxadw?oc=5",
-   "source": "La Jornada Maya",
-   "type": "news",
-   "expires": "2026-12-20"
   },
   {
    "country": "Guatemala",
@@ -60,6 +86,30 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-22"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "¿Dónde Hay Bloqueo Hoy en CDMX? Marchas y Protestas Afectan Estas Zonas el 15 de Diciembre 2026",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQXy1pQW11bV9pLWpqUk92aFlMT1FtV0VuUlNiRlk2Y1RQTDgtTWdYclZJWEhrclZOeGE1UjU3ak5wRE5TTG9UYjRhX1lnUGlqM09BVmZ6MFJvMWRXdTJ6eDFzSURENWlNUmVzRlVVUGxhbE5sSm82UkxWQTNuUjBLQWM3SWl0blFMOWZURmtjRW5XS0pVTGdfd3FUVk1EMXZqd0M0UXE2eEdYY3k3R3loQ08tLUkyX1BkOFU1ZWVqRGpham94dkZFZDdPTUFlalVXakZvYnpPaw?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2026-12-20"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Hacienda confirma que UIF promovió bloqueo de cuentas a ocho personas y ocho empresas",
+   "summary": "Zpráva z médií (španělsky, zdroj La Jornada Maya). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVVhdGdVcFNIdEs3S0NFeThkX2NKTzhJLWwxengwZ1NSMHdSa1V6U0NGOUFNTEpBZ2E1aGdxTWRxdkVuUTV3bVZONkJMUUxmamE2dm0zSXg0S0t4M2E0LUI5d1pDMzU3OG1WY0cxNE1RbUN0dmREakVYSHFvRWpGb0JjLUIzbDg4SXA4cXRERmd5MEt4ZFhSQ2hUVzl5RkVyNWhxbjFfWHBCdHRqZHpFd1NEbFdfZUNRcHFVMVVOZkxadw?oc=5",
+   "source": "La Jornada Maya",
+   "type": "news",
+   "expires": "2026-12-20"
   },
   {
    "country": "Nikaragua",
