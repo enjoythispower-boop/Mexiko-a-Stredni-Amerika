@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T15:52:02+00:00",
+ "updated": "2026-12-17T11:30:26+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueo en Córdoba deja varadas más de 10 mil unidades de carga",
+   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXlKYXJqaXRqZkxlQXlPSmFQVTJITUY2UTdJZnJiQWVqWEJzX1VfMmM5Yy1uZDdzNHFISHBOY3BtbFVFOHZZSkt0Wk1IWXFReGNMVDBBdF9va0NoNXhrVFJ0a0lwb3p6X1FMczFiS0xCME1NWjlNUER6Sko0LUZ5MXFDaE4zVU5jQ2RYMXVUNEJKcFZHOGxWUnhuRjM3eFlxWWlybjE5LXBMbjQxc01Uc3Rn?oc=5",
+   "source": "El Sol de México",
+   "type": "news",
+   "expires": "2026-12-22"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Porter Pilots Could Strike Thursday, Putting Canada Flights to Costa Rica at Risk",
+   "summary": "Zpráva z médií (anglicky, zdroj The Tico Times). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenJXdVVwcXdqVzBwTkZocmY3M2RIUXJWT045OU5Jb2F3MXIxN215QUY4YXd4UU9EcVpsb3h0dUxlWW1yYVpnS25IQTlOczIxcUJFZlVDS1F6Rzd0Tm1HSmJWczdRVmw1VXU4TUtEY05aUWlVcWhaRnN2Q1E4YlBQN2VjU3ptVUE?oc=5",
+   "source": "The Tico Times",
+   "type": "news",
+   "expires": "2026-12-22"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Eloy Alfaro de Alba cuestiona el bloqueo en la elección del próximo secretario general de la ONU",
+   "summary": "Zpráva z médií (španělsky, zdroj La Estrella de Panamá). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdENNRldJZ09jOEJndUVJdlhCakxNVzRXUEJ0dWlKZG9VaDV6OW9BWlpSN3EwbUp4emRlRHdJTkl3Qmo2MmstbDlQZGg3RnBpTEF3UTZVNFFlaHN2STA1ZWp0dmJoLXJGRlR4TGg3QWpzdVlIZ053N2cxWWVWNzM3bmUzb3NlRHl6UFNJVUlBM1VwZ3hMTThwNmIxM1RxdU91bm1QdXJkelI1OVdTWkRNbHBXN2lPLWRRTjFHVWFUNDdXck9xSFFzTHJQb2JyYjZOTHMza3lIQjFvTGfSAeABQVVfeXFMUEVzejRpa0EwbGtTbzRuWWxfUEhRYndsMjdLTjFGdEdYTFZVTE51cnRUeG9tbVQzY0h4OGdlM0tGSXhQYUxUX1l1Z1dQb3ZnSWVKeW12ckF0T0g2Vzk1RVJLRzdpTVFTVHBmOFVvU2ZYOWxtcHg0TFpvMHpOQkxvLVpPdmFKRnU3TWtDQlA0VkctWkpDd1VWMFNWVG43TGxfeHd4enRZMzlkaVp5cURUMThvMFphT0tmZTdFZEhIQmlXdElhZUo5M192dDA0M0ZnUTh2aGN4N29RMmVzUllseVA?oc=5",
+   "source": "La Estrella de Panamá",
+   "type": "news",
+   "expires": "2026-12-22"
+  },
   {
    "country": "Mexiko",
    "category": "Přírodní katastrofa",
@@ -14,6 +50,78 @@
    "expires": "2026-12-19",
    "lat": 14.99,
    "lon": -93.89
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Presidenta de México se pronuncia contra el bloqueo energético en Cumbre G20",
+   "summary": "Zpráva z médií (španělsky, zdroj Ministerio de Relaciones Exteriores de Cuba). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnA3bE1oUGxURVpPS2dHQnA4dm5oZTlwQXpOYWZhLXFQbjRaNUVvODNQUFNTcDZUMlN1T2FVU0h0VldIZkZGT2x4cDZKR3pMbW9WV1Q2S3g4TTh5YlBNdkpYeFJENjBvT29XVThzRF9XQWNzSzB2SlFrZHJCYUd0R1ZLR2kyNnItNktUTm0yTGRfUGlORFNPVFlGMktLV3plWlpqdlNzS1hhQXN0WWZHclU5eTQ2ZS02X1cw?oc=5",
+   "source": "Ministerio de Relaciones Exteriores de Cuba",
+   "type": "news",
+   "expires": "2026-12-21"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Samuel García pide audiencia en la UIF por bloqueo de cuentas, pero le rechazan escrito",
+   "summary": "Zpráva z médií (španělsky, zdroj Expansión Política). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1FhQkVwdFp1N1FMQWJfd1ZQX3NYQWE0Y01nY0p0NnhlZTlMMjVBSnpxNkl5R2R0OVI2Sk5zUmxMTmM1ekxieWx0VVdtNWd3SWRFMnREb2JEcnRzRktHRWt3aDV2S0xPV3RydEZhZXRoX09vY25fa05WNEd1QkpXcEo4YnhXRnhZMmtsN25jTVJXSkJDSTRxQVk0T05DWV9a0gGuAUFVX3lxTE1ZTWpYRXI0LWVRS1p5NHlPQnE4dWNZQ1EtUFpBYlNNNmhZRFVfc2VGbTFGRE4xRjhjZWZxaVd5aVBXT2xfMk95Tm9aSTBsdXdra0tMS3pGREVrVm9FMDBONVJUa1dFUzNfMFJ3VWtLWDZvWHpMSnpOLWxDeEctRWR1VUpMSEZTUzRTVVlKd0k2eEltUURpTjN0aHN6STFNdkFJZnZYMUZDdDNVZUVNUQ?oc=5",
+   "source": "Expansión Política",
+   "type": "news",
+   "expires": "2026-12-21"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Panamá extiende estado de emergencia por terremoto hasta junio de 2027",
+   "summary": "Zpráva z médií (španělsky, zdroj Telemetro). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG1PYVQ1WklfZzc2S0VwaEZjdWhpY0ZhVWFlMWVTRkdjWFlvZ1VRMjJINDRGX2x1RzYzd210VXlSOEdjUXU3NkZuY2FScTVuaFZNaldIR0tXTUFnRV9uSkc3ZHVlLTJsQnJfVXB3bDBjd1pwdEpQbnZ2S2hROFZEMldYeXJIdXdOVEZlaUV2NWUxNS0xbUpSby05LW1LNEhOUWfSAacBQVVfeXFMUERPNDEyUFBtUWdkY1EwbEJBTWE0dlQ1d0VPbTJ2WG9aNmxGQVg2aHNYZVdTRV8zdjhQRzZsYmRaQjFVMDd1SzZHdl9hOVNRb3NadUZZbHZST2QycHBIWW56eTVyWTFsZUVTQTNERElZWDBFU2dRVUxSSmsydmJfZGFpMnBCNWUwMWN3V3Z1MU9iYll1YUtjbEdhc2swQTBCcGk5OTJhMm8?oc=5",
+   "source": "Telemetro",
+   "type": "news",
+   "expires": "2026-12-21"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Panamá extiende estado de emergencia y aumenta a US$500 millones los fondos para atender daños por terremoto",
+   "summary": "Zpráva z médií (španělsky, zdroj El Nuevo Diario). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb2lsVU1Nb0JGeHF1RlhBS0lZQ0VUdFVTZF9iLVZ5cHJOS1NuNHV6cU5NcHZpX2Qyd25VUmtMYVV3R1JkcldWejBMcDhRa1RtVGdEN2tDTGV3bTlKQUZlQ3Boc1BFODVFcW95SXZJTEF6MkV0V1MtaVltMWxKMVpIVGhKRXV0V0Y3bTVjdldMdVFzZkJaYlVhSHNsNTBaYzB2Z014VU5UWHlQQVNyamN3dkY3b1FHanJhTUhlSkhHRjVVTVlzUVVJa3ZkWjZqVWdXbHlr?oc=5",
+   "source": "El Nuevo Diario",
+   "type": "news",
+   "expires": "2026-12-21"
+  },
+  {
+   "country": "Panama",
+   "category": "Cestovní doporučení",
+   "severity": "info",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Panama)",
+   "summary": "Co se změnilo: Removal of information about an earthquake in Panama ('Warnings and insurance' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-16",
+   "url": "https://www.gov.uk/foreign-travel-advice/panama",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-23"
+  },
+  {
+   "country": "Ekvádor",
+   "category": "Cestovní doporučení",
+   "severity": "pozor",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Ekvádor)",
+   "summary": "Co se změnilo: Updated information about the state of emergency ('Warnings and insurance' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-16",
+   "url": "https://www.gov.uk/foreign-travel-advice/ecuador",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-23"
   },
   {
    "country": "Mexiko",
@@ -74,18 +182,6 @@
    "source": "Agencia Guatemalteca de Noticias | AGN",
    "type": "news",
    "expires": "2026-12-20"
-  },
-  {
-   "country": "Ekvádor",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Ekvádor)",
-   "summary": "Co se změnilo: Updated information following the Ecuadorean government's declaration of a 90-day nationwide state of emergency due to the effects of El Niño, particularly in coastal provinces ('Warnings and insurance' and 'Safety and security' pages). (text ze zdroje v angličtině)",
-   "date": "2026-12-15",
-   "url": "https://www.gov.uk/foreign-travel-advice/ecuador",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-22"
   },
   {
    "country": "Mexiko",
@@ -158,34 +254,6 @@
    "source": "El Norte",
    "type": "news",
    "expires": "2026-12-19"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M5.1 – 5 km NE of San Andrés Paxtlán, Mexico",
-   "summary": "Zemětřesení o síle M5.1, hloubka asi 10 km (5 km NE of San Andrés Paxtlán, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 60 km.",
-   "date": "2026-12-13",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-16",
-   "lat": 16.25,
-   "lon": -96.47
-  },
-  {
-   "country": "Mexiko",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M4.5 – 110 km SW of Brisas Barra de Suchiate, Mexico",
-   "summary": "Zemětřesení o síle M4.5, hloubka asi 10 km (110 km SW of Brisas Barra de Suchiate, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 430 km.",
-   "date": "2026-12-13",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zs",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-16",
-   "lat": 13.86,
-   "lon": -92.98
   },
   {
    "country": "Panama",
@@ -270,78 +338,6 @@
    "source": "Europa Press",
    "type": "news",
    "expires": "2026-12-17"
-  },
-  {
-   "country": "Salvador",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "El estado de Maryland declara un estado de emergencia sin precedentes en EE.UU. por ataques informáticos",
-   "summary": "Zpráva z médií (španělsky, zdroj Diario El Mundo). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS00zUlFSdWJfYzAza195MXJweGtlaFlDQy1NSmZXVDZfQTJSdEtJWUF0VXljTFBFY1o2OTlTTGhiTl9LLW11Vm5EMkNCYUdxUXBqdHRBN3hVQm1xMjFLVzJNdnBDU1MxUnM5elRkUjNSVUVSNk9zVU45aElYSHdtN0VZUTBoQ0pkTXJRNzlqQzB2RnJUbUM0bFpXOU5YLWdDMGdaNGpKNjIwMW82dHNFZTR2Zlc3cWhpd2RNVGN6N1czdm9scmJnbUR4Q2JGeDlfM25qcUozamxGSHZyNXg40gHfAUFVX3lxTE9LTTNSUVJ1Yl9jMDNrX3kxcnB4a2VoWUNDLU1KZldUNl9BMlJ0S0lZQXRVeWNMUEVjWjY5OVNMaGJOX0stbXVWbkQyQ0JhR3FRcGp0dEE3eFVCbXEyMUtXMk12cENTUzFSczl6VGRSM1JVRVI2T3NVTjloSVhId203RVlRMGhDSmRNclE3OWpDMHZGclRtQzRsWlc5TlgtZ0MwZ1o0ako2MjAxbzZ0c0VlNHZmVzdxaGl3ZE1UY3o3VzN2b2xyYmdtRHhDYkZ4OV8zbmpxSjNqbEZIdnI1eDg?oc=5",
-   "source": "Diario El Mundo",
-   "type": "news",
-   "expires": "2026-12-16"
-  },
-  {
-   "country": "Salvador",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Haiti - FLASH : El Salvador uses attack drones to locate, track and strike terrorists with precision (video)",
-   "summary": "Zpráva z médií (anglicky, zdroj HaitiLibre.com). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYU9HaW5NRTBNWTBjcUx2TEx3WXFnRF9wVWhQODRjUTVRRVJGeFlqUW1yMXRtLU1rMHZvY1hQU09UakFBcVVZaEZsS0pUckgwUndadmoyaXNIRjEwZHlvTFJER2RVa3FqSm9DZkxxMU9zQVltLTlpUmxCZWwxTGJBQzI2UXJpTW9NellyYl9TdlN3aHk1NmRPR0RSdXNhUnlzR1ZfRG1nbG1BaHBpSmpGRThpM0RDM1Zha0RIZDFlaklXYVhyc19FNkdIVlJvREp1S3ZvUFI1RTVDZmhOdEk5Qw?oc=5",
-   "source": "HaitiLibre.com",
-   "type": "news",
-   "expires": "2026-12-16"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "¿Apoyan los costarricenses las protestas contra el Gobierno? Dos encuestas revelan la importancia de cómo se formula una",
-   "summary": "Zpráva z médií (španělsky, zdroj El Mundo CR). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRjRmQmNZYWQyWXo1bTE1ODRZYkVkXzRHY2V3ZzR1WE9PbENvcTgzR0pCUEoyazI1TkJnUHMwbmFMNGJhSGtYOS11cU1DdUc3QlI5M3ZPU3RxQW9CN3luS2wtVXdsakFqYXBaeTBBUHRwOERrTWxabmdIby1MZW1UNF92a18zWV8xN3BRcEJrMjJrcVIxejdCRnhabVkxazU4dzd4NGJMS3VFcTY4RkFVck01RUNBOWVlYTlDeEtLcUNmTVZtd3hVUGdnQ21UeGRqSjN4dnNENlc0dEk3ZUdQYzk4ODBoN3ZBUXg5VTdmQQ?oc=5",
-   "source": "El Mundo CR",
-   "type": "news",
-   "expires": "2026-12-16"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Panama car dealers strike recycling agreements",
-   "summary": "Zpráva z médií (anglicky, zdroj Recycling International). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTN1YkZGeFZCUlhfTmY0SzAtelZoLVpTTk10TWN0Tnh3YXRuczJnWTAwSFB0d25tbW5OZ2ZWLXc5VnJPMGlsYzBEdDAyTHlsM0wyU2xsQTh2Mi1qQmhZOUJaX1VwRHR5amJDRllNQTN4U1JjOGR0SEJqdXFQdzNldkdXRURRbGsxWlVlRnVhcTFqYkJpTHpSa0lGTzF2TC1hYm9SZ3FVWGYyNnlaRlZzamVhUmp4TjlpbGRaX0FTbGs4SUJmYzBz?oc=5",
-   "source": "Recycling International",
-   "type": "news",
-   "expires": "2026-12-16"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Bloqueo Hoy en Buenavista y Otras Zonas en CDMX: Alternativa Vial a Cierre de Calles y Avenidas",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOHpTTnNkSnV3Zk5kTUgxUkVHZzMyLUdpTTFOaFUza3p2RmlBbmpfY0lPUnpKQnBjYzdtQ2FSYVZ6alVIZGFJRlJPMjNHemZ1TldxZ2xCcHA5SDQ5UklEOXFRVHdOZmpFWlF0S3JGem13ZFQzYXgtVUNLUjFxZTlhd2ZIeXFYNmx0cmd6WGRYaXlmYVRzbHE3NDItMDhHRjFNa2JzMjVCMkpFMHUyWWpXYmpzRHVfVGdPSmY1dGlLZlFBLXNxMWtjNHREWTJIRTgxY2hWZXNVNWNEcFVuT09qOUNR?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-16"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Bloqueos en Oaxaca hoy viernes 11 de diciembre: Carreteras libres y cierres por obras en calles",
-   "summary": "Zpráva z médií (španělsky, zdroj El Heraldo Oaxaca). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHg5ZjdXTjl4Yjdtc3Q5SU1PMUZ5akQ4V2ltMlVvdVg0STYwcE5lbTNXUXR4ZlpRbU1rTTNITXpUZy1iZk1oYzg1NG1HQVhfekhzamMtWmNBYl9kc2VtT2xlamkxTkhsUGxNQTdHWG00Ykc1Q2RyTG5Nb2VtTlNrbWhxaEQtZENlMVZQSUpWRHJjR0toWFE5WHAxNXdxQU5ONWFMdUg0YVZfNXoxbjZadmkxZ0ZDd0dZRUZJMzFIMVc?oc=5",
-   "source": "El Heraldo Oaxaca",
-   "type": "news",
-   "expires": "2026-12-16"
   },
   {
    "country": "Paraguay",
