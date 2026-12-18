@@ -1,15 +1,39 @@
 {
- "updated": "2026-12-17T11:30:26+00:00",
+ "updated": "2026-12-18T11:01:21+00:00",
  "items": [
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "pozor",
-   "title": "Bloqueo en Córdoba deja varadas más de 10 mil unidades de carga",
-   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
+   "title": "Samuel García asegura tener amparo que levanta de “inmediato” bloqueo de cuentas de la UIF; niega viaje a Texas",
+   "summary": "Zpráva z médií (španělsky, zdroj vanguardia.com.mx). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVVobkJrbFFQVWJ4SXJzdzVLUGpjYVpQTnlQNFZ3UDFBOGJZczBRZFM1dmNNZzZCZmNnazhlSUpMVWpPUE1ZSFNicnJMbUptd1ZVdVlSUXZhbmJzVnExT2F2NlVNRlM5b1czM0lNMDEyNUpFN0JPZGp0OVJ2TGFFUFY3dUxjWkIzazRuM0l1M2dqaWhfN18ta2xVVEh6RHZpUno5MlRmWWNnTVZKVHFDXzdkcmZkME42LVpFbmRJaHdmb1NmTEtJWlNqVjNvZ2g2LVhfS2Rjek1YQVV4ZXg2WFNtS0VOY0dXZDJnRC05QURZdDQ?oc=5",
+   "source": "vanguardia.com.mx",
+   "type": "news",
+   "expires": "2026-12-23"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Luego de Dos Días, Comerciantes Retiran Bloqueo en Eje Central en la CDMX",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2E3Qlgza24tYzhkTHJRQjRrcF9YRmpkQ3hBQWl2VUlNLTFndDd3YlRQNnl0UUpYdURIcE1sdzdPR09aVmFDbUpvRE1FcUVWNTdzbnQzYi1Bb2xrOE1hd1VXbmRJVjBpcjVsVC05ZXFQOWt3R0lJWmExRmdUN194NllZSloyZHNLT0steXRLVE1YNm45RjFsVFdTWmE3b0EwbmMwRGplOVFXckhiaGlrRzBOSXpaaERoNzVqazU1X29DdnBMLTk4OUE1OGg?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2026-12-23"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "GAFI pide a México no depender del bloqueo de cuentas de la UIF, en medio de casos de Samuel García y Rocha Moya",
+   "summary": "Zpráva z médií (španělsky, zdroj EL CEO). Otevři zdroj pro podrobnosti.",
    "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXlKYXJqaXRqZkxlQXlPSmFQVTJITUY2UTdJZnJiQWVqWEJzX1VfMmM5Yy1uZDdzNHFISHBOY3BtbFVFOHZZSkt0Wk1IWXFReGNMVDBBdF9va0NoNXhrVFJ0a0lwb3p6X1FMczFiS0xCME1NWjlNUER6Sko0LUZ5MXFDaE4zVU5jQ2RYMXVUNEJKcFZHOGxWUnhuRjM3eFlxWWlybjE5LXBMbjQxc01Uc3Rn?oc=5",
-   "source": "El Sol de México",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcGlDN3pRTm1qQ2M4d1lzV0t6eUVWTzlfT0dEQnF0a0xkVFRfU3dnZTVPQVg0eXZ6ekdGYl95TXhZbUJfM1dMODRIb2Viak9TMUJTWjNKWG5mN0hpZEU0dnR4TGROVE44OWJZYmVFX3l2UDh4a1U5b19KVHFGVFh4NDFCaVdLYm0zN2hvMjhzdmRkcEFVY19oaVpsNEV1N2pFd0d5TURub1VGZjE1d0dlRE5sQ0RlMGR1Ti0tZ1BGUFc1RnhuUG1ycTFzRVNCdThWdkxuQ1N3?oc=5",
+   "source": "EL CEO",
    "type": "news",
    "expires": "2026-12-22"
   },
@@ -38,6 +62,42 @@
    "expires": "2026-12-22"
   },
   {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Navarro abre diálogo con los pescadores en medio de anuncio de huelga",
+   "summary": "Zpráva z médií (španělsky, zdroj Panamá América). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOF9vQkdKRVZraUZTR0YtajBBWm1GSzF2VzVsSmxBSDlNSS1yTG5ManRSdlI1YkY4UktYWjhQWmFMYWNNcmpKR3FOck1WSGdmekpubFBpWFhrc0JOcFh3ZVVCcDh4b0ZzdWY2S1JCcHc3LWc2MkxKN05BYjZXV2FBSFZ1TFhXR1B4Z1N0a0Q5aXJId0xmZTBrQmxVZlE1WWZ5d2hDMG9oTmRxanByZVZpcTJnZ0FQcGFlVmhR?oc=5",
+   "source": "Panamá América",
+   "type": "news",
+   "expires": "2026-12-22"
+  },
+  {
+   "country": "Paraguay",
+   "category": "Cestovní doporučení",
+   "severity": "pozor",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Paraguay)",
+   "summary": "Co se změnilo: New information about possible severe weather due to El Nino, from late 2026 to April 2027 ('Safety and security' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-17",
+   "url": "https://www.gov.uk/foreign-travel-advice/paraguay",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-24"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueo en Córdoba deja varadas más de 10 mil unidades de carga",
+   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXlKYXJqaXRqZkxlQXlPSmFQVTJITUY2UTdJZnJiQWVqWEJzX1VfMmM5Yy1uZDdzNHFISHBOY3BtbFVFOHZZSkt0Wk1IWXFReGNMVDBBdF9va0NoNXhrVFJ0a0lwb3p6X1FMczFiS0xCME1NWjlNUER6Sko0LUZ5MXFDaE4zVU5jQ2RYMXVUNEJKcFZHOGxWUnhuRjM3eFlxWWlybjE5LXBMbjQxc01Uc3Rn?oc=5",
+   "source": "El Sol de México",
+   "type": "news",
+   "expires": "2026-12-22"
+  },
+  {
    "country": "Mexiko",
    "category": "Přírodní katastrofa",
    "severity": "info",
@@ -50,6 +110,42 @@
    "expires": "2026-12-19",
    "lat": 14.99,
    "lon": -93.89
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Panamá extiende estado de emergencia por terremoto hasta junio de 2027",
+   "summary": "Zpráva z médií (španělsky, zdroj Telemetro). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG1PYVQ1WklfZzc2S0VwaEZjdWhpY0ZhVWFlMWVTRkdjWFlvZ1VRMjJINDRGX2x1RzYzd210VXlSOEdjUXU3NkZuY2FScTVuaFZNaldIR0tXTUFnRV9uSkc3ZHVlLTJsQnJfVXB3bDBjd1pwdEpQbnZ2S2hROFZEMldYeXJIdXdOVEZlaUV2NWUxNS0xbUpSby05LW1LNEhOUWfSAacBQVVfeXFMUERPNDEyUFBtUWdkY1EwbEJBTWE0dlQ1d0VPbTJ2WG9aNmxGQVg2aHNYZVdTRV8zdjhQRzZsYmRaQjFVMDd1SzZHdl9hOVNRb3NadUZZbHZST2QycHBIWW56eTVyWTFsZUVTQTNERElZWDBFU2dRVUxSSmsydmJfZGFpMnBCNWUwMWN3V3Z1MU9iYll1YUtjbEdhc2swQTBCcGk5OTJhMm8?oc=5",
+   "source": "Telemetro",
+   "type": "news",
+   "expires": "2026-12-21"
+  },
+  {
+   "country": "Panama",
+   "category": "Cestovní doporučení",
+   "severity": "info",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Panama)",
+   "summary": "Co se změnilo: Removal of information about an earthquake in Panama ('Warnings and insurance' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-16",
+   "url": "https://www.gov.uk/foreign-travel-advice/panama",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-23"
+  },
+  {
+   "country": "Ekvádor",
+   "category": "Cestovní doporučení",
+   "severity": "pozor",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Ekvádor)",
+   "summary": "Co se změnilo: Updated information about the state of emergency ('Warnings and insurance' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-16",
+   "url": "https://www.gov.uk/foreign-travel-advice/ecuador",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-23"
   },
   {
    "country": "Mexiko",
@@ -79,18 +175,6 @@
    "country": "Panama",
    "category": "Protesty a stávky",
    "severity": "pozor",
-   "title": "Panamá extiende estado de emergencia por terremoto hasta junio de 2027",
-   "summary": "Zpráva z médií (španělsky, zdroj Telemetro). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG1PYVQ1WklfZzc2S0VwaEZjdWhpY0ZhVWFlMWVTRkdjWFlvZ1VRMjJINDRGX2x1RzYzd210VXlSOEdjUXU3NkZuY2FScTVuaFZNaldIR0tXTUFnRV9uSkc3ZHVlLTJsQnJfVXB3bDBjd1pwdEpQbnZ2S2hROFZEMldYeXJIdXdOVEZlaUV2NWUxNS0xbUpSby05LW1LNEhOUWfSAacBQVVfeXFMUERPNDEyUFBtUWdkY1EwbEJBTWE0dlQ1d0VPbTJ2WG9aNmxGQVg2aHNYZVdTRV8zdjhQRzZsYmRaQjFVMDd1SzZHdl9hOVNRb3NadUZZbHZST2QycHBIWW56eTVyWTFsZUVTQTNERElZWDBFU2dRVUxSSmsydmJfZGFpMnBCNWUwMWN3V3Z1MU9iYll1YUtjbEdhc2swQTBCcGk5OTJhMm8?oc=5",
-   "source": "Telemetro",
-   "type": "news",
-   "expires": "2026-12-21"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
    "title": "Panamá extiende estado de emergencia y aumenta a US$500 millones los fondos para atender daños por terremoto",
    "summary": "Zpráva z médií (španělsky, zdroj El Nuevo Diario). Otevři zdroj pro podrobnosti.",
    "date": "2026-12-16",
@@ -98,30 +182,6 @@
    "source": "El Nuevo Diario",
    "type": "news",
    "expires": "2026-12-21"
-  },
-  {
-   "country": "Panama",
-   "category": "Cestovní doporučení",
-   "severity": "info",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Panama)",
-   "summary": "Co se změnilo: Removal of information about an earthquake in Panama ('Warnings and insurance' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-16",
-   "url": "https://www.gov.uk/foreign-travel-advice/panama",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-23"
-  },
-  {
-   "country": "Ekvádor",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Ekvádor)",
-   "summary": "Co se změnilo: Updated information about the state of emergency ('Warnings and insurance' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-16",
-   "url": "https://www.gov.uk/foreign-travel-advice/ecuador",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-23"
   },
   {
    "country": "Mexiko",
@@ -290,66 +350,6 @@
    "source": "Noroeste",
    "type": "news",
    "expires": "2026-12-18"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "México solicita el bloqueo de las cuentas de dos gobernadores por presunta corrupción",
-   "summary": "Zpráva z médií (španělsky, zdroj MarketScreener España). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ0FIekluRTYwSHluZG90ZWpvNDBuMnc5ZUtNTFNLN1FXWnFjY3d6OHphMkY2RklwZ3k2TEk2bDhHZm9JZnJqdUtlN2JYNnJ3TXdPaXFNdnN1aUxVWHgxaWlVZ2Q5dlJ6LWpvY1BpT05uWXZZTlI3cjFmcFNISGRsQWg1U2h0V1FNOU5XMTNTZ1REQmJlemVzTklqcV9DbzBvTVRfT1kxRjA4Tjk1MXhZS096b1IxYm5uU3RWVllDTk5RSkRwbVN2VnJlSnA1c05sRWR6WmVONFY?oc=5",
-   "source": "MarketScreener España",
-   "type": "news",
-   "expires": "2026-12-17"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Federación Nacional de Pescadores de Panamá convoca a paro nacional desde el 5 de enero de 2027",
-   "summary": "Zpráva z médií (španělsky, zdroj Panamá América). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTUxQN3pGd1FhLVQxLVhQbXlXWHhnMXlpU042QWhaSnBHSmVYVGNYcVVRQlNqd0xmcFlQdDJmbThNNGJfYWFBTVJjazVqRXhhT1Y1MTNMZWUxVlpIcUZXLURvYzN0clAwbU5VNFpwQ3JYZWNfN0JLSmRxeVBJbk9RNHhFZGg3ZEE1NndnLTZRQXJvVVhrQ3hqVzhybEsyZzFmOEJjNFJxdVlja0IteVNEZjg1V2ZoOFBjSUZMaC1NS040M3RCVE5sQzRndXhtRzlKamgyWHA5Y1dGQ0ZUcFE?oc=5",
-   "source": "Panamá América",
-   "type": "news",
-   "expires": "2026-12-17"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Auditoría de México pide bloqueo de cuentas bancarias de gobernadores por corrupción",
-   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOURVSExVYTlWcnFhR0xocEdsRzJqSUI2czRBRmJYT3FXSWdUd3N6RGhVR1UyQWMtQjFNUTZ3T05vNzVEOXNlLXhET21tWVhpc0ozd0hWaVJpRXhSRWZxNUZUNmRvbWwzS3c2OXhTSUFJRFBCN28tdzRLX2hjMkh1MFcxa1UxWDNtNGlhS21SVTZ6M3lVTy1NUTBfYUIyZ2hpNVpIY191RmJfMEl3ekhMbm5IazZlRWdXdDB4dzJXd2M1NlRCZDc2SnExUS1ZbjN5MHhF0gHuAUFVX3lxTFB5RVVwNG1zWDdHX09QeWVpQXp4OTZhamxzOF9VUzR1a2dNQXAzTzRESUFqT0hLYWwwbUpRV0Z4TlVvV0tQRng0U3BEUHRxZ0Zqcm1IMU1vNzFGUUk5Ujc0NmtaVEhIUHFNcFFSZzFweFk0bXN4SnBKSnYtdWF3VFg4dkpoYVJOVWxuVFNmcklTYnNTbjZUZlk0aktpQlpsRW1WdnlWbl96WWZ4bV9KNGZnRzlCamJMYS1vWG5acE9PRGNuSkNjNHh4clZ1WWMtRUx2LWd1clUzN1BZc2hjWGY3enlSWDc0VDVVQ3Ntd2c?oc=5",
-   "source": "Infobae",
-   "type": "news",
-   "expires": "2026-12-17"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "La Auditoría de México pide el bloqueo de las cuentas bancarias de los gobernadores de Nuevo León y de Sinaloa",
-   "summary": "Zpráva z médií (španělsky, zdroj Europa Press). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaFlOVUpEWE5RLUJTZmthcF9rNkdKRi1BOWo4SHFHSXhoa3cwVGVlVUZzejZ5elJsa0xveUdrMWFmTjhIZEF0b3UzOVRMRGQtU0lXRy1iOEpQVW16OXhNRmVTQnFnUjRBcjM2X09BMVhZTlRtM2wwV0tzUlFpb2RZcVEtOVB3cWE4Y05oSVhPNjU2UTNRUVRKTkZRNkdOV2VZUFRtYmJFM3dJSGJXYl9xODhITGVJSTEyT0oxeDN6bW91NW1zSnU1ZTRqazlPOHlyanhwVHBBUXNXZi1CQ0FESUNB?oc=5",
-   "source": "Europa Press",
-   "type": "news",
-   "expires": "2026-12-17"
-  },
-  {
-   "country": "Paraguay",
-   "category": "Cestovní doporučení",
-   "severity": "info",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Paraguay)",
-   "summary": "Co se změnilo: Updated information about a severe storm on 8 December ('Warnings and insurance' page) (text ze zdroje v angličtině)",
-   "date": "2026-12-10",
-   "url": "https://www.gov.uk/foreign-travel-advice/paraguay",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-17"
   }
  ]
 }
