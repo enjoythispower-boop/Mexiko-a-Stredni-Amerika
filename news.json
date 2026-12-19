@@ -1,6 +1,148 @@
 {
- "updated": "2026-12-18T11:01:21+00:00",
+ "updated": "2026-12-19T10:32:01+00:00",
  "items": [
+  {
+   "country": "Guatemala",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.5 – 44 km SSE of Champerico, Guatemala",
+   "summary": "Zemětřesení o síle M4.5, hloubka asi 35 km (44 km SSE of Champerico, Guatemala). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 560 km.",
+   "date": "2026-12-19",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-22",
+   "lat": 13.95,
+   "lon": -91.7
+  },
+  {
+   "country": "Guatemala",
+   "category": "Přírodní katastrofa",
+   "severity": "pozor",
+   "title": "Zemětřesení M5.5 – 56 km S of Champerico, Guatemala",
+   "summary": "Zemětřesení o síle M5.5, hloubka asi 35 km (56 km S of Champerico, Guatemala). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 540 km.",
+   "date": "2026-12-19",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-22",
+   "lat": 13.78,
+   "lon": -91.91
+  },
+  {
+   "country": "Guatemala",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M5.3 – 45 km SSE of Champerico, Guatemala",
+   "summary": "Zemětřesení o síle M5.3, hloubka asi 35 km (45 km SSE of Champerico, Guatemala). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 550 km.",
+   "date": "2026-12-19",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-22",
+   "lat": 13.89,
+   "lon": -91.82
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Juez que suspendió bloqueo a Samuel García fue coordinador jurídico de MC",
+   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVpPdU0yZGp3WnRwelZkSVJMTFlSQS0xdjZZeDVCNjR5dUU2d3RXLUFMaWNsRXhuZTNyU3R5Z1lMR1E4QW9LLXNsdGp2ZmJFdk9Pem05OXA1NEtxamd1UjZWSVhZSTdEMzlOa3JhME5SblVySzB3Y3VOR0lXQVNWUmJHQzFCSU83SzJ0bmxRRDRTdmJRR0FXcXV1Mld5cjdqTEI3M1Rad0FrWWRsVDVqUEJ0R0FnMzJrYWhsOS1SQQ?oc=5",
+   "source": "El Sol de México",
+   "type": "news",
+   "expires": "2026-12-24"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M5.0 – 57 km WSW of Puerto Madero, Mexico",
+   "summary": "Zemětřesení o síle M5.0, hloubka asi 86 km (57 km WSW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 410 km.",
+   "date": "2026-12-18",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-21",
+   "lat": 14.55,
+   "lon": -92.93
+  },
+  {
+   "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.5 – 123 km SW of Puerto Madero, Mexico",
+   "summary": "Zemětřesení o síle M4.5, hloubka asi 10 km (123 km SW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 410 km.",
+   "date": "2026-12-18",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-21",
+   "lat": 13.93,
+   "lon": -93.22
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Marchas, bloqueos y alta demanda en el Metro: el pulso de la Ciudad de México este 18 de diciembre",
+   "summary": "Zpráva z médií (španělsky, zdroj Revista GENTE). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdHJaMnFUVGQ0Zm1mM0tRdzRoNmt0Z3gyd3RKNmlYWU9UTV9JcVg4N25Nc2RBbkNYdC11SEZjQ2I5REdWTUFlRmZVWGxZQkZLMFFEeTZJRTdVRy0yamFFY1NVLUxJczBIZEFMS1MyQXUxTzNwWU84TDNuM3lXdHhKTU90OEVVUk5BNkZFendqdTY3NWxpUlFoMDJVSVRxS0NSemFGUEpFNmJmWjNTNWpIb2o3QTRGekxka1B5cW5lbU9vZGY3bEZraVNXS29fcDBuOXZiV1VwZw?oc=5",
+   "source": "Revista GENTE",
+   "type": "news",
+   "expires": "2026-12-23"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "México bajo la lupa: investigaciones, crisis y protestas que marcaron el 2026",
+   "summary": "Zpráva z médií (španělsky, zdroj Meganoticias.mx). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ19rLU92WGdJWUlsdXlIb0N0OWxLNUpxem9NS3FEa2ZWU0x2a3RyQjh5Y2ljdTUxRUpJVDNqQmpvanZWM2xPR3Z4ekpIeTA5MUtEU2lqVV9RRHFZcUZrSmFwalNJNTJwQ2hPSjhUU1VFcTBQQjN4ejhwazJKZ1dUYkp2ZDdfbFA0V2JuV0xzODlzekJ6WEw4akxTWUF0eU04dFEtRm84TjRYdDhIbTJYQnlGbGtVdEh5Q3BOcDM5bE1wOEFzd0Vr?oc=5",
+   "source": "Meganoticias.mx",
+   "type": "news",
+   "expires": "2026-12-23"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "After 30 Years of Speaking Spanish in Costa Rica, I’m Going on Strike",
+   "summary": "Zpráva z médií (anglicky, zdroj The Tico Times). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUHJNR1otbEhXZ3BZNlctUzhVc05mSXZwR0tsQTdNeEFlWUt6aTZoQmlONWZBN0NTNjVFdGNjYkZlT0RsakhlZ1V4Q3hXVGpIeGtrV2laVEkwR2ttYlpVeWRPOEc1VkZPTWV5VmpydXFPVFZwN1E?oc=5",
+   "source": "The Tico Times",
+   "type": "news",
+   "expires": "2026-12-23"
+  },
+  {
+   "country": "Guatemala",
+   "category": "Cestovní doporučení",
+   "severity": "pozor",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Guatemala)",
+   "summary": "Co se změnilo: Updated information about the state of emergency ('Warnings and insurance' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-18",
+   "url": "https://www.gov.uk/foreign-travel-advice/guatemala",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-25"
+  },
+  {
+   "country": "Kolumbie",
+   "category": "Cestovní doporučení",
+   "severity": "info",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Kolumbie)",
+   "summary": "Co se změnilo: FCDO now advises against all travel to the Catatumbo region of Norte de Santander Department and against all but essential travel to the southern part of Cesar Department, from Augustin Codazzi to El Paso and La Jagua de Ibirico. FCDO continues to advise against all but essential travel to other parts of Colombia ('Warnings and insurance' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-18",
+   "url": "https://www.gov.uk/foreign-travel-advice/colombia",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-25"
+  },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
@@ -24,6 +166,30 @@
    "source": "N+",
    "type": "news",
    "expires": "2026-12-23"
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueo en Bárcenas, Villa Nueva: vecinos cierran el paso",
+   "summary": "Zpráva z médií (španělsky, zdroj Publinews). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRUk1VzJRWG1QSEg4Q2YxODdKaUhaM3dQS0JOb3pSdFU5X0w0RE9ONVZRRDhyVFp4NVdlOTM3SlJfbEMzeHBPX3B2WDBSeER5QnJXOUVvSThHV1JKb0pSeG4xRVRwQm95Q1dfZEw1VkdQczJRcHdNQklVMDZhdjlxMGVYaEswczZ6V2tiMHRyZi1Wc282OFNRaFB1S2xTd0JuM2JV?oc=5",
+   "source": "Publinews",
+   "type": "news",
+   "expires": "2026-12-22"
+  },
+  {
+   "country": "Paraguay",
+   "category": "Cestovní doporučení",
+   "severity": "pozor",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Paraguay)",
+   "summary": "Co se změnilo: New information about possible severe weather due to El Nino, from late 2026 to April 2027 ('Safety and security' page). (text ze zdroje v angličtině)",
+   "date": "2026-12-17",
+   "url": "https://www.gov.uk/foreign-travel-advice/paraguay",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2026-12-24"
   },
   {
    "country": "Mexiko",
@@ -74,18 +240,6 @@
    "expires": "2026-12-22"
   },
   {
-   "country": "Paraguay",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Paraguay)",
-   "summary": "Co se změnilo: New information about possible severe weather due to El Nino, from late 2026 to April 2027 ('Safety and security' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-17",
-   "url": "https://www.gov.uk/foreign-travel-advice/paraguay",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-24"
-  },
-  {
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "pozor",
@@ -113,18 +267,6 @@
   },
   {
    "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Panamá extiende estado de emergencia por terremoto hasta junio de 2027",
-   "summary": "Zpráva z médií (španělsky, zdroj Telemetro). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG1PYVQ1WklfZzc2S0VwaEZjdWhpY0ZhVWFlMWVTRkdjWFlvZ1VRMjJINDRGX2x1RzYzd210VXlSOEdjUXU3NkZuY2FScTVuaFZNaldIR0tXTUFnRV9uSkc3ZHVlLTJsQnJfVXB3bDBjd1pwdEpQbnZ2S2hROFZEMldYeXJIdXdOVEZlaUV2NWUxNS0xbUpSby05LW1LNEhOUWfSAacBQVVfeXFMUERPNDEyUFBtUWdkY1EwbEJBTWE0dlQ1d0VPbTJ2WG9aNmxGQVg2aHNYZVdTRV8zdjhQRzZsYmRaQjFVMDd1SzZHdl9hOVNRb3NadUZZbHZST2QycHBIWW56eTVyWTFsZUVTQTNERElZWDBFU2dRVUxSSmsydmJfZGFpMnBCNWUwMWN3V3Z1MU9iYll1YUtjbEdhc2swQTBCcGk5OTJhMm8?oc=5",
-   "source": "Telemetro",
-   "type": "news",
-   "expires": "2026-12-21"
-  },
-  {
-   "country": "Panama",
    "category": "Cestovní doporučení",
    "severity": "info",
    "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Panama)",
@@ -146,6 +288,18 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-23"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Panamá extiende estado de emergencia por terremoto hasta junio de 2027",
+   "summary": "Zpráva z médií (španělsky, zdroj Telemetro). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG1PYVQ1WklfZzc2S0VwaEZjdWhpY0ZhVWFlMWVTRkdjWFlvZ1VRMjJINDRGX2x1RzYzd210VXlSOEdjUXU3NkZuY2FScTVuaFZNaldIR0tXTUFnRV9uSkc3ZHVlLTJsQnJfVXB3bDBjd1pwdEpQbnZ2S2hROFZEMldYeXJIdXdOVEZlaUV2NWUxNS0xbUpSby05LW1LNEhOUWfSAacBQVVfeXFMUERPNDEyUFBtUWdkY1EwbEJBTWE0dlQ1d0VPbTJ2WG9aNmxGQVg2aHNYZVdTRV8zdjhQRzZsYmRaQjFVMDd1SzZHdl9hOVNRb3NadUZZbHZST2QycHBIWW56eTVyWTFsZUVTQTNERElZWDBFU2dRVUxSSmsydmJfZGFpMnBCNWUwMWN3V3Z1MU9iYll1YUtjbEdhc2swQTBCcGk5OTJhMm8?oc=5",
+   "source": "Telemetro",
+   "type": "news",
+   "expires": "2026-12-21"
   },
   {
    "country": "Mexiko",
@@ -314,42 +468,6 @@
    "source": "El Norte",
    "type": "news",
    "expires": "2026-12-19"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "M3.5 earthquake strikes near Las Tablas, Panama",
-   "summary": "Zpráva z médií (anglicky, zdroj cedarnews.net). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-13",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2w2R054OFg5WjFkQkFFMEhBNjdUYmRQNEhicWR2SWl3d3ZmRkh0MlhTQlJrcWk1Ml9mMmItQjg0R0xvNFZZWHktckFxcm5JeUhNb2pwOXNLOE1nRWJ6dVJwOHFvRTEyODc3Z0pqSU55d3JiMlhrT3AzanRmU2lqZDRraHlISkVGa2dhQjZ4MHpybkZM?oc=5",
-   "source": "cedarnews.net",
-   "type": "news",
-   "expires": "2026-12-18"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Sin paso en carreteras de México por bloqueos hoy 13 de diciembre",
-   "summary": "Zpráva z médií (španělsky, zdroj ADN 40). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-13",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXlwbTBFemJybnZseUh6YjRRaEdkRkR2U2tRZzJlYWRBTDVTWlZTempKZUZib2dHUVlJSTFRMlNUWkJZcjNZUWczaGxDUmhIR2x3cENkLVczZFlORUFGcmU4RzRVVXNYdXgwWFVlWko3MTVjYmw2bkotY2xOb2Z6YXdZOVhTR1JDYlBpSkpkV3YtdmlNVVM3RHoxZUx1ME53?oc=5",
-   "source": "ADN 40",
-   "type": "news",
-   "expires": "2026-12-18"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Gobernación niega intervención de Sheinbaum en bloqueo de cuentas a Samuel García y Rubén Rocha",
-   "summary": "Zpráva z médií (španělsky, zdroj Noroeste). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-13",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMEZpUHZSU2lOTlVsVlRzeVlfeFBIcnBjNU1ma1F0c2JrVEFGdmQtd201cE1nTlJUODFwYUZKS0d4Ym9rWWtaRWtVUEpTRWQ0SU9TTDlhcXh5d1ZFV0EzSG1tRnhsRHBoOHdRNW51WDdwVThKWV9leDUwMGltYXdwdlFKdE1URWNRWm5CR2J1NkxlR1hDclJCcElIb25WVkZmcTMxanUwRy0xQVI2aGVucXFkaVgzMDFXLVh1MjFzcmhoNTh5YVFaRHhHbmlWR3U4OXdILS1HLVNoZw?oc=5",
-   "source": "Noroeste",
-   "type": "news",
-   "expires": "2026-12-18"
   }
  ]
 }
