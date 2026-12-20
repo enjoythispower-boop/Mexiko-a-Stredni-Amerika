@@ -1,12 +1,62 @@
 {
- "updated": "2026-12-19T10:32:01+00:00",
+ "updated": "2026-12-20T10:40:12+00:00",
  "items": [
+  {
+   "country": "Nikaragua",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.9 – 6 km E of Corinto, Nicaragua",
+   "summary": "Zemětřesení o síle M4.9, hloubka asi 123 km (6 km E of Corinto, Nicaragua). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 1500 km.",
+   "date": "2026-12-20",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-23",
+   "lat": 12.48,
+   "lon": -87.11
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Protestas en Israel dejan 29 policías heridos y más de 20 detenidos en marcha pro-Netanyahu",
+   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUFINXpOR3hhSWlxbk5JcVZNQVFyY3ZUNmFQS1ZFcG1JMUhkSTZRZVhCWGtmTGFRenVSR1ItMlRCZ2cwSXZKRm5PQTBEc2dHc1BZZ21mbG9SWVFlWks4cWtyS3h5VEtaZDJsRmxxcC16SmcwZ3VVMWZGamwyQTBaM0VyUTlQaXctalBvN24tOXA4c2FOUEtfdndSRFp5akt0MF9OU0tYeVlOU0pHNVZ6ZnNnX2VpOXdOdDJtZXc4RXFOV25Ra1hpWmJwTVBBaWFNNDZNSzdB?oc=5",
+   "source": "El Sol de México",
+   "type": "news",
+   "expires": "2026-12-25"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Disturbios en Israel durante marcha de simpatizantes de Netanyahu dejan 29 policías heridos y más de 20 detenidos",
+   "summary": "Zpráva z médií (španělsky, zdroj Proyecto Puente). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS1FPQUhlcUtOYnBTUFdUcHA1THpiTEFvQVdieURRNXdqVEZHQ0R2ZUhSNjhzRURzWE53ek5wZ0w1UnQ3R3FUclNrNGY5OGNKU2hwUTcxRzczMldoX2FFdmkyX0hYR0hNUDYwdFNkNEhEOWFkdkRBMjlFaTBISHRHVHFDUXlEV25WT0dfWVh2MmtEaWotb1VGcUFscUdKMmdscTByZDRRTGVOLVFYZllFQW5KQWlnMDN0RzE2STVYaHZZU3NpMzFwR2Rpam4yX0k2MFdTWHFsU1FwUEdDS1FyZmxwY0p1VHVaZ3FB?oc=5",
+   "source": "Proyecto Puente",
+   "type": "news",
+   "expires": "2026-12-25"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "La huelga bananera de 1960 que marcó la historia laboral de Panamá",
+   "summary": "Zpráva z médií (španělsky, zdroj La Estrella de Panamá). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY3BTMmlBRUY3UDZIanE3RUQtMnBMM3Z1ZjNsT2NEM2V3Q29HZnBYczlYY0NZNXd1WTRoZUpuTTRxQkFScmN1MTJsMTNjVzlwbWM5am1EMG1hb1hFdk5yNU5xaXJvY29Zc2ZfaTNMRFZESzA3VGFuMjIyRDVDcTdZOGVkS2ZIb256ZWRZWVFfN1lRcmU0LUhaMjhUMjlIcWx4RTl6aXFFbkVVNlo3VWFIUlVzTVZkb09OTy1tOWFpQ3ItY3BoTWpLZjhtRjVLcnPSAdQBQVVfeXFMTU0tOEs1VEhQelctS3ZVZTZwU3NYMzlHaUFPMWEwZW5ERHJfUFkySktQNzc1SURiTmc1YlhWbWhSTDkxNmFteTdhM0lnZ2l2NTJ2dXlTbTZZMkhhS0hRV0pPZjBSczJqTVY2anpKTkNQdEJfczVVZ3luTDd6SnVvSmdVNExTRmdMZGcza05QZWt0MEQ1Nlc5OWJqRmtLYUl2aUtCLXREUHIxRXBSdHY0ZElkWHpUb080RFNhWmQ3QUxmZzRpVnFBVThVLU5tenM1UGswV0U?oc=5",
+   "source": "La Estrella de Panamá",
+   "type": "news",
+   "expires": "2026-12-25"
+  },
   {
    "country": "Guatemala",
    "category": "Přírodní katastrofa",
    "severity": "info",
    "title": "Zemětřesení M4.5 – 44 km SSE of Champerico, Guatemala",
-   "summary": "Zemětřesení o síle M4.5, hloubka asi 35 km (44 km SSE of Champerico, Guatemala). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 560 km.",
+   "summary": "Zemětřesení o síle M4.5, hloubka asi 35 km (44 km SSE of Champerico, Guatemala). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 1000 km.",
    "date": "2026-12-19",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h",
    "source": "USGS",
@@ -20,7 +70,7 @@
    "category": "Přírodní katastrofa",
    "severity": "pozor",
    "title": "Zemětřesení M5.5 – 56 km S of Champerico, Guatemala",
-   "summary": "Zemětřesení o síle M5.5, hloubka asi 35 km (56 km S of Champerico, Guatemala). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 540 km.",
+   "summary": "Zemětřesení o síle M5.5, hloubka asi 35 km (56 km S of Champerico, Guatemala). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 990 km.",
    "date": "2026-12-19",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
    "source": "USGS",
@@ -34,7 +84,7 @@
    "category": "Přírodní katastrofa",
    "severity": "info",
    "title": "Zemětřesení M5.3 – 45 km SSE of Champerico, Guatemala",
-   "summary": "Zemětřesení o síle M5.3, hloubka asi 35 km (45 km SSE of Champerico, Guatemala). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 550 km.",
+   "summary": "Zemětřesení o síle M5.3, hloubka asi 35 km (45 km SSE of Champerico, Guatemala). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 990 km.",
    "date": "2026-12-19",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
    "source": "USGS",
@@ -42,6 +92,54 @@
    "expires": "2026-12-22",
    "lat": 13.89,
    "lon": -91.82
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Despliegan 70 mil policías ante protestas y enfrentamientos en distintas ciudades de Francia",
+   "summary": "Zpráva z médií (španělsky, zdroj Periódico Síntesis). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGZWNiTlhiNFFfaDlQdnpRYjJDc3ZMMWdwT0VoMnVlanRmYVFMUWZCbnRCMDFrV0Q2UlJTNzhBTjRQMVJKZkRwdmdSYjVUdm5MVEpTWnlNeGRDWERtT3RfRW1KdDd4S0RxVGZwRG02ZzVoaFpZ?oc=5",
+   "source": "Periódico Síntesis",
+   "type": "news",
+   "expires": "2026-12-24"
+  },
+  {
+   "country": "Nikaragua",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "La sucesión masculina en Japón desata protestas entre los seguidores de la princesa Aiko",
+   "summary": "Zpráva z médií (španělsky, zdroj Vos TV). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2E2NWZ5SXlNMHZ6cDdaME16d3FnVGpXdWY1TWpYN2lqUXZvS2JLNG0wNGtsLV9CYWQ3WEFUMzBkdnlXV1lybXlYWTUzN1otR2VSeEhRYjI1Zk9zaUV5aVYxY1Y0VUNXVXhLZjFMZm9vdUhTdXFrYkxtOWRjUDU5cUlyR0RDWXc0LWRaS2xlQzYxTVYyYzFuaXZ2TzJaalU?oc=5",
+   "source": "Vos TV",
+   "type": "news",
+   "expires": "2026-12-24"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Drone strike hits Panama-flagged oil tanker in Black Sea, two Indian seafarers evacuated to Romania",
+   "summary": "Zpráva z médií (anglicky, zdroj Telegraph India). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1Z1YzY1R3kxdkRmekFmdXpMZTVqd0dLcnktbXlKb2prdnp6Rmw3M3ViWkFMek44Rm1SeG9hMXY1aTgwdngwOFN2dFEyUS1tT3dYcmd5ckxYUEdCNEc0YlVtUzFqYkcxRWlIS3NaTk9UellZZmhOdXNKZm5kRmwtMUh0VWdmMEVHYk5pSW8xM1M5NW1JUG04Zjh5bW5fVmxIUy1QeDEzdktDWF9mMDcxeHVxSmdOOHliUVhlYmcyaFUwOXBqUHRaYk1tSTFmR2xHQU01V3dENkNreTVFbTBreNIB5gFBVV95cUxPTy13TTE1RklIZmlsQXBNMnpTc3RpR3hPa2pST3Q5VU5QMWd0VzZMV3FhMHV1VFZNTElfU1Npdnl0SE1sT25WZkM0ekRsMldYSW5COGszN1pqUVlJLVRLUHZGem54X2h4LWN6aXVmY3pjb0VXXzRDUk53MHhoYWlRek5WeFUzZ19LZG1kSUd3R2JKWHFSWDdSWXFWMWdMY0RzdlNEOTVKOXBkaEloekJSSEZ3ZElEaFhscGRON21fR2dFQjNKM05DdU5DcTB4UWpBdWlTRlNBSTJXRFc5SmFuZ0N6a2FQQQ?oc=5",
+   "source": "Telegraph India",
+   "type": "news",
+   "expires": "2026-12-24"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Two Indian Sailors Rescued After Drone Strike on Panama-Flagged Tanker in Black Sea",
+   "summary": "Zpráva z médií (anglicky, zdroj theopenpress.in). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmRvV0h1M3J2UmJ2MUtRV05UNjd5WjR2cnBKUDhCLThVSkx5NC1WdDh1bXVQZ0ZKVm92cFMwaHptUHFjeE9nTGFWVnlUTUdSLXhveXhSX0xVU0p5SmdzU1JvVVpqbGo2V0lsakhKOXBKUTVlWGxreWhDbEJzYlpZbEtIcVg5dzhPbDY0bjJybw?oc=5",
+   "source": "theopenpress.in",
+   "type": "news",
+   "expires": "2026-12-24"
   },
   {
    "country": "Mexiko",
@@ -60,7 +158,7 @@
    "category": "Přírodní katastrofa",
    "severity": "info",
    "title": "Zemětřesení M5.0 – 57 km WSW of Puerto Madero, Mexico",
-   "summary": "Zemětřesení o síle M5.0, hloubka asi 86 km (57 km WSW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 410 km.",
+   "summary": "Zemětřesení o síle M5.0, hloubka asi 86 km (57 km WSW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 850 km.",
    "date": "2026-12-18",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
    "source": "USGS",
@@ -74,7 +172,7 @@
    "category": "Přírodní katastrofa",
    "severity": "info",
    "title": "Zemětřesení M4.5 – 123 km SW of Puerto Madero, Mexico",
-   "summary": "Zemětřesení o síle M4.5, hloubka asi 10 km (123 km SW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 410 km.",
+   "summary": "Zemětřesení o síle M4.5, hloubka asi 10 km (123 km SW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 880 km.",
    "date": "2026-12-18",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
    "source": "USGS",
@@ -82,30 +180,6 @@
    "expires": "2026-12-21",
    "lat": 13.93,
    "lon": -93.22
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Marchas, bloqueos y alta demanda en el Metro: el pulso de la Ciudad de México este 18 de diciembre",
-   "summary": "Zpráva z médií (španělsky, zdroj Revista GENTE). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdHJaMnFUVGQ0Zm1mM0tRdzRoNmt0Z3gyd3RKNmlYWU9UTV9JcVg4N25Nc2RBbkNYdC11SEZjQ2I5REdWTUFlRmZVWGxZQkZLMFFEeTZJRTdVRy0yamFFY1NVLUxJczBIZEFMS1MyQXUxTzNwWU84TDNuM3lXdHhKTU90OEVVUk5BNkZFendqdTY3NWxpUlFoMDJVSVRxS0NSemFGUEpFNmJmWjNTNWpIb2o3QTRGekxka1B5cW5lbU9vZGY3bEZraVNXS29fcDBuOXZiV1VwZw?oc=5",
-   "source": "Revista GENTE",
-   "type": "news",
-   "expires": "2026-12-23"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "México bajo la lupa: investigaciones, crisis y protestas que marcaron el 2026",
-   "summary": "Zpráva z médií (španělsky, zdroj Meganoticias.mx). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ19rLU92WGdJWUlsdXlIb0N0OWxLNUpxem9NS3FEa2ZWU0x2a3RyQjh5Y2ljdTUxRUpJVDNqQmpvanZWM2xPR3Z4ekpIeTA5MUtEU2lqVV9RRHFZcUZrSmFwalNJNTJwQ2hPSjhUU1VFcTBQQjN4ejhwazJKZ1dUYkp2ZDdfbFA0V2JuV0xzODlzekJ6WEw4akxTWUF0eU04dFEtRm84TjRYdDhIbTJYQnlGbGtVdEh5Q3BOcDM5bE1wOEFzd0Vr?oc=5",
-   "source": "Meganoticias.mx",
-   "type": "news",
-   "expires": "2026-12-23"
   },
   {
    "country": "Kostarika",
@@ -147,6 +221,30 @@
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "pozor",
+   "title": "Marchas, bloqueos y alta demanda en el Metro: el pulso de la Ciudad de México este 18 de diciembre",
+   "summary": "Zpráva z médií (španělsky, zdroj Revista GENTE). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdHJaMnFUVGQ0Zm1mM0tRdzRoNmt0Z3gyd3RKNmlYWU9UTV9JcVg4N25Nc2RBbkNYdC11SEZjQ2I5REdWTUFlRmZVWGxZQkZLMFFEeTZJRTdVRy0yamFFY1NVLUxJczBIZEFMS1MyQXUxTzNwWU84TDNuM3lXdHhKTU90OEVVUk5BNkZFendqdTY3NWxpUlFoMDJVSVRxS0NSemFGUEpFNmJmWjNTNWpIb2o3QTRGekxka1B5cW5lbU9vZGY3bEZraVNXS29fcDBuOXZiV1VwZw?oc=5",
+   "source": "Revista GENTE",
+   "type": "news",
+   "expires": "2026-12-23"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "México bajo la lupa: investigaciones, crisis y protestas que marcaron el 2026",
+   "summary": "Zpráva z médií (španělsky, zdroj Meganoticias.mx). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ19rLU92WGdJWUlsdXlIb0N0OWxLNUpxem9NS3FEa2ZWU0x2a3RyQjh5Y2ljdTUxRUpJVDNqQmpvanZWM2xPR3Z4ekpIeTA5MUtEU2lqVV9RRHFZcUZrSmFwalNJNTJwQ2hPSjhUU1VFcTBQQjN4ejhwazJKZ1dUYkp2ZDdfbFA0V2JuV0xzODlzekJ6WEw4akxTWUF0eU04dFEtRm84TjRYdDhIbTJYQnlGbGtVdEh5Q3BOcDM5bE1wOEFzd0Vr?oc=5",
+   "source": "Meganoticias.mx",
+   "type": "news",
+   "expires": "2026-12-23"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
    "title": "Samuel García asegura tener amparo que levanta de “inmediato” bloqueo de cuentas de la UIF; niega viaje a Texas",
    "summary": "Zpráva z médií (španělsky, zdroj vanguardia.com.mx). Otevři zdroj pro podrobnosti.",
    "date": "2026-12-18",
@@ -168,18 +266,6 @@
    "expires": "2026-12-23"
   },
   {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Bloqueo en Bárcenas, Villa Nueva: vecinos cierran el paso",
-   "summary": "Zpráva z médií (španělsky, zdroj Publinews). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRUk1VzJRWG1QSEg4Q2YxODdKaUhaM3dQS0JOb3pSdFU5X0w0RE9ONVZRRDhyVFp4NVdlOTM3SlJfbEMzeHBPX3B2WDBSeER5QnJXOUVvSThHV1JKb0pSeG4xRVRwQm95Q1dfZEw1VkdQczJRcHdNQklVMDZhdjlxMGVYaEswczZ6V2tiMHRyZi1Wc282OFNRaFB1S2xTd0JuM2JV?oc=5",
-   "source": "Publinews",
-   "type": "news",
-   "expires": "2026-12-22"
-  },
-  {
    "country": "Paraguay",
    "category": "Cestovní doporučení",
    "severity": "pozor",
@@ -190,6 +276,18 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-24"
+  },
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueo en Bárcenas, Villa Nueva: vecinos cierran el paso",
+   "summary": "Zpráva z médií (španělsky, zdroj Publinews). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRUk1VzJRWG1QSEg4Q2YxODdKaUhaM3dQS0JOb3pSdFU5X0w0RE9ONVZRRDhyVFp4NVdlOTM3SlJfbEMzeHBPX3B2WDBSeER5QnJXOUVvSThHV1JKb0pSeG4xRVRwQm95Q1dfZEw1VkdQczJRcHdNQklVMDZhdjlxMGVYaEswczZ6V2tiMHRyZi1Wc282OFNRaFB1S2xTd0JuM2JV?oc=5",
+   "source": "Publinews",
+   "type": "news",
+   "expires": "2026-12-22"
   },
   {
    "country": "Mexiko",
@@ -250,20 +348,6 @@
    "source": "El Sol de México",
    "type": "news",
    "expires": "2026-12-22"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M5.4 – 91 km SW of El Palmarcito, Mexico",
-   "summary": "Zemětřesení o síle M5.4, hloubka asi 48 km (91 km SW of El Palmarcito, Mexico). Vzdálenost od tvé aktuální zastávky (Mazunte): asi 300 km.",
-   "date": "2026-12-16",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-19",
-   "lat": 14.99,
-   "lon": -93.89
   },
   {
    "country": "Panama",
@@ -420,54 +504,6 @@
    "source": "La Jornada Maya",
    "type": "news",
    "expires": "2026-12-20"
-  },
-  {
-   "country": "Nikaragua",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "“Si protestan o se reúnen masivamente van a caer presos”: crece la preocupación en la zona franca de Nicaragua",
-   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaXNLZnpNX2V0N0hjSlAydHljNG82SEdkQ0EyN0R1Tkc0S3Bjazl4N0RSNDBlMVh3ZGEyVjhSM0IzdzRWV3JkV3hjekJsUGtTdUQtWS14dzNIVlRpQnY5eXhNQ3Ffd1ZKcFhVdmk3MU56OFJlVDVDQjgtVWJiWllpTkttaThmMnlhVERaMnF6R2pRYmV4cUU4SkRsQUpDVEJ5cWxHUjAyeDF1d1BCU0E1UlVSa3AxQnJJZXZ1VkZRU2p4eUJlc1hqQ1VTVXRsLUhzc0pFeGQ4MkJSaXRha2ZLSnVUWXJhMFhF0gGDAkFVX3lxTFBMdnlaRlNYRnlWTHVVVVJEaWxMNkswN0o5YVdHMDZ1UGR3YnBLaW92NWJPeTYtanJCemlMVjkwS0ptUi1nal9WZlpkdllLSE1VZEh2ak9FYms5QUJoOTRDVmdkNXF0ektfTTZTYU1HWEpLaFZEWXA3eC1relZCMFZ0SjFaN3V5M25iT1Z2VG81WHhKNHZXQmxmQ3pyWmhHb1ZvZUJrbEdjVWk4ZDVUNmNOMnVDNlhJMWZob3J4Tkx1OXVhQlB6ODgwRkdseHhkZlN2UTZPNm1PMjJOdXI4MV95VmFoX0FGUDlabTc4OHZYU25aZFNfSGVSbVNxMDFUVWlUTzQ?oc=5",
-   "source": "Infobae",
-   "type": "news",
-   "expires": "2026-12-19"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Suman Horas de Bloqueo en Zonas de Insurgentes y Centro de la CDMX: Revisa Dónde Hay Cierres Hoy",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVGpKangweVk1NHdmVFNaRFFTazBJSnhRNjRKNC1IczJZcVBybFY1ZXJoY280cVVVT0lHZ1lCa05rclpBZXNKbnJTM0lkNzNZczVzZlV3OW9wTGxnR3E4TDNRUHk2VTJBX1pIZFYyUnk1cVdhS0pVVW9RQlBjYTIzaGQzUXZvcFRZcjYzbmtxT09KVTQ4ck12UXUzOXZwNWdOek5MV19DOXBianRSS0VIT3NpM1dQd3NzTEppWUNxd0hNQ0pveE9GUHhsVzU2azA?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-19"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "¡Atención! Pobladores anuncian bloqueo en la México-Puebla para este lunes",
-   "summary": "Zpráva z médií (španělsky, zdroj El Popular, periodismo con causa). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXYzNGJwQzZ3QTFCS25NZU1KYmxFTFdmSDdZWUZqQnFYQXFpbTRYYW1fem9TZ1BZRzlJZlA5dE9LejM0THNRbktmTmNzNFJISE5wSWg3dEhLWVhRVFlJeVlnei10R2RaQ2tuZ3E3R0RJeDVrLTNWS1poTllWaTMxSFU5MkVMd1ljRkUxd0oxeG9mZE9FVVRKTFdaTVd3UVdyendsZnFjWVp4dS1UcXJFVU96RC0zMXF4RnpqYVlyU1dVZw?oc=5",
-   "source": "El Popular, periodismo con causa",
-   "type": "news",
-   "expires": "2026-12-19"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Causan pobladores caos con bloqueo en la México-Puebla",
-   "summary": "Zpráva z médií (španělsky, zdroj El Norte). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUY0S3VXT2xkMDBXZ0lLSHliZFVoNjFIdElHUDBhU2NSbi1RVlcwWWYxN2d3cFNjRTJtNF9lTHZhejVWUWU1c3dybC1zSDF3UGxwM194OWVOajZiMkg0RllxVjlPakFiNzRnN0NLS185RzBiSjBTakhLaGJDSzVTQW5QX1BhLW5PTURuenZCcFdxRHZiNmVBNzNtakJIMmJ0LUpwSEdXX2FQcDBsc0NTQkJDU1hrV2NJQ29SbEQ4NFB5Rnc1VVVjT2dmNURxd1lkQ2RRRURUaGhjZ3JtMTlyTg?oc=5",
-   "source": "El Norte",
-   "type": "news",
-   "expires": "2026-12-19"
   }
  ]
 }
