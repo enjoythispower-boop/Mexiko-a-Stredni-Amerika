@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T10:40:12+00:00",
+ "updated": "2026-12-21T12:46:45+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Carreteras con Bloqueos Hoy 21 de Diciembre 2026: ¿Dónde Hay Accidentes y Cierres?",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnVfYW9TbzE5Z2lmcFN4QVVjajVSOG1OSWFBeERWanlfN3BsMGNzTklERWlGa0NWa2dnYVJDV0tDekNNa3BDVUE3U0F5VFctMFVDX2JneW1GLTZfVklHUUJUWGZyMEpmc3J6emlQU0FHRXlQeVNUdlIyV1MxajE2VkhLZkFzUXYyQlpqcTJlZnFQTUNleE5EQmtXZ255dThJWnZPckFQTG85elNRbXpiV0IzZWxmUmwtUDdGbWNsWldGUQ?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2026-12-26"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Descarta FAAPAUAEM huelga, opta por conciliación",
+   "summary": "Zpráva z médií (španělsky, zdroj El Valle). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhqeTN1M2VrRi1lalJlTzJkM0FKc0FTT2RoRzhaeVpCcjUtNjd1S1RyWmhheGpvMGF2enY5S2hLVk1GRUwyTHExQmVwaGF1NmJkYUNwUGF4X0ktczQtQmRwSjJNSkZvemhpYjQxMENLQWNIWTJaVHUwWkVFc1NENFFBeVhHUVowX0E?oc=5",
+   "source": "El Valle",
+   "type": "news",
+   "expires": "2026-12-26"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "ONU se encamina a nombrar este lunes a una secretaria general interina ante bloqueo para elegir sucesor de Guterres",
+   "summary": "Zpráva z médií (španělsky, zdroj El Observador CR). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNEZhT1ZEVGViS0p0ckExQmstOW52OVZTMkp4aU51RWtOOExZdlBmMmFyTVNtOTBWbGdUV1BxcFhDMC1oLU13YWdIdVJGZGNLVVRoVWxuZ1BsUlBfV2JQTVZ3cXYzdDdkU3AzbjRMbmphRUJsRnJmSXJ0emFBTkxmLXctQUx6TnBUX1VnWUY5eUtzZw?oc=5",
+   "source": "El Observador CR",
+   "type": "news",
+   "expires": "2026-12-26"
+  },
   {
    "country": "Nikaragua",
    "category": "Přírodní katastrofa",
@@ -14,6 +50,30 @@
    "expires": "2026-12-23",
    "lat": 12.48,
    "lon": -87.11
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Protestas y actividades sociales para este domingo en la CDMX",
+   "summary": "Zpráva z médií (španělsky, zdroj El Informador). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSlZVc0E3MkMyNVJocHhyQktBWFdVTkNmWWdXMjFqaTRzTzJtZFdkVDlfZC1sS2FWRmFKdVo5dlNaRERTaEt3czlyME0zYzhScDEwZ1RzMnc5LXA4OFdMMnVjQ2FNZ252bXMyb3p2M0prbjF5VmVIVzZIM2dVQ0NydWhfUGdzYmtxSy02TVJqanpNY21HLVhDcUp4TWxUaTRQOExUc2M5N0Yxbk9WQTFxNVBlTdIBuAFBVV95cUxQZ2Y1ampLaGVjQmxZcG1kRkNtYlFsQ2t6SU02LU51NmdPbzlPNl8zczBiT24zc1lFaW9qNERSRXNKZjZ1WEVHc2paZTd0OWNMWE1LR29sZ2R5RWUtcXNPS1ZCbmxOeTYyU1pDd05fUm5lZnRWTWNLdjRVeWotWG5kVHJzV0V3ekRYMHhrQzh0NnZEa0ZwbGFTb2lfbHR3cWVXd0pHajl5YmZsSXdfQ1dsdjBWWTA5b2Fq?oc=5",
+   "source": "El Informador",
+   "type": "news",
+   "expires": "2026-12-25"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "La huelga bananera de 1960 que marcó la historia laboral de Panamá",
+   "summary": "Zpráva z médií (španělsky, zdroj La Estrella de Panamá). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY3BTMmlBRUY3UDZIanE3RUQtMnBMM3Z1ZjNsT2NEM2V3Q29HZnBYczlYY0NZNXd1WTRoZUpuTTRxQkFScmN1MTJsMTNjVzlwbWM5am1EMG1hb1hFdk5yNU5xaXJvY29Zc2ZfaTNMRFZESzA3VGFuMjIyRDVDcTdZOGVkS2ZIb256ZWRZWVFfN1lRcmU0LUhaMjhUMjlIcWx4RTl6aXFFbkVVNlo3VWFIUlVzTVZkb09OTy1tOWFpQ3ItY3BoTWpLZjhtRjVLcnPSAdQBQVVfeXFMTU0tOEs1VEhQelctS3ZVZTZwU3NYMzlHaUFPMWEwZW5ERHJfUFkySktQNzc1SURiTmc1YlhWbWhSTDkxNmFteTdhM0lnZ2l2NTJ2dXlTbTZZMkhhS0hRV0pPZjBSczJqTVY2anpKTkNQdEJfczVVZ3luTDd6SnVvSmdVNExTRmdMZGcza05QZWt0MEQ1Nlc5OWJqRmtLYUl2aUtCLXREUHIxRXBSdHY0ZElkWHpUb080RFNhWmQ3QUxmZzRpVnFBVThVLU5tenM1UGswV0U?oc=5",
+   "source": "La Estrella de Panamá",
+   "type": "news",
+   "expires": "2026-12-25"
   },
   {
    "country": "Mexiko",
@@ -36,18 +96,6 @@
    "date": "2026-12-20",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS1FPQUhlcUtOYnBTUFdUcHA1THpiTEFvQVdieURRNXdqVEZHQ0R2ZUhSNjhzRURzWE53ek5wZ0w1UnQ3R3FUclNrNGY5OGNKU2hwUTcxRzczMldoX2FFdmkyX0hYR0hNUDYwdFNkNEhEOWFkdkRBMjlFaTBISHRHVHFDUXlEV25WT0dfWVh2MmtEaWotb1VGcUFscUdKMmdscTByZDRRTGVOLVFYZllFQW5KQWlnMDN0RzE2STVYaHZZU3NpMzFwR2Rpam4yX0k2MFdTWHFsU1FwUEdDS1FyZmxwY0p1VHVaZ3FB?oc=5",
    "source": "Proyecto Puente",
-   "type": "news",
-   "expires": "2026-12-25"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "La huelga bananera de 1960 que marcó la historia laboral de Panamá",
-   "summary": "Zpráva z médií (španělsky, zdroj La Estrella de Panamá). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-20",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY3BTMmlBRUY3UDZIanE3RUQtMnBMM3Z1ZjNsT2NEM2V3Q29HZnBYczlYY0NZNXd1WTRoZUpuTTRxQkFScmN1MTJsMTNjVzlwbWM5am1EMG1hb1hFdk5yNU5xaXJvY29Zc2ZfaTNMRFZESzA3VGFuMjIyRDVDcTdZOGVkS2ZIb256ZWRZWVFfN1lRcmU0LUhaMjhUMjlIcWx4RTl6aXFFbkVVNlo3VWFIUlVzTVZkb09OTy1tOWFpQ3ItY3BoTWpLZjhtRjVLcnPSAdQBQVVfeXFMTU0tOEs1VEhQelctS3ZVZTZwU3NYMzlHaUFPMWEwZW5ERHJfUFkySktQNzc1SURiTmc1YlhWbWhSTDkxNmFteTdhM0lnZ2l2NTJ2dXlTbTZZMkhhS0hRV0pPZjBSczJqTVY2anpKTkNQdEJfczVVZ3luTDd6SnVvSmdVNExTRmdMZGcza05QZWt0MEQ1Nlc5OWJqRmtLYUl2aUtCLXREUHIxRXBSdHY0ZElkWHpUb080RFNhWmQ3QUxmZzRpVnFBVThVLU5tenM1UGswV0U?oc=5",
-   "source": "La Estrella de Panamá",
    "type": "news",
    "expires": "2026-12-25"
   },
@@ -94,18 +142,6 @@
    "lon": -91.82
   },
   {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Despliegan 70 mil policías ante protestas y enfrentamientos en distintas ciudades de Francia",
-   "summary": "Zpráva z médií (španělsky, zdroj Periódico Síntesis). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGZWNiTlhiNFFfaDlQdnpRYjJDc3ZMMWdwT0VoMnVlanRmYVFMUWZCbnRCMDFrV0Q2UlJTNzhBTjRQMVJKZkRwdmdSYjVUdm5MVEpTWnlNeGRDWERtT3RfRW1KdDd4S0RxVGZwRG02ZzVoaFpZ?oc=5",
-   "source": "Periódico Síntesis",
-   "type": "news",
-   "expires": "2026-12-24"
-  },
-  {
    "country": "Nikaragua",
    "category": "Protesty a stávky",
    "severity": "info",
@@ -138,6 +174,18 @@
    "date": "2026-12-19",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmRvV0h1M3J2UmJ2MUtRV05UNjd5WjR2cnBKUDhCLThVSkx5NC1WdDh1bXVQZ0ZKVm92cFMwaHptUHFjeE9nTGFWVnlUTUdSLXhveXhSX0xVU0p5SmdzU1JvVVpqbGo2V0lsakhKOXBKUTVlWGxreWhDbEJzYlpZbEtIcVg5dzhPbDY0bjJybw?oc=5",
    "source": "theopenpress.in",
+   "type": "news",
+   "expires": "2026-12-24"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Despliegan 70 mil policías ante protestas y enfrentamientos en distintas ciudades de Francia",
+   "summary": "Zpráva z médií (španělsky, zdroj Periódico Síntesis). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGZWNiTlhiNFFfaDlQdnpRYjJDc3ZMMWdwT0VoMnVlanRmYVFMUWZCbnRCMDFrV0Q2UlJTNzhBTjRQMVJKZkRwdmdSYjVUdm5MVEpTWnlNeGRDWERtT3RfRW1KdDd4S0RxVGZwRG02ZzVoaFpZ?oc=5",
+   "source": "Periódico Síntesis",
    "type": "news",
    "expires": "2026-12-24"
   },
@@ -182,18 +230,6 @@
    "lon": -93.22
   },
   {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "After 30 Years of Speaking Spanish in Costa Rica, I’m Going on Strike",
-   "summary": "Zpráva z médií (anglicky, zdroj The Tico Times). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUHJNR1otbEhXZ3BZNlctUzhVc05mSXZwR0tsQTdNeEFlWUt6aTZoQmlONWZBN0NTNjVFdGNjYkZlT0RsakhlZ1V4Q3hXVGpIeGtrV2laVEkwR2ttYlpVeWRPOEc1VkZPTWV5VmpydXFPVFZwN1E?oc=5",
-   "source": "The Tico Times",
-   "type": "news",
-   "expires": "2026-12-23"
-  },
-  {
    "country": "Guatemala",
    "category": "Cestovní doporučení",
    "severity": "pozor",
@@ -216,6 +252,18 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-25"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "After 30 Years of Speaking Spanish in Costa Rica, I’m Going on Strike",
+   "summary": "Zpráva z médií (anglicky, zdroj The Tico Times). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUHJNR1otbEhXZ3BZNlctUzhVc05mSXZwR0tsQTdNeEFlWUt6aTZoQmlONWZBN0NTNjVFdGNjYkZlT0RsakhlZ1V4Q3hXVGpIeGtrV2laVEkwR2ttYlpVeWRPOEc1VkZPTWV5VmpydXFPVFZwN1E?oc=5",
+   "source": "The Tico Times",
+   "type": "news",
+   "expires": "2026-12-23"
   },
   {
    "country": "Mexiko",
@@ -468,42 +516,6 @@
    "source": "Quadratín México",
    "type": "news",
    "expires": "2026-12-21"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Irán dice que comenzó a romper el bloqueo naval y da órdenes de atacar a buques de EE.UU. - AGN",
-   "summary": "Zpráva z médií (španělsky, zdroj Agencia Guatemalteca de Noticias | AGN). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODQ5MlJkdDJwaUhlZlI5UVNWaFNLVHBFaVJYNFUyY3o3emd5UVFxOHlYTFl3RUdrMHN2Z3ZKem1DQUlqampDYjNta2JObWJMWXRRTVFPWVJLRFdwRFNaSE9NbzJpZGx1Mzh1LXdPcDUyZnVhM3lTYUZVS3FORnB4a1BOSmdaLU5QbDN2cGx3VGViRGhMZ0JWV2o2dWI3bFZfM1VPSkJB?oc=5",
-   "source": "Agencia Guatemalteca de Noticias | AGN",
-   "type": "news",
-   "expires": "2026-12-20"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "¿Dónde Hay Bloqueo Hoy en CDMX? Marchas y Protestas Afectan Estas Zonas el 15 de Diciembre 2026",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQXy1pQW11bV9pLWpqUk92aFlMT1FtV0VuUlNiRlk2Y1RQTDgtTWdYclZJWEhrclZOeGE1UjU3ak5wRE5TTG9UYjRhX1lnUGlqM09BVmZ6MFJvMWRXdTJ6eDFzSURENWlNUmVzRlVVUGxhbE5sSm82UkxWQTNuUjBLQWM3SWl0blFMOWZURmtjRW5XS0pVTGdfd3FUVk1EMXZqd0M0UXE2eEdYY3k3R3loQ08tLUkyX1BkOFU1ZWVqRGpham94dkZFZDdPTUFlalVXakZvYnpPaw?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-20"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Hacienda confirma que UIF promovió bloqueo de cuentas a ocho personas y ocho empresas",
-   "summary": "Zpráva z médií (španělsky, zdroj La Jornada Maya). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVVhdGdVcFNIdEs3S0NFeThkX2NKTzhJLWwxengwZ1NSMHdSa1V6U0NGOUFNTEpBZ2E1aGdxTWRxdkVuUTV3bVZONkJMUUxmamE2dm0zSXg0S0t4M2E0LUI5d1pDMzU3OG1WY0cxNE1RbUN0dmREakVYSHFvRWpGb0JjLUIzbDg4SXA4cXRERmd5MEt4ZFhSQ2hUVzl5RkVyNWhxbjFfWHBCdHRqZHpFd1NEbFdfZUNRcHFVMVVOZkxadw?oc=5",
-   "source": "La Jornada Maya",
-   "type": "news",
-   "expires": "2026-12-20"
   }
  ]
 }
