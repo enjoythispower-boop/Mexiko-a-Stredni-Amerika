@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T12:46:45+00:00",
+ "updated": "2026-12-22T12:29:26+00:00",
  "items": [
+  {
+   "country": "Guatemala",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Mexico: Six killed in Guatemala prison riot",
+   "summary": "Zpráva z médií (anglicky, zdroj Daily Trust). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NLVc3ZVdEdnhWVHpybTdMTlFUWDNmUWtJNUhsTWlJbHpXMVVhT2xDcWN5SnpPUVdyWWg4MkYwZC1qZ1lROUpETjZ2dUpZcWdWMDFGNXB5aW1VZVA4dDg1d2ZWWWpXVzdCVy11N0dfR0Nnc2Rq?oc=5",
+   "source": "Daily Trust",
+   "type": "news",
+   "expires": "2026-12-27"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Reportan 18 lesionados tras disturbios en el CERESO de Acapulco",
+   "summary": "Zpráva z médií (španělsky, zdroj Enfoque Noticias). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVVJRRnIzTHJoYTdxcGxreUtCWnlfMkNWbnE1VmN4VVJPQ0h3T2tYQmRlYnNlZFVQbVhhRFlZdkdEbGVoN2FLRWNFd0NfWWJhM3RhdjhvVk1KY0tidVJJbzAyWnNHMnc4Nm8xWGo3YlBXN1I1R05BdmRXTmtSRzU1dzlVOUZXT3JBemFoNnAyWVlfc1RSZHo0UW9NRGFGTUZPVTNweENR?oc=5",
+   "source": "Enfoque Noticias",
+   "type": "news",
+   "expires": "2026-12-26"
+  },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
@@ -16,12 +40,24 @@
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Descarta FAAPAUAEM huelga, opta por conciliación",
-   "summary": "Zpráva z médií (španělsky, zdroj El Valle). Otevři zdroj pro podrobnosti.",
+   "severity": "pozor",
+   "title": "Luego de que el gobierno de Claudia Sheinbaum impuso el registro obligatorio de celulares con CURP y comenzaron los bloq",
+   "summary": "Zpráva z médií (španělsky, zdroj El Imparcial). Otevři zdroj pro podrobnosti.",
    "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhqeTN1M2VrRi1lalJlTzJkM0FKc0FTT2RoRzhaeVpCcjUtNjd1S1RyWmhheGpvMGF2enY5S2hLVk1GRUwyTHExQmVwaGF1NmJkYUNwUGF4X0ktczQtQmRwSjJNSkZvemhpYjQxMENLQWNIWTJaVHUwWkVFc1NENFFBeVhHUVowX0E?oc=5",
-   "source": "El Valle",
+   "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOMV93U1BDRm93STM4dGI2eDlPYzFoX2daakoyaVp3ZWpBb3VGNTNCSEtIRDNBQ05jUTNsZFoxT3ZTWjJzN0NMazBPaFB0TTRRckRlbTJCa0FwZ09GSDhMNm9US2JrbUJuSHhvYjlocFNmR1gzNS03Q2ZaNEt4V20tR0RGZlg4X0N0eHBBOEtwaVQ2S0hYMWR5TnFod0N1WmxYVU1rbDZLT01qUDctR0ZkVjFxY01KWjZYNGNhbFpzbFZVT1ZBcjZiLUJBMFpBdmI4NGRsYmZvaVNaNkhsU19WVVVYVjh3MGNKNFZZQUM3V0lzclRiYWRqYVhYRlhod2UyR0c3VmJFVWcwQlN2dmZWTVBNUTVzZXc3RzN3WWxkNmNob1g4eTZaYXotWS1kTlJxNzhYOU04aVFTeTA4c0Zlc2t0NndrdUI2T1RXamNKM0RhbzBMVHV0UkgzTGpYSUlmd3hWYTBQVGgtSnExa2d1ZGozazBEbmNla29fMGhwdWVWREJUd29mQmVZYkIyQkk3N3BfVGxQNW1wcS1qQ19z0gG6A0FVX3lxTFBXUkhaSW5CeFdHVzc5MXJ6MTNnTEpqSUU2bFF4SHdzT1g1cVFocG5JOVM5cWhsdnAtcUNPOFRXVm0xZkFldFpwRzFZMEZQcDFzTEhJRzUtN1NNcEhxdXFaLTJyLXQwT1JnUEpZR0t6Zkl0eFVLSVBPc3MxMGw5NHpsRVJQdm9YUzc1XzVPd2dRa1FZcVZrdlhuQkZUOFpfTlRaci1vYlZ0b3pCdGFOZ3Iwd3NjQmZ2eHQtUXpDNFZnaUZOeWdDOUxaN3FPdmo0bE1CNWJmYTNVWWk1dTNuZnJEbjZoTmxyMWM1QUdkR1lmdU14ZG96el9peHBjbldGQnZxYkQzSkJKWWpQa0NGM3dLZV9vR1pZRmNodXlCM0VmTzJZTDJMV01fWUIwMmJYQ1VFaHlWam9ndDFfaVBoTHgzYnZpci1tS1B3cUktMHV5dEJPd3VpaTN5MlZZOHRGam04aXViUWZReVZoZTQwc25kQ01fMkQzLUw0bExUM2t2SzdhWDZucEtKQ0VtTjZCZGpUT2UtYmU3bHczUFY0MWVTQmRSZnVocGtHS2RDc1ZuejFZWXFmTVBEMWc?oc=5",
+   "source": "El Imparcial",
+   "type": "news",
+   "expires": "2026-12-26"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "“Y se marchó… y nunca llegó a audiencia”: diputada cuestiona bloqueo del PPSO a comparecencia de Goubin Tam Zhang",
+   "summary": "Zpráva z médií (španělsky, zdroj El Observador CR). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcG5USlRweXM0cEhfZVg1anBkSEo1RGI1amZYdFllVzlKT2hMNXdsbC1OVThmZVBOeXBrTlVxVTE1LUtKcVp3MEVqbGFDY1NFVUgyckhEeHFKZDRmeVJfVVZ1TUNQeEEtRm04VlFKck0xWTF4TFYydnNYd1gxZWN4TWRkVG5DYkdlY3hMYlpmeUNYUmRqWDd2WmdoSURwTmt5T0puYmFKRXNOZHBPVE1BVkpyeWJtajNmRTY0elBsMERWS3A4UFFFcDJqdlU?oc=5",
+   "source": "El Observador CR",
    "type": "news",
    "expires": "2026-12-26"
   },
@@ -34,6 +70,18 @@
    "date": "2026-12-21",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNEZhT1ZEVGViS0p0ckExQmstOW52OVZTMkp4aU51RWtOOExZdlBmMmFyTVNtOTBWbGdUV1BxcFhDMC1oLU13YWdIdVJGZGNLVVRoVWxuZ1BsUlBfV2JQTVZ3cXYzdDdkU3AzbjRMbmphRUJsRnJmSXJ0emFBTkxmLXctQUx6TnBUX1VnWUY5eUtzZw?oc=5",
    "source": "El Observador CR",
+   "type": "news",
+   "expires": "2026-12-26"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Descarta FAAPAUAEM huelga, opta por conciliación",
+   "summary": "Zpráva z médií (španělsky, zdroj El Valle). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhqeTN1M2VrRi1lalJlTzJkM0FKc0FTT2RoRzhaeVpCcjUtNjd1S1RyWmhheGpvMGF2enY5S2hLVk1GRUwyTHExQmVwaGF1NmJkYUNwUGF4X0ktczQtQmRwSjJNSkZvemhpYjQxMENLQWNIWTJaVHUwWkVFc1NENFFBeVhHUVowX0E?oc=5",
+   "source": "El Valle",
    "type": "news",
    "expires": "2026-12-26"
   },
@@ -200,34 +248,6 @@
    "source": "El Sol de México",
    "type": "news",
    "expires": "2026-12-24"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M5.0 – 57 km WSW of Puerto Madero, Mexico",
-   "summary": "Zemětřesení o síle M5.0, hloubka asi 86 km (57 km WSW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 850 km.",
-   "date": "2026-12-18",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-21",
-   "lat": 14.55,
-   "lon": -92.93
-  },
-  {
-   "country": "Mexiko",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M4.5 – 123 km SW of Puerto Madero, Mexico",
-   "summary": "Zemětřesení o síle M4.5, hloubka asi 10 km (123 km SW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 880 km.",
-   "date": "2026-12-18",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-21",
-   "lat": 13.93,
-   "lon": -93.22
   },
   {
    "country": "Guatemala",
@@ -420,102 +440,6 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-23"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Panamá extiende estado de emergencia por terremoto hasta junio de 2027",
-   "summary": "Zpráva z médií (španělsky, zdroj Telemetro). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG1PYVQ1WklfZzc2S0VwaEZjdWhpY0ZhVWFlMWVTRkdjWFlvZ1VRMjJINDRGX2x1RzYzd210VXlSOEdjUXU3NkZuY2FScTVuaFZNaldIR0tXTUFnRV9uSkc3ZHVlLTJsQnJfVXB3bDBjd1pwdEpQbnZ2S2hROFZEMldYeXJIdXdOVEZlaUV2NWUxNS0xbUpSby05LW1LNEhOUWfSAacBQVVfeXFMUERPNDEyUFBtUWdkY1EwbEJBTWE0dlQ1d0VPbTJ2WG9aNmxGQVg2aHNYZVdTRV8zdjhQRzZsYmRaQjFVMDd1SzZHdl9hOVNRb3NadUZZbHZST2QycHBIWW56eTVyWTFsZUVTQTNERElZWDBFU2dRVUxSSmsydmJfZGFpMnBCNWUwMWN3V3Z1MU9iYll1YUtjbEdhc2swQTBCcGk5OTJhMm8?oc=5",
-   "source": "Telemetro",
-   "type": "news",
-   "expires": "2026-12-21"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Presidenta de México se pronuncia contra el bloqueo energético en Cumbre G20",
-   "summary": "Zpráva z médií (španělsky, zdroj Ministerio de Relaciones Exteriores de Cuba). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnA3bE1oUGxURVpPS2dHQnA4dm5oZTlwQXpOYWZhLXFQbjRaNUVvODNQUFNTcDZUMlN1T2FVU0h0VldIZkZGT2x4cDZKR3pMbW9WV1Q2S3g4TTh5YlBNdkpYeFJENjBvT29XVThzRF9XQWNzSzB2SlFrZHJCYUd0R1ZLR2kyNnItNktUTm0yTGRfUGlORFNPVFlGMktLV3plWlpqdlNzS1hhQXN0WWZHclU5eTQ2ZS02X1cw?oc=5",
-   "source": "Ministerio de Relaciones Exteriores de Cuba",
-   "type": "news",
-   "expires": "2026-12-21"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Samuel García pide audiencia en la UIF por bloqueo de cuentas, pero le rechazan escrito",
-   "summary": "Zpráva z médií (španělsky, zdroj Expansión Política). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1FhQkVwdFp1N1FMQWJfd1ZQX3NYQWE0Y01nY0p0NnhlZTlMMjVBSnpxNkl5R2R0OVI2Sk5zUmxMTmM1ekxieWx0VVdtNWd3SWRFMnREb2JEcnRzRktHRWt3aDV2S0xPV3RydEZhZXRoX09vY25fa05WNEd1QkpXcEo4YnhXRnhZMmtsN25jTVJXSkJDSTRxQVk0T05DWV9a0gGuAUFVX3lxTE1ZTWpYRXI0LWVRS1p5NHlPQnE4dWNZQ1EtUFpBYlNNNmhZRFVfc2VGbTFGRE4xRjhjZWZxaVd5aVBXT2xfMk95Tm9aSTBsdXdra0tMS3pGREVrVm9FMDBONVJUa1dFUzNfMFJ3VWtLWDZvWHpMSnpOLWxDeEctRWR1VUpMSEZTUzRTVVlKd0k2eEltUURpTjN0aHN6STFNdkFJZnZYMUZDdDNVZUVNUQ?oc=5",
-   "source": "Expansión Política",
-   "type": "news",
-   "expires": "2026-12-21"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Panamá extiende estado de emergencia y aumenta a US$500 millones los fondos para atender daños por terremoto",
-   "summary": "Zpráva z médií (španělsky, zdroj El Nuevo Diario). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb2lsVU1Nb0JGeHF1RlhBS0lZQ0VUdFVTZF9iLVZ5cHJOS1NuNHV6cU5NcHZpX2Qyd25VUmtMYVV3R1JkcldWejBMcDhRa1RtVGdEN2tDTGV3bTlKQUZlQ3Boc1BFODVFcW95SXZJTEF6MkV0V1MtaVltMWxKMVpIVGhKRXV0V0Y3bTVjdldMdVFzZkJaYlVhSHNsNTBaYzB2Z014VU5UWHlQQVNyamN3dkY3b1FHanJhTUhlSkhHRjVVTVlzUVVJa3ZkWjZqVWdXbHlr?oc=5",
-   "source": "El Nuevo Diario",
-   "type": "news",
-   "expires": "2026-12-21"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Accidentes, Choques y Bloqueos: Estas Son las Afectaciones en la México-Querétaro",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTFpLdzV3SnJyaDhMUnVCQ0VkR3VwckNITVoxZlJtbVdkWjBEMWxLOWJMa0RLRXlwZEJRZlpvS3RhMlh3UWw5LWNWUEZBWHNsUXlvei1rdTNWbjBIN2p0VDhKcUloeHNHTVp1eVlXU3ctRGZyVnVvMlliS29BRkhhS25YNkI0bmJXazFxMFpldnZmSTRxQUw3ZWVEWV8wSDVldXdyMWYzNENsbE90bHFkaFg2U1p4cUNNcksyRTNWVDZOMFpKRUVYdHJDN283alRJeFlPZk84R1RsZkc3Wm9rLUk3ZURlemxRX2pVZ0lQVl9UYWJnczhpRGR0N1M4Q3c?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-21"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Protestas paralizan el Centro Histórico; jubilados del IPN y vecinos toman las calles",
-   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWtXcFUzOUJRX01VdGp3T2trenByb25sZzVCSjE5ekczNzhRdFJTV21YSWZwbWZEbVZmVDFuQTNfZFlvcEp3bFBuYnRVU0FYejJiM1ZtT3R1ZE9wMFczZ0VVZ0NQZ0Y2YlhBcUR0a1VvVExHNjJ5d050eXlrbllpSURReC1CbUZDQU1BVkxVbjJYeGxPZW1TRjZmT1YxMkJLWFlUcC1ISF9VWVd3REhjX3ZQYlhDUVkxaHNlXzg1alhxZVRvVTdHRl9OZkE?oc=5",
-   "source": "El Sol de México",
-   "type": "news",
-   "expires": "2026-12-21"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Samuel García acude a la ASF tras bloqueo de cuentas de la UIF",
-   "summary": "Zpráva z médií (španělsky, zdroj El Informador). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdUdVUnlzejFoTEtsWVNxb20xd0NJM0pnMGRXVi01TnllajZ0UzBDLW5uX2lRWVlteXRQQTlDZnFBQXduUUEwdldMM01wS0hvSTcwQVpTQnhaOFZQZ09YNHYtMWN2V0J3ejAySDI1Y1dueUhmeUtQN2R0cXAtOFBPVUh0MWtSdDNaQ0o5LVZJanBUUGQtamVpdkZqNzlNRXE0UkFoQktLZWVCV1BlS09TMnNrNzZROVY1b2lhNEE2MFhMbjZmZzhfeDg2TzBiMkV6aEZwWWFLSdIB3AFBVV95cUxQZk00akVvaE03bU1xdXNQUnNES1NvazBvQkhHVHhEVHZGdnVZNUF4bFNBZzd1LS1kVUZBc29RMWs5NGFRaWk2Wm9GdnBZUlNleVVsTU1aWE5LSEJxMXNudVVJd1l5dHBseHh6RndyWnJKX0xhX1phSklIT3p1aVNsdVNfSTAyTU5PRmlQR3VPbGUta0lZUlZjZ0gyZi1YRWJCdXdUTnNqbUhXdXE5cVg3aUxaQ05GcnlWU0pQb1N5SXJyVmNIeTRpV29qaGxwZ0M3d2pHTS0zM0FxdU9V?oc=5",
-   "source": "El Informador",
-   "type": "news",
-   "expires": "2026-12-21"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Rechazan mesas de diálogo y mantienen bloqueo en Reforma",
-   "summary": "Zpráva z médií (španělsky, zdroj Quadratín México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWhiMlJhMFdibmR4X2U5LXFocm5BSklubWNkM3YtTWotNVF1RW4yODBYR29PNkp5Y1pIaDZlWFYtZW1Cc3c3WGtLU0dVcThLZDM3a2UtWUhGTFJxTERJM1NBb3UzSVZTQ3BuVnZpcEF3TkwtOXhsZDEzYjRXUElVNWp6bVRiZThIN3g3S2NoYWlnbG8?oc=5",
-   "source": "Quadratín México",
-   "type": "news",
-   "expires": "2026-12-21"
   }
  ]
 }
