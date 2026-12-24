@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-23T12:04:08+00:00",
+ "updated": "2026-12-24T12:13:10+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.7 – 13 km SSW of Santiago Tepextla, Mexico",
+   "summary": "Zemětřesení o síle M4.7, hloubka asi 10 km (13 km SSW of Santiago Tepextla, Mexico). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 360 km.",
+   "date": "2026-12-24",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-27",
+   "lat": 16.23,
+   "lon": -98.5
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Marcaron el año mundialista las protestas sociales",
+   "summary": "Zpráva z médií (španělsky, zdroj La Razón de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUx5X3JyM2pjT0tjMUF5TExnMTVDVHFPUjVLNXBUUHc4ZVR0LU1JRVNJaWNfVjg3ZnlPWGFoTnBQMEdmejVYdnlDbC10OHgxbDZKSlhsUlNoTTVoQWlIOUU4ZW5sWDlaRmVMUExELTE1RTM1WGpaOGRwQ1BiU2NBOE9TX3hZWllfOTJtRkJrWkJwY0dlbmV0R0dB0gG0AUFVX3lxTE9KOUxwZHlNS3VJVHd6c0I1UVVaOVl3Z3BQUmZGMXRQT2xiTHBrcFFuYUkzQUc0b1BCNXduZUNVNmpabnNaeldmUTFLT0tvN2c3cDRXRnhCUEFpcXN4QUVmYVRDckxmMm90SXJTMHY3dGxwbUJ0UGZXczUwNmVjYTF3TUo4V21CTnFPUTdUcTViQnRhRmplS2ZjdUdqb0xUOXBLN1BwQlo5bjBIOGQ3VG5YeHhlQw?oc=5",
+   "source": "La Razón de México",
+   "type": "news",
+   "expires": "2026-12-29"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Últimas noticias EN VIVO de los bloqueos que afectan carreteras en México hoy 23 de diciembre",
+   "summary": "Zpráva z médií (španělsky, zdroj TV Azteca). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbFNRcmRkQXBLNzJQVGlibGlaVEkxeXhlTGhpaG52S0NQRVdUYWNzZzlITXFjdU1xdXYyOHc2bHE2MnAtTERma2VkZVB1ZUVBbzZoUE1SWmxCeE11d1cwZGJkMDhBNkxiVkhnYmY4TnE1LWdKWjZjWXVEN3RDNXc4aWxMYmd1bFR3SGxsQWFFUEJVb1hsZjg5a1ltalB1Rk94ZmVzSndPWEkxcU1GTGExak5mTFJGY1NfX3ZmY0tWbjVFNnB3T1JXeEtZdXExMEE?oc=5",
+   "source": "TV Azteca",
+   "type": "news",
+   "expires": "2026-12-29"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Asesinan a líder triqui en Oaxaca; prevén protestas",
+   "summary": "Zpráva z médií (španělsky, zdroj La Razón de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWoyTm1ERmlOa2NlM3pZUGlQVzF5ZjVFLUdPRm9sM1pYRlhyRzduRTc4NnFPUDhUc2M0VG5uTmNfVG5ZbEpoTGlJRFJSZ0JjOFJZdFMwSnBOYmlub3VzYml0WnEwQlpackVyakM3WUdkZWdlT0ZZRE9sRnF6dWZRbVNZMXlIMnMyUDFrRTJaZmRuU2JWQUFKUGg1RdIBtgFBVV95cUxOcmJHX3F1VVlBNnJYdEdXamM2ejRMOTdxdHpxblJ1UDRwOVhhQ1FTdEcyeXdmeEJTbVhEaS1vZDIwdkhUdzQ0eWFreXdqVHY1LV9KUHZ2NV9PeXh4RGFCZ1ppTTdiZ2FDZ0lEZmY1WnRCZXBWWlFTQnJDcGRkcnMxVGpBR2l5ZHFHaGs0RG9IckZZb0F5YjBZYUpNSldZR0Q2RGo1VzhFQmExcndCdUl5VG02ck00dw?oc=5",
+   "source": "La Razón de México",
+   "type": "news",
+   "expires": "2026-12-29"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "U.S. Strikes Disable Panama-Flagged Ship Attempting to Evade Iran Blockade",
+   "summary": "Zpráva z médií (anglicky, zdroj The SOFX Report). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTEVVbnNIb0tDRGdjYmgyUFVkQkk1TUhqY0tpc3hTT2l3UXBkeGRiMnVodFVHdGVxZlQwXzdUbU15ZDYtOW96bnBuMTdVLUNOdERaQWtjREVNTDNEd1Uxc1dWX0lVT0Y3TTE5OXhFUHZBUFFPQzhqU1RNeE1pdjhYZE5JYmk1dzYzTHpjRUZhZ1JsbXVybmc1ZjdEQQ?oc=5",
+   "source": "The SOFX Report",
+   "type": "news",
+   "expires": "2026-12-29"
+  },
   {
    "country": "Panama",
    "category": "Přírodní katastrofa",
@@ -14,6 +76,18 @@
    "expires": "2026-12-26",
    "lat": 7.41,
    "lon": -80.36
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Aeronave militar de EE. UU. inhabilita buque con bandera de Panamá por intentar violar bloqueo a Irán",
+   "summary": "Zpráva z médií (španělsky, zdroj Soy Nueva Prensa Digital). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNenFwVmFlcTFkTnluakJDdjE3VXlvMmRZY0cyNUJwcTRybDdfR2ViN0NVSWhTdHRDU080TWpxQmJoRlF5MHBtZk5JcmpuM19SQVZoS090cW5jZVVXY19EVUkyWGVNQ3NhZlRrMnBMZWhsY25OWVBhWE5YUjRxTGlrWVFRZFJveVJ5SWl3NkpfcE05TklDTlZhanA3Rl94dml2SlZFVU41UGl4Tjd4TzVXa1hPVnE0ckhiMEc4QTc2MGVydUlNclA4TW0yRDNaZGwzbmJCcA?oc=5",
+   "source": "Soy Nueva Prensa Digital",
+   "type": "news",
+   "expires": "2026-12-28"
   },
   {
    "country": "Mexiko",
@@ -64,6 +138,18 @@
    "expires": "2026-12-28"
   },
   {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Estados Unidos ataca buque de bandera panameña en el golfo de Omán por intentar evadir bloqueo contra Irán",
+   "summary": "Zpráva z médií (španělsky, zdroj La Estrella de Panamá). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN1dMa1gtQWtpTVZPb2pRX0RFbG9qdnl6VjhuNnJSTkFQaUZ0OUwtdjM5ZUc2OXRDcktvWncyTHFqRUdVRkQwb1JHVFg5WVV3R2VZU2EzUEkybVI2RWZGSHdydWt3WTZ5VXg1Ry10b3YwbWRBN0NwZFNheFliQTBvNU9FM1dzSEI5NE9pUXQwb0ExSFo3NVY2SmVJVmhJbWhGc0QzZFRRb2ZwM1NndUE3S05oNXBJU1oxRWN1c09TSmVfeDg5a1A2cE1RMlB1VTA2SXkwNWhuRTY1YXhBNFhqSnJnblpwbEhMS0Z4VEhXYVdWMHRxcXfSAfsBQVVfeXFMTm5aV1EwUEM0eWsyd3VhVDFfeHk4b0g5U0syTm5VdmQyUE4xc0lmUHR2WldvTE5iZERSZ0JySjlBc3FOc0pBZ0VKTkV1NEpfTVItX2w1WFY4U2NGSUZqTnZ2bmUwd2kyZnFVUG9VSFFCZU10OHNBT1V5cHIzNFV5X1h5MUFFRUNiaXdOY1pBSmdUWFRKX2Q3Z2FVamFkeE1JYzRNTC1lcEVNdnFOOXpVeVdxZDZmRVpRUzJlSVJ3aDNkVEEzOFNUb1J5LWFrSUh3SkJxRDZRX1ZqZ2RGZTFrTUV6b3U4VFpkMFFFWE9QRld0ZDBlenJqdVVEVE0?oc=5",
+   "source": "La Estrella de Panamá",
+   "type": "news",
+   "expires": "2026-12-27"
+  },
+  {
    "country": "Kostarika",
    "category": "Protesty a stávky",
    "severity": "info",
@@ -72,18 +158,6 @@
    "date": "2026-12-22",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMnNON2tpZERCQ0RBSWVITEc1ZnVhbDc2V1dhd3hWZHg0RXZTYnd4Q1pBT0xLNy1IQlBLMDQ1RWhia3RiZGJtbGJiQVN5MEE0Tk9Sc2xWN2s5cDhTeE4yMVJNQUFvd20xSjBoRHIwMEM1Sm1OQmN2XzRjLTUzSjA4VUNvMkhTYVhPRG1rcjJxdmFuUmZ3MGJsNGlqWG1qZmx5bFZaaWtpV3liQy1kVXlpRlZEVkl6ckdPdU1kakJkYW93V3NKbmxreF93RHRYQ3pYcmlRV2YzYUFwNllwTGxMNEJZWHd2UQ?oc=5",
    "source": "El Mundo CR",
-   "type": "news",
-   "expires": "2026-12-27"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Estados Unidos ataca buque de bandera panameña en el golfo de Omán por intentar evadir bloqueo contra Irán",
-   "summary": "Zpráva z médií (španělsky, zdroj La Estrella de Panamá). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN1dMa1gtQWtpTVZPb2pRX0RFbG9qdnl6VjhuNnJSTkFQaUZ0OUwtdjM5ZUc2OXRDcktvWncyTHFqRUdVRkQwb1JHVFg5WVV3R2VZU2EzUEkybVI2RWZGSHdydWt3WTZ5VXg1Ry10b3YwbWRBN0NwZFNheFliQTBvNU9FM1dzSEI5NE9pUXQwb0ExSFo3NVY2SmVJVmhJbWhGc0QzZFRRb2ZwM1NndUE3S05oNXBJU1oxRWN1c09TSmVfeDg5a1A2cE1RMlB1VTA2SXkwNWhuRTY1YXhBNFhqSnJnblpwbEhMS0Z4VEhXYVdWMHRxcXc?oc=5",
-   "source": "La Estrella de Panamá",
    "type": "news",
    "expires": "2026-12-27"
   },
@@ -182,20 +256,6 @@
    "source": "El Valle",
    "type": "news",
    "expires": "2026-12-26"
-  },
-  {
-   "country": "Nikaragua",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M4.9 – 6 km E of Corinto, Nicaragua",
-   "summary": "Zemětřesení o síle M4.9, hloubka asi 123 km (6 km E of Corinto, Nicaragua). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 1500 km.",
-   "date": "2026-12-20",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-23",
-   "lat": 12.48,
-   "lon": -87.11
   },
   {
    "country": "Mexiko",
@@ -330,66 +390,6 @@
    "expires": "2026-12-25"
   },
   {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "After 30 Years of Speaking Spanish in Costa Rica, I’m Going on Strike",
-   "summary": "Zpráva z médií (anglicky, zdroj The Tico Times). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUHJNR1otbEhXZ3BZNlctUzhVc05mSXZwR0tsQTdNeEFlWUt6aTZoQmlONWZBN0NTNjVFdGNjYkZlT0RsakhlZ1V4Q3hXVGpIeGtrV2laVEkwR2ttYlpVeWRPOEc1VkZPTWV5VmpydXFPVFZwN1E?oc=5",
-   "source": "The Tico Times",
-   "type": "news",
-   "expires": "2026-12-23"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Marchas, bloqueos y alta demanda en el Metro: el pulso de la Ciudad de México este 18 de diciembre",
-   "summary": "Zpráva z médií (španělsky, zdroj Revista GENTE). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdHJaMnFUVGQ0Zm1mM0tRdzRoNmt0Z3gyd3RKNmlYWU9UTV9JcVg4N25Nc2RBbkNYdC11SEZjQ2I5REdWTUFlRmZVWGxZQkZLMFFEeTZJRTdVRy0yamFFY1NVLUxJczBIZEFMS1MyQXUxTzNwWU84TDNuM3lXdHhKTU90OEVVUk5BNkZFendqdTY3NWxpUlFoMDJVSVRxS0NSemFGUEpFNmJmWjNTNWpIb2o3QTRGekxka1B5cW5lbU9vZGY3bEZraVNXS29fcDBuOXZiV1VwZw?oc=5",
-   "source": "Revista GENTE",
-   "type": "news",
-   "expires": "2026-12-23"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "México bajo la lupa: investigaciones, crisis y protestas que marcaron el 2026",
-   "summary": "Zpráva z médií (španělsky, zdroj Meganoticias.mx). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ19rLU92WGdJWUlsdXlIb0N0OWxLNUpxem9NS3FEa2ZWU0x2a3RyQjh5Y2ljdTUxRUpJVDNqQmpvanZWM2xPR3Z4ekpIeTA5MUtEU2lqVV9RRHFZcUZrSmFwalNJNTJwQ2hPSjhUU1VFcTBQQjN4ejhwazJKZ1dUYkp2ZDdfbFA0V2JuV0xzODlzekJ6WEw4akxTWUF0eU04dFEtRm84TjRYdDhIbTJYQnlGbGtVdEh5Q3BOcDM5bE1wOEFzd0Vr?oc=5",
-   "source": "Meganoticias.mx",
-   "type": "news",
-   "expires": "2026-12-23"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Samuel García asegura tener amparo que levanta de “inmediato” bloqueo de cuentas de la UIF; niega viaje a Texas",
-   "summary": "Zpráva z médií (španělsky, zdroj vanguardia.com.mx). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVVobkJrbFFQVWJ4SXJzdzVLUGpjYVpQTnlQNFZ3UDFBOGJZczBRZFM1dmNNZzZCZmNnazhlSUpMVWpPUE1ZSFNicnJMbUptd1ZVdVlSUXZhbmJzVnExT2F2NlVNRlM5b1czM0lNMDEyNUpFN0JPZGp0OVJ2TGFFUFY3dUxjWkIzazRuM0l1M2dqaWhfN18ta2xVVEh6RHZpUno5MlRmWWNnTVZKVHFDXzdkcmZkME42LVpFbmRJaHdmb1NmTEtJWlNqVjNvZ2g2LVhfS2Rjek1YQVV4ZXg2WFNtS0VOY0dXZDJnRC05QURZdDQ?oc=5",
-   "source": "vanguardia.com.mx",
-   "type": "news",
-   "expires": "2026-12-23"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Luego de Dos Días, Comerciantes Retiran Bloqueo en Eje Central en la CDMX",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2E3Qlgza24tYzhkTHJRQjRrcF9YRmpkQ3hBQWl2VUlNLTFndDd3YlRQNnl0UUpYdURIcE1sdzdPR09aVmFDbUpvRE1FcUVWNTdzbnQzYi1Bb2xrOE1hd1VXbmRJVjBpcjVsVC05ZXFQOWt3R0lJWmExRmdUN194NllZSloyZHNLT0steXRLVE1YNm45RjFsVFdTWmE3b0EwbmMwRGplOVFXckhiaGlrRzBOSXpaaERoNzVqazU1X29DdnBMLTk4OUE1OGg?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-23"
-  },
-  {
    "country": "Paraguay",
    "category": "Cestovní doporučení",
    "severity": "pozor",
@@ -400,30 +400,6 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-24"
-  },
-  {
-   "country": "Panama",
-   "category": "Cestovní doporučení",
-   "severity": "info",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Panama)",
-   "summary": "Co se změnilo: Removal of information about an earthquake in Panama ('Warnings and insurance' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-16",
-   "url": "https://www.gov.uk/foreign-travel-advice/panama",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-23"
-  },
-  {
-   "country": "Ekvádor",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Ekvádor)",
-   "summary": "Co se změnilo: Updated information about the state of emergency ('Warnings and insurance' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-16",
-   "url": "https://www.gov.uk/foreign-travel-advice/ecuador",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-23"
   }
  ]
 }
