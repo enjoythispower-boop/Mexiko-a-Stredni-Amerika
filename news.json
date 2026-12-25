@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:13:10+00:00",
+ "updated": "2026-12-25T11:59:29+00:00",
  "items": [
   {
    "country": "Mexiko",
@@ -14,6 +14,54 @@
    "expires": "2026-12-27",
    "lat": 16.23,
    "lon": -98.5
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "México se pronuncia ante la primera mujer al frente de la ONU: alarma por el bloqueo y exige relevo latinoamericano",
+   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTEtaODBCRzUtLVhWby14Z1ktLVdvV1pkTTdqbC1wdUxzRi1DSG1OZldBX19RbHlwVnZNTTVZbFBwU1U5b1ZPcHdtQTJfUXlrcU92RXBwZDRLWXliSWpodF9UVWJCU0NEQmJQUHpsZDhleVoxeEl2enNFMHo5MWFVajc0Njk5R05WSHR4SWFmY2UwZnZzNHpCd1Y0MGlHOXlKbklRcGtBZXlPZThmZXdBbWhYN3pxWmJSXzF1b2laWTFtSmpVR01IYUkxbFJxMWMtNzBQZDg5RFk5UEVCRTBNWTdWZHBSTDVVZ2xGazdB0gGIAkFVX3lxTE9EVUI1c05OM1RmNF9pWmo5c20tWl9UdW13bEVKdG5oWGlDbzVTaFJienkxRzcwWDZaMjVRZGpKV2ZILUF6cmlpLTBvYkQyOVBLbC1sd1MxaVVEZllnOGlxYjZ3SEQySUk1T0h5NUFZWGtnZlBKNjVxRUlVRk1tNFJZZmgxbjZiVUUta3I4UHlycHdIcVlHRkNXTjI5eHBoZlJ3SDViOFFNNFgzckZyWmVxYl9IcjN4aE9MWEU5OFV3M0syYmFCaERLTGVLVzB5RHNJUG40clZERmZ6X003QmI5ajhUU2NUMW81QldfOUgzekJ0MzkzcjJobFlIQmluRzMyeUpuQ2tpSg?oc=5",
+   "source": "Infobae",
+   "type": "news",
+   "expires": "2026-12-29"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Colapsa la zona norte de Oaxaca capital por protestas de trabajadores de Salud",
+   "summary": "Zpráva z médií (španělsky, zdroj Enfoque Noticias). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYWhjY19aVGd0QmpacU95TWhJRVRqVXJwdlNPT2JFWlRiR2xzX21OMmhxRG9nMGt1b1Z4a2NsRXRBWmNDTHh0eU8wSmJzLXl6VVkwNXNsTGlUWkdyQU40N044aGxwSTdhUmFwN0paeWxYRVZIRTdVVnBiLXpWREhuOXExT3dzaEtUWVRlVXViT3MxRkc3MVYwakIyY0xwVXZWZF9hOHNQS0lCaHlQam9jRVg5ZmFBN0NJWkE?oc=5",
+   "source": "Enfoque Noticias",
+   "type": "news",
+   "expires": "2026-12-29"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "EN VIVO Bloqueos carreteras hoy 24 de diciembre: ¿Qué pasa en las autopistas de México?",
+   "summary": "Zpráva z médií (španělsky, zdroj TV Azteca). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHl3Uzlqd2VLVGEyR09aVEY0MzZkXzY0bi1va0wxa19DV2d4QWdZbzIzaWthU3NYdFpMRkVoSUZyMFF5VFVzUTZka2ZwRHpmbDVDLXMxV000RGNVMXRIa01GMDl4T1NBRVhJTnR2WHB4eW1MeXF2NnRTdVlyaGNRNENSRVB5WUpXZ2VuejE1Ymp6cnlfNHZqZ3RubnVaSTBPcUlHXzctaUtaeGJtYmd4QzFYV1dXdmVsQTh0Z0Z6VlVTR3NsdGc3WWRJU3Nsdw?oc=5",
+   "source": "TV Azteca",
+   "type": "news",
+   "expires": "2026-12-29"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "U.S. Strikes Disable Panama-Flagged Ship Attempting to Evade Iran Blockade",
+   "summary": "Zpráva z médií (anglicky, zdroj The SOFX Report). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTEVVbnNIb0tDRGdjYmgyUFVkQkk1TUhqY0tpc3hTT2l3UXBkeGRiMnVodFVHdGVxZlQwXzdUbU15ZDYtOW96bnBuMTdVLUNOdERaQWtjREVNTDNEd1Uxc1dWX0lVT0Y3TTE5OXhFUHZBUFFPQzhqU1RNeE1pdjhYZE5JYmk1dzYzTHpjRUZhZ1JsbXVybmc1ZjdEQQ?oc=5",
+   "source": "The SOFX Report",
+   "type": "news",
+   "expires": "2026-12-29"
   },
   {
    "country": "Mexiko",
@@ -53,18 +101,6 @@
   },
   {
    "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "U.S. Strikes Disable Panama-Flagged Ship Attempting to Evade Iran Blockade",
-   "summary": "Zpráva z médií (anglicky, zdroj The SOFX Report). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTEVVbnNIb0tDRGdjYmgyUFVkQkk1TUhqY0tpc3hTT2l3UXBkeGRiMnVodFVHdGVxZlQwXzdUbU15ZDYtOW96bnBuMTdVLUNOdERaQWtjREVNTDNEd1Uxc1dWX0lVT0Y3TTE5OXhFUHZBUFFPQzhqU1RNeE1pdjhYZE5JYmk1dzYzTHpjRUZhZ1JsbXVybmc1ZjdEQQ?oc=5",
-   "source": "The SOFX Report",
-   "type": "news",
-   "expires": "2026-12-29"
-  },
-  {
-   "country": "Panama",
    "category": "Přírodní katastrofa",
    "severity": "info",
    "title": "Zemětřesení M4.7 – 7 km SE of El Cacao, Panama",
@@ -86,6 +122,18 @@
    "date": "2026-12-23",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNenFwVmFlcTFkTnluakJDdjE3VXlvMmRZY0cyNUJwcTRybDdfR2ViN0NVSWhTdHRDU080TWpxQmJoRlF5MHBtZk5JcmpuM19SQVZoS090cW5jZVVXY19EVUkyWGVNQ3NhZlRrMnBMZWhsY25OWVBhWE5YUjRxTGlrWVFRZFJveVJ5SWl3NkpfcE05TklDTlZhanA3Rl94dml2SlZFVU41UGl4Tjd4TzVXa1hPVnE0ckhiMEc4QTc2MGVydUlNclA4TW0yRDNaZGwzbmJCcA?oc=5",
    "source": "Soy Nueva Prensa Digital",
+   "type": "news",
+   "expires": "2026-12-28"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Gulf of Oman showdown: Panama-flagged ship in flames; US declares war on ships defying blockade",
+   "summary": "Zpráva z médií (anglicky, zdroj Mid-Day). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMFpaYXlkZjhjT3NCazVfUmFsNnB6T1d0eDRrTmx4N3RYTG51OGI1RDVVTVd0UDRZV2JhaWE2Z0ZoRnZyQlBaNEFOeWVzclRVRnM0Q2V0OGZRZW5wTHkxM2g4eFNhR1RPZXV6Q2owUHZEeDQxd0REOXREVzNpZmU4RUJRNW5oZ3dSOG5VMkEwdEIyN0gwU2dnOGxud2YxTVZIRW1iSWM5VGJhT05tb3A5MGluajRKYTZYRWcwaHoxcXl1MExiZUVtSmxSSXN0aHl2RDA3bGFwM0VDQmVrc19rSw?oc=5",
+   "source": "Mid-Day",
    "type": "news",
    "expires": "2026-12-28"
   },
@@ -306,66 +354,6 @@
    "expires": "2026-12-25"
   },
   {
-   "country": "Nikaragua",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "La sucesión masculina en Japón desata protestas entre los seguidores de la princesa Aiko",
-   "summary": "Zpráva z médií (španělsky, zdroj Vos TV). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2E2NWZ5SXlNMHZ6cDdaME16d3FnVGpXdWY1TWpYN2lqUXZvS2JLNG0wNGtsLV9CYWQ3WEFUMzBkdnlXV1lybXlYWTUzN1otR2VSeEhRYjI1Zk9zaUV5aVYxY1Y0VUNXVXhLZjFMZm9vdUhTdXFrYkxtOWRjUDU5cUlyR0RDWXc0LWRaS2xlQzYxTVYyYzFuaXZ2TzJaalU?oc=5",
-   "source": "Vos TV",
-   "type": "news",
-   "expires": "2026-12-24"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Drone strike hits Panama-flagged oil tanker in Black Sea, two Indian seafarers evacuated to Romania",
-   "summary": "Zpráva z médií (anglicky, zdroj Telegraph India). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1Z1YzY1R3kxdkRmekFmdXpMZTVqd0dLcnktbXlKb2prdnp6Rmw3M3ViWkFMek44Rm1SeG9hMXY1aTgwdngwOFN2dFEyUS1tT3dYcmd5ckxYUEdCNEc0YlVtUzFqYkcxRWlIS3NaTk9UellZZmhOdXNKZm5kRmwtMUh0VWdmMEVHYk5pSW8xM1M5NW1JUG04Zjh5bW5fVmxIUy1QeDEzdktDWF9mMDcxeHVxSmdOOHliUVhlYmcyaFUwOXBqUHRaYk1tSTFmR2xHQU01V3dENkNreTVFbTBreNIB5gFBVV95cUxPTy13TTE1RklIZmlsQXBNMnpTc3RpR3hPa2pST3Q5VU5QMWd0VzZMV3FhMHV1VFZNTElfU1Npdnl0SE1sT25WZkM0ekRsMldYSW5COGszN1pqUVlJLVRLUHZGem54X2h4LWN6aXVmY3pjb0VXXzRDUk53MHhoYWlRek5WeFUzZ19LZG1kSUd3R2JKWHFSWDdSWXFWMWdMY0RzdlNEOTVKOXBkaEloekJSSEZ3ZElEaFhscGRON21fR2dFQjNKM05DdU5DcTB4UWpBdWlTRlNBSTJXRFc5SmFuZ0N6a2FQQQ?oc=5",
-   "source": "Telegraph India",
-   "type": "news",
-   "expires": "2026-12-24"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Two Indian Sailors Rescued After Drone Strike on Panama-Flagged Tanker in Black Sea",
-   "summary": "Zpráva z médií (anglicky, zdroj theopenpress.in). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmRvV0h1M3J2UmJ2MUtRV05UNjd5WjR2cnBKUDhCLThVSkx5NC1WdDh1bXVQZ0ZKVm92cFMwaHptUHFjeE9nTGFWVnlUTUdSLXhveXhSX0xVU0p5SmdzU1JvVVpqbGo2V0lsakhKOXBKUTVlWGxreWhDbEJzYlpZbEtIcVg5dzhPbDY0bjJybw?oc=5",
-   "source": "theopenpress.in",
-   "type": "news",
-   "expires": "2026-12-24"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Despliegan 70 mil policías ante protestas y enfrentamientos en distintas ciudades de Francia",
-   "summary": "Zpráva z médií (španělsky, zdroj Periódico Síntesis). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGZWNiTlhiNFFfaDlQdnpRYjJDc3ZMMWdwT0VoMnVlanRmYVFMUWZCbnRCMDFrV0Q2UlJTNzhBTjRQMVJKZkRwdmdSYjVUdm5MVEpTWnlNeGRDWERtT3RfRW1KdDd4S0RxVGZwRG02ZzVoaFpZ?oc=5",
-   "source": "Periódico Síntesis",
-   "type": "news",
-   "expires": "2026-12-24"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Juez que suspendió bloqueo a Samuel García fue coordinador jurídico de MC",
-   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVpPdU0yZGp3WnRwelZkSVJMTFlSQS0xdjZZeDVCNjR5dUU2d3RXLUFMaWNsRXhuZTNyU3R5Z1lMR1E4QW9LLXNsdGp2ZmJFdk9Pem05OXA1NEtxamd1UjZWSVhZSTdEMzlOa3JhME5SblVySzB3Y3VOR0lXQVNWUmJHQzFCSU83SzJ0bmxRRDRTdmJRR0FXcXV1Mld5cjdqTEI3M1Rad0FrWWRsVDVqUEJ0R0FnMzJrYWhsOS1SQQ?oc=5",
-   "source": "El Sol de México",
-   "type": "news",
-   "expires": "2026-12-24"
-  },
-  {
    "country": "Guatemala",
    "category": "Cestovní doporučení",
    "severity": "pozor",
@@ -388,18 +376,6 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2026-12-25"
-  },
-  {
-   "country": "Paraguay",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Paraguay)",
-   "summary": "Co se změnilo: New information about possible severe weather due to El Nino, from late 2026 to April 2027 ('Safety and security' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-17",
-   "url": "https://www.gov.uk/foreign-travel-advice/paraguay",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-24"
   }
  ]
 }
