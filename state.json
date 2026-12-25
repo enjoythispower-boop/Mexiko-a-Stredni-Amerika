@@ -1,6 +1,6 @@
 {
  "cur": "s3",
- "upd": 1797691759484,
+ "upd": 1798223613096,
  "stops": [
   {
    "id": "s1",
@@ -721,6 +721,111 @@
    "date": "2026-12-18",
    "cap": "",
    "f": "photos/ppn47himxtgjm6z.jpg"
+  },
+  {
+   "id": "ppfziammy3bw3i0",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/ppfziammy3bw3i0.jpg"
+  },
+  {
+   "id": "pb2juoqmy3bw5l4",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pb2juoqmy3bw5l4.jpg"
+  },
+  {
+   "id": "pzdb5dtmy3bw6y9",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pzdb5dtmy3bw6y9.jpg"
+  },
+  {
+   "id": "pz8cor6my3bw8iw",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pz8cor6my3bw8iw.jpg"
+  },
+  {
+   "id": "p94y5j4my3bwakv",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/p94y5j4my3bwakv.jpg"
+  },
+  {
+   "id": "pfj6661my3bwbu4",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pfj6661my3bwbu4.jpg"
+  },
+  {
+   "id": "po78h6bmy3bwd6p",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/po78h6bmy3bwd6p.jpg"
+  },
+  {
+   "id": "pbbuc61my3bweg2",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pbbuc61my3bweg2.jpg"
+  },
+  {
+   "id": "pxufd1emy3bwfpi",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pxufd1emy3bwfpi.jpg"
+  },
+  {
+   "id": "poc8jknmy3bwgyq",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/poc8jknmy3bwgyq.jpg"
+  },
+  {
+   "id": "pyinhmemy3bwi8q",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pyinhmemy3bwi8q.jpg"
+  },
+  {
+   "id": "pii1vjlmy3bwjin",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pii1vjlmy3bwjin.jpg"
+  },
+  {
+   "id": "pk216zsmy3bwkxj",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pk216zsmy3bwkxj.jpg"
+  },
+  {
+   "id": "pd2ywcsmy3bwmny",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pd2ywcsmy3bwmny.jpg"
+  },
+  {
+   "id": "pnwhqhcmy3bwnxj",
+   "sid": "s3",
+   "date": "2026-12-25",
+   "cap": "",
+   "f": "photos/pnwhqhcmy3bwnxj.jpg"
   }
  ]
 }
