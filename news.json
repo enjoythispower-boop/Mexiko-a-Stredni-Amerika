@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-25T11:59:29+00:00",
+ "updated": "2026-12-26T11:30:50+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.9 – 135 km SW of Puerto Madero, Mexico",
+   "summary": "Zemětřesení o síle M4.9, hloubka asi 10 km (135 km SW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 890 km.",
+   "date": "2026-12-25",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-28",
+   "lat": 13.79,
+   "lon": -93.24
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Marcaron el año mundialista las protestas sociales",
+   "summary": "Zpráva z médií (španělsky, zdroj La Razón de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUx5X3JyM2pjT0tjMUF5TExnMTVDVHFPUjVLNXBUUHc4ZVR0LU1JRVNJaWNfVjg3ZnlPWGFoTnBQMEdmejVYdnlDbC10OHgxbDZKSlhsUlNoTTVoQWlIOUU4ZW5sWDlaRmVMUExELTE1RTM1WGpaOGRwQ1BiU2NBOE9TX3hZWllfOTJtRkJrWkJwY0dlbmV0R0dB0gG0AUFVX3lxTE9KOUxwZHlNS3VJVHd6c0I1UVVaOVl3Z3BQUmZGMXRQT2xiTHBrcFFuYUkzQUc0b1BCNXduZUNVNmpabnNaeldmUTFLT0tvN2c3cDRXRnhCUEFpcXN4QUVmYVRDckxmMm90SXJTMHY3dGxwbUJ0UGZXczUwNmVjYTF3TUo4V21CTnFPUTdUcTViQnRhRmplS2ZjdUdqb0xUOXBLN1BwQlo5bjBIOGQ3VG5YeHhlQw?oc=5",
+   "source": "La Razón de México",
+   "type": "news",
+   "expires": "2026-12-30"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "¿Dónde Hay Bloqueo en Carreteras de México Hoy? Así Esta el Tráfico en Vacaciones de Navidad",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjY4OVE0NEJITmxNWTRwdHl0dkJnbDA2aXRTZDNlbnBWUk00M1RYSnJDZzR6aE9KaXdCRmFXQ0FTclpaLUJfazlWRVd2SzFvY2ZQcHdWVVkwcXVEZDhTd25JbThjbkhDam9yLVNJSmI0aDM2eC1NeWZSRmNRcjlheGNNa0JTZUJDV0VQUzI2ZkVTREhvbDlZd0NsTFUydDBzZnNnY05wQXB1SjJoMTM4ZXpwaWM?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2026-12-30"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Bloqueos en Oaxaca hoy viernes 25 de diciembre: Calles y carreteras afectadas por cierres",
+   "summary": "Zpráva z médií (španělsky, zdroj El Heraldo Oaxaca). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMDJyM0UxaGFpZ1B6OXIzUWxfOXlsNTdrc2dGYnFBLTNCRGdRWm5oVDU2WC0wRUkzTU9SOGFFaUR1bHdwTWdpX1BUUUdSdmlRRF9VUUpZSHBmeDdhMkNfSGRoNkpxNi1WQjVkWllJMEVxU2ZfNktSVU5WRWJSYzhjNVE0TWZMZUdrbWVtT19GTnZSVWJJdTlTbXdNMko3ZlpsaVZzZkNnamY3TUNzUDc1T2tLeWs4QWcyNk8yNFZLbHk?oc=5",
+   "source": "El Heraldo Oaxaca",
+   "type": "news",
+   "expires": "2026-12-30"
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Infobreves de Escenas | Ainhoa en Costa Rica, Navidad en La Sabana y una huelga apaga la ópera en París -",
+   "summary": "Zpráva z médií (španělsky, zdroj Culturacr.net). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWMXF0eDczbVpiRUhBc3NlbkF1YnpwOWtySlVrcm9sNVNoVDRHYm8xMnpCZnBJd3hETmJvME4yMmdMZDRkTC1yVXBkWXFKbWVXa1Z0MU55M040aURGZHM00gFkQVVfeXFMT1ZRakcwY3h3TVlOV1R2V3VXMERJSmdNbm1ndkdpQWRqNFgzZ3hVLUU1UmplaGIzZjBoeFB6eHVCQkhOUWJZdW1GV2s1MXVUb3JFSHg5eklKSEV5cGY3WF95dnA4UQ?oc=5",
+   "source": "Culturacr.net",
+   "type": "news",
+   "expires": "2026-12-30"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Pescadores mantienen decisión de paro el 5 de enero. Mesa técnica tratará de evitar la huelga",
+   "summary": "Zpráva z médií (španělsky, zdroj Destino Panamá). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0p3R2lZSF96MXhpTHdsenJ1a0EyMTBQRGVBSkxQNHNnbzh3S0JtdjhiY2JfUTMxQ2FFS1JDeVZ3OFBpbXZNUXQycGpSVTVWWDJiOTdqbE5waHRHdFY1aUk1WHNXRTBxVlY4emREcFdSOW96S1lhXzBJcDR5c2J2WThSY3QxRVU5UkhXdlFZdXlIS3dSNXFXSHcyYWpHdzN1NWxTZFVBdGVNV2RrWEI1a3RQNlpOTlpReV91M1RhSnAycGl1dmkzVlln?oc=5",
+   "source": "Destino Panamá",
+   "type": "news",
+   "expires": "2026-12-30"
+  },
   {
    "country": "Mexiko",
    "category": "Přírodní katastrofa",
@@ -14,6 +88,18 @@
    "expires": "2026-12-27",
    "lat": 16.23,
    "lon": -98.5
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "La ONU nombra a su primera secretaria general, interina, sin resolver el bloqueo sucesorio",
+   "summary": "Zpráva z médií (španělsky, zdroj En Segundos Panama). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdW10STNfYzhzVWZFMWhxZktUY2lDNXJSd3MtR1Q5RDhKd2hLWTlIMk9vQ3YycDhlRVNPSWZncm94TmRyRlRnSG1pT3lLV1lTWnllZXpPVjh4YkV5WVZUb0c4UTctNzUyUmZHd2JNWXJ0cmZ4aHN0c3JYcFNJejdwUnh2c1FSNDVvemhmWHVBMVdmbFRkSHRfSjN1eDVveUVla0tCems1Q0syRXV1S2hYOThYQjBFckZ3bUo1X0xBRnB0WUpo?oc=5",
+   "source": "En Segundos Panama",
+   "type": "news",
+   "expires": "2026-12-29"
   },
   {
    "country": "Mexiko",
@@ -60,18 +146,6 @@
    "date": "2026-12-24",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTEVVbnNIb0tDRGdjYmgyUFVkQkk1TUhqY0tpc3hTT2l3UXBkeGRiMnVodFVHdGVxZlQwXzdUbU15ZDYtOW96bnBuMTdVLUNOdERaQWtjREVNTDNEd1Uxc1dWX0lVT0Y3TTE5OXhFUHZBUFFPQzhqU1RNeE1pdjhYZE5JYmk1dzYzTHpjRUZhZ1JsbXVybmc1ZjdEQQ?oc=5",
    "source": "The SOFX Report",
-   "type": "news",
-   "expires": "2026-12-29"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Marcaron el año mundialista las protestas sociales",
-   "summary": "Zpráva z médií (španělsky, zdroj La Razón de México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUx5X3JyM2pjT0tjMUF5TExnMTVDVHFPUjVLNXBUUHc4ZVR0LU1JRVNJaWNfVjg3ZnlPWGFoTnBQMEdmejVYdnlDbC10OHgxbDZKSlhsUlNoTTVoQWlIOUU4ZW5sWDlaRmVMUExELTE1RTM1WGpaOGRwQ1BiU2NBOE9TX3hZWllfOTJtRkJrWkJwY0dlbmV0R0dB0gG0AUFVX3lxTE9KOUxwZHlNS3VJVHd6c0I1UVVaOVl3Z3BQUmZGMXRQT2xiTHBrcFFuYUkzQUc0b1BCNXduZUNVNmpabnNaeldmUTFLT0tvN2c3cDRXRnhCUEFpcXN4QUVmYVRDckxmMm90SXJTMHY3dGxwbUJ0UGZXczUwNmVjYTF3TUo4V21CTnFPUTdUcTViQnRhRmplS2ZjdUdqb0xUOXBLN1BwQlo5bjBIOGQ3VG5YeHhlQw?oc=5",
-   "source": "La Razón de México",
    "type": "news",
    "expires": "2026-12-29"
   },
@@ -304,78 +378,6 @@
    "source": "El Valle",
    "type": "news",
    "expires": "2026-12-26"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Protestas y actividades sociales para este domingo en la CDMX",
-   "summary": "Zpráva z médií (španělsky, zdroj El Informador). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-20",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSlZVc0E3MkMyNVJocHhyQktBWFdVTkNmWWdXMjFqaTRzTzJtZFdkVDlfZC1sS2FWRmFKdVo5dlNaRERTaEt3czlyME0zYzhScDEwZ1RzMnc5LXA4OFdMMnVjQ2FNZ252bXMyb3p2M0prbjF5VmVIVzZIM2dVQ0NydWhfUGdzYmtxSy02TVJqanpNY21HLVhDcUp4TWxUaTRQOExUc2M5N0Yxbk9WQTFxNVBlTdIBuAFBVV95cUxQZ2Y1ampLaGVjQmxZcG1kRkNtYlFsQ2t6SU02LU51NmdPbzlPNl8zczBiT24zc1lFaW9qNERSRXNKZjZ1WEVHc2paZTd0OWNMWE1LR29sZ2R5RWUtcXNPS1ZCbmxOeTYyU1pDd05fUm5lZnRWTWNLdjRVeWotWG5kVHJzV0V3ekRYMHhrQzh0NnZEa0ZwbGFTb2lfbHR3cWVXd0pHajl5YmZsSXdfQ1dsdjBWWTA5b2Fq?oc=5",
-   "source": "El Informador",
-   "type": "news",
-   "expires": "2026-12-25"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "La huelga bananera de 1960 que marcó la historia laboral de Panamá",
-   "summary": "Zpráva z médií (španělsky, zdroj La Estrella de Panamá). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-20",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY3BTMmlBRUY3UDZIanE3RUQtMnBMM3Z1ZjNsT2NEM2V3Q29HZnBYczlYY0NZNXd1WTRoZUpuTTRxQkFScmN1MTJsMTNjVzlwbWM5am1EMG1hb1hFdk5yNU5xaXJvY29Zc2ZfaTNMRFZESzA3VGFuMjIyRDVDcTdZOGVkS2ZIb256ZWRZWVFfN1lRcmU0LUhaMjhUMjlIcWx4RTl6aXFFbkVVNlo3VWFIUlVzTVZkb09OTy1tOWFpQ3ItY3BoTWpLZjhtRjVLcnPSAdQBQVVfeXFMTU0tOEs1VEhQelctS3ZVZTZwU3NYMzlHaUFPMWEwZW5ERHJfUFkySktQNzc1SURiTmc1YlhWbWhSTDkxNmFteTdhM0lnZ2l2NTJ2dXlTbTZZMkhhS0hRV0pPZjBSczJqTVY2anpKTkNQdEJfczVVZ3luTDd6SnVvSmdVNExTRmdMZGcza05QZWt0MEQ1Nlc5OWJqRmtLYUl2aUtCLXREUHIxRXBSdHY0ZElkWHpUb080RFNhWmQ3QUxmZzRpVnFBVThVLU5tenM1UGswV0U?oc=5",
-   "source": "La Estrella de Panamá",
-   "type": "news",
-   "expires": "2026-12-25"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Protestas en Israel dejan 29 policías heridos y más de 20 detenidos en marcha pro-Netanyahu",
-   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-20",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUFINXpOR3hhSWlxbk5JcVZNQVFyY3ZUNmFQS1ZFcG1JMUhkSTZRZVhCWGtmTGFRenVSR1ItMlRCZ2cwSXZKRm5PQTBEc2dHc1BZZ21mbG9SWVFlWks4cWtyS3h5VEtaZDJsRmxxcC16SmcwZ3VVMWZGamwyQTBaM0VyUTlQaXctalBvN24tOXA4c2FOUEtfdndSRFp5akt0MF9OU0tYeVlOU0pHNVZ6ZnNnX2VpOXdOdDJtZXc4RXFOV25Ra1hpWmJwTVBBaWFNNDZNSzdB?oc=5",
-   "source": "El Sol de México",
-   "type": "news",
-   "expires": "2026-12-25"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Disturbios en Israel durante marcha de simpatizantes de Netanyahu dejan 29 policías heridos y más de 20 detenidos",
-   "summary": "Zpráva z médií (španělsky, zdroj Proyecto Puente). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-20",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS1FPQUhlcUtOYnBTUFdUcHA1THpiTEFvQVdieURRNXdqVEZHQ0R2ZUhSNjhzRURzWE53ek5wZ0w1UnQ3R3FUclNrNGY5OGNKU2hwUTcxRzczMldoX2FFdmkyX0hYR0hNUDYwdFNkNEhEOWFkdkRBMjlFaTBISHRHVHFDUXlEV25WT0dfWVh2MmtEaWotb1VGcUFscUdKMmdscTByZDRRTGVOLVFYZllFQW5KQWlnMDN0RzE2STVYaHZZU3NpMzFwR2Rpam4yX0k2MFdTWHFsU1FwUEdDS1FyZmxwY0p1VHVaZ3FB?oc=5",
-   "source": "Proyecto Puente",
-   "type": "news",
-   "expires": "2026-12-25"
-  },
-  {
-   "country": "Guatemala",
-   "category": "Cestovní doporučení",
-   "severity": "pozor",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Guatemala)",
-   "summary": "Co se změnilo: Updated information about the state of emergency ('Warnings and insurance' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-18",
-   "url": "https://www.gov.uk/foreign-travel-advice/guatemala",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-25"
-  },
-  {
-   "country": "Kolumbie",
-   "category": "Cestovní doporučení",
-   "severity": "info",
-   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Kolumbie)",
-   "summary": "Co se změnilo: FCDO now advises against all travel to the Catatumbo region of Norte de Santander Department and against all but essential travel to the southern part of Cesar Department, from Augustin Codazzi to El Paso and La Jagua de Ibirico. FCDO continues to advise against all but essential travel to other parts of Colombia ('Warnings and insurance' page). (text ze zdroje v angličtině)",
-   "date": "2026-12-18",
-   "url": "https://www.gov.uk/foreign-travel-advice/colombia",
-   "source": "GOV.UK (FCDO)",
-   "type": "adv",
-   "expires": "2026-12-25"
   }
  ]
 }
