@@ -1,12 +1,72 @@
 {
- "updated": "2026-12-26T11:30:50+00:00",
+ "updated": "2026-12-27T11:39:26+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Protestas médicas y menos del 3% DEL PIB: estos son los pendientes del sistema de salud en México",
+   "summary": "Zpráva z médií (španělsky, zdroj NTN24). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd2RsWjFLSWIxZXM5ZnhmOHdGXzdMWTZxZUpKWTRDelJGRHpsbFhnLW1jd3BjR0N4WUVheXh2QjNzLTVzb3M0OHoxUkZkWkV6SUVBenJZcUVERDZFSDNGaF9NeENuX01uNF9EM1d2UkVqM3JLVmRCNXlPS0doNGtmaGU0eTByMkdtanY3dEY0MFVMS1R1ZzJwMi11MTgxMEx4c2xKSFhFeW5TQ05LOWQ3Y0hvbmluNDdrNmdQQnlmcElsQmVpbFhqM0g0Z0FYQlVZRE1Kdk1TOEo5YlNr0gHcAUFVX3lxTE54WVVqTTBRdko3RkRUaFo4MXhWQ2VkMnhkQXFtanFYZHZWQU1OZHdXNFNrSjBRM1FVUVRucGRZNVFDT201aTV1SWdlQUEzOWhQMHFORGhrUjJtUzN2Y0dCeXRzdnVlYnRyU19iWWhGRkVoWnliUVAwMHEwOVUzWDdndTUtWVVvTkwtYTh4c21HMWFPYnY3X1pSWE5CZEpNeTVUcEZVYjhQRFM5QWNDUHB3c2dCTUlxNVNJWjFOY3dRQ0JsZjdKaFRIb3VhMUpuakRmc25OcnpIXzFqTWc?oc=5",
+   "source": "NTN24",
+   "type": "news",
+   "expires": "2027-01-01"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Thousands rally against Israel's new govt, sparking clashes with police",
+   "summary": "Zpráva z médií (anglicky, zdroj zeta.com.pa). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVnhZMnZZc3lPRDhISjZ4OGhLeWtGTkRWdl9BQVhJZ3QtdzJZcGtWNkdUUktxSHo5Vk9JdFNsOUhnQ28wWDNoQm1PNVBVM0FYWmFjb2FKSGZXMHdUaE1SNTlUZGhaLU1nQ2ZyMGFDVVlZckk0UFZvV1dXWEdnX015UExoZkhwMXRrXzNXa0VuVFpEWEpjSWdtNHRoRzVuODNqSHpla05PQ3VZUlU?oc=5",
+   "source": "zeta.com.pa",
+   "type": "news",
+   "expires": "2027-01-01"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Productores de México y Estados Unidos preparan protestas simultáneas para exigir cambios al T-MEC",
+   "summary": "Zpráva z médií (španělsky, zdroj eltiempomx.com). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPXzhWV1RXNUM2SjBPaFFIOFJidEJhRmtMSUJ0VEJVcTZLLWhUMExNZ0ZlSS1GellRcWs1SjhmSUl3QmdhU0lFZVBBZWJCNmttUjVEVkhGcHNnbzJpdF82ZU5kbkYtS2w1cDBydnlpSGZkclUtbmtYVGt5ZHRud0o2cGpDc00xdnVyanQzVFhqVzI2LU02cmdabUw5ZkotZUI1bHlwejE5TlgtWlh4UnNNbVhvTHhOTm1xOEJSdWVDd3dRckVuMlRhekEzaWZZOTdCTmhjSHBR0gHKAUFVX3lxTE9lVEhGVWlUSk96VktDaGJ4eW1xd0xyLXBoS1ZiMlJuQ21yTmh2NG02TlZvS2NTQ2M2NTk3X1dzVTIzNVlsUWJreUd3YjRQSU05TTRkLU5SWHNPWURBWVJ5dEh6Z255ZVJHQTA0UU5RdXFOVDRmcDF1cWxyWHRRNzd1NmdJQ3dzWVU4cFFSMnc0V0gzbmhnYVZ0ZVZvVGFFUE5VdERtcnBITHJIQW5WbnpGbmNPYnZPQ0ktREhuSFF0ODA4dlc0ZkNoOEE?oc=5",
+   "source": "eltiempomx.com",
+   "type": "news",
+   "expires": "2026-12-31"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Productores agrícolas de México y EU amagan con protestas",
+   "summary": "Zpráva z médií (španělsky, zdroj Uniradio Informa). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGktSG9BUHVNRnl1d1BPdkdwOXJkS3BRRUpXTXMtQTR6UWJzZkcybDRVQ2pIT3Q2S3JOUFJMVEtfWHZOM3N0cVNyTWl0OE9TamY4SmFpajB1bDVCN09GWXZpeDlLQlJzc0hlVGRyZ2hPMWVJSEtOdzc1YVVvVm5tM3ItX3dGM2h2RnNuMXBFc2tyUlVLYldFZDZtbmlqUdIBowFBVV95cUxNV0N0YmRnUlFxMjFDSm11N2xwTnJjcFBhcUgxbGdBdDltdVJKLW9yaVNqREdNMDMydVY3MFlTcjhBWVR4VExISXg0anYxdS0wZTdVYm91Wjc0Qlg3NGhLYk94enYydU5CQTFoOFVUMnA3OGo2ME82eDVtRnRXVnlfSThkOFdBMlJKX0ZWSE1lMjRmbXFCZWtoanE4aHZ0SHZwRm04?oc=5",
+   "source": "Uniradio Informa",
+   "type": "news",
+   "expires": "2026-12-31"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+   "summary": "Zpráva z médií (anglicky, zdroj zeta.com.pa). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmN3R3BOREZtTkY0a0lsUl9WSFFkamVfOXZsZkNYMjdpUktTbUpKQ0VSRlBncl93ME9zckdjS3ZRNnZLOFlIWmZuMnRHbGtac3FrNXZRWnU4LTNOYlN3R2pDRG9CWF81aVh1V0k1bF9Mb1NrTFE4NnRNazZfUThpNFROZC12ekQ3MndtU1pYYlAzOFNFSTFuVF9FT0dvMnZBUV95TGlqR1hwU2o0amZQZU5ubWg?oc=5",
+   "source": "zeta.com.pa",
+   "type": "news",
+   "expires": "2026-12-31"
+  },
   {
    "country": "Mexiko",
    "category": "Přírodní katastrofa",
    "severity": "info",
    "title": "Zemětřesení M4.9 – 135 km SW of Puerto Madero, Mexico",
-   "summary": "Zemětřesení o síle M4.9, hloubka asi 10 km (135 km SW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 890 km.",
+   "summary": "Zemětřesení o síle M4.9, hloubka asi 10 km (135 km SW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Antigua): asi 280 km.",
    "date": "2026-12-25",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
    "source": "USGS",
@@ -14,6 +74,30 @@
    "expires": "2026-12-28",
    "lat": 13.79,
    "lon": -93.24
+  },
+  {
+   "country": "Kostarika",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Infobreves de Escenas | Ainhoa en Costa Rica, Navidad en La Sabana y una huelga apaga la ópera en París -",
+   "summary": "Zpráva z médií (španělsky, zdroj Culturacr.net). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWMXF0eDczbVpiRUhBc3NlbkF1YnpwOWtySlVrcm9sNVNoVDRHYm8xMnpCZnBJd3hETmJvME4yMmdMZDRkTC1yVXBkWXFKbWVXa1Z0MU55M040aURGZHM00gFkQVVfeXFMT1ZRakcwY3h3TVlOV1R2V3VXMERJSmdNbm1ndkdpQWRqNFgzZ3hVLUU1UmplaGIzZjBoeFB6eHVCQkhOUWJZdW1GV2s1MXVUb3JFSHg5eklKSEV5cGY3WF95dnA4UQ?oc=5",
+   "source": "Culturacr.net",
+   "type": "news",
+   "expires": "2026-12-30"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Pescadores mantienen decisión de paro el 5 de enero. Mesa técnica tratará de evitar la huelga",
+   "summary": "Zpráva z médií (španělsky, zdroj Destino Panamá). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0p3R2lZSF96MXhpTHdsenJ1a0EyMTBQRGVBSkxQNHNnbzh3S0JtdjhiY2JfUTMxQ2FFS1JDeVZ3OFBpbXZNUXQycGpSVTVWWDJiOTdqbE5waHRHdFY1aUk1WHNXRTBxVlY4emREcFdSOW96S1lhXzBJcDR5c2J2WThSY3QxRVU5UkhXdlFZdXlIS3dSNXFXSHcyYWpHdzN1NWxTZFVBdGVNV2RrWEI1a3RQNlpOTlpReV91M1RhSnAycGl1dmkzVlln?oc=5",
+   "source": "Destino Panamá",
+   "type": "news",
+   "expires": "2026-12-30"
   },
   {
    "country": "Mexiko",
@@ -52,35 +136,11 @@
    "expires": "2026-12-30"
   },
   {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Infobreves de Escenas | Ainhoa en Costa Rica, Navidad en La Sabana y una huelga apaga la ópera en París -",
-   "summary": "Zpráva z médií (španělsky, zdroj Culturacr.net). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWMXF0eDczbVpiRUhBc3NlbkF1YnpwOWtySlVrcm9sNVNoVDRHYm8xMnpCZnBJd3hETmJvME4yMmdMZDRkTC1yVXBkWXFKbWVXa1Z0MU55M040aURGZHM00gFkQVVfeXFMT1ZRakcwY3h3TVlOV1R2V3VXMERJSmdNbm1ndkdpQWRqNFgzZ3hVLUU1UmplaGIzZjBoeFB6eHVCQkhOUWJZdW1GV2s1MXVUb3JFSHg5eklKSEV5cGY3WF95dnA4UQ?oc=5",
-   "source": "Culturacr.net",
-   "type": "news",
-   "expires": "2026-12-30"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Pescadores mantienen decisión de paro el 5 de enero. Mesa técnica tratará de evitar la huelga",
-   "summary": "Zpráva z médií (španělsky, zdroj Destino Panamá). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0p3R2lZSF96MXhpTHdsenJ1a0EyMTBQRGVBSkxQNHNnbzh3S0JtdjhiY2JfUTMxQ2FFS1JDeVZ3OFBpbXZNUXQycGpSVTVWWDJiOTdqbE5waHRHdFY1aUk1WHNXRTBxVlY4emREcFdSOW96S1lhXzBJcDR5c2J2WThSY3QxRVU5UkhXdlFZdXlIS3dSNXFXSHcyYWpHdzN1NWxTZFVBdGVNV2RrWEI1a3RQNlpOTlpReV91M1RhSnAycGl1dmkzVlln?oc=5",
-   "source": "Destino Panamá",
-   "type": "news",
-   "expires": "2026-12-30"
-  },
-  {
    "country": "Mexiko",
    "category": "Přírodní katastrofa",
    "severity": "info",
    "title": "Zemětřesení M4.7 – 13 km SSW of Santiago Tepextla, Mexico",
-   "summary": "Zemětřesení o síle M4.7, hloubka asi 10 km (13 km SSW of Santiago Tepextla, Mexico). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 360 km.",
+   "summary": "Zemětřesení o síle M4.7, hloubka asi 10 km (13 km SSW of Santiago Tepextla, Mexico). Vzdálenost od tvé aktuální zastávky (Antigua): asi 850 km.",
    "date": "2026-12-24",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6",
    "source": "USGS",
@@ -172,20 +232,6 @@
    "source": "La Razón de México",
    "type": "news",
    "expires": "2026-12-29"
-  },
-  {
-   "country": "Panama",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M4.7 – 7 km SE of El Cacao, Panama",
-   "summary": "Zemětřesení o síle M4.7, hloubka asi 10 km (7 km SE of El Cacao, Panama). Vzdálenost od tvé aktuální zastávky (Ciudad de México): asi 2430 km.",
-   "date": "2026-12-23",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-26",
-   "lat": 7.41,
-   "lon": -80.36
   },
   {
    "country": "Panama",
@@ -306,78 +352,6 @@
    "source": "Daily Trust",
    "type": "news",
    "expires": "2026-12-27"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "“Y se marchó… y nunca llegó a audiencia”: diputada cuestiona bloqueo del PPSO a comparecencia de Goubin Tam Zhang",
-   "summary": "Zpráva z médií (španělsky, zdroj El Observador CR). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcG5USlRweXM0cEhfZVg1anBkSEo1RGI1amZYdFllVzlKT2hMNXdsbC1OVThmZVBOeXBrTlVxVTE1LUtKcVp3MEVqbGFDY1NFVUgyckhEeHFKZDRmeVJfVVZ1TUNQeEEtRm04VlFKck0xWTF4TFYydnNYd1gxZWN4TWRkVG5DYkdlY3hMYlpmeUNYUmRqWDd2WmdoSURwTmt5T0puYmFKRXNOZHBPVE1BVkpyeWJtajNmRTY0elBsMERWS3A4UFFFcDJqdlU?oc=5",
-   "source": "El Observador CR",
-   "type": "news",
-   "expires": "2026-12-26"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Reportan 18 lesionados tras disturbios en el CERESO de Acapulco",
-   "summary": "Zpráva z médií (španělsky, zdroj Enfoque Noticias). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVVJRRnIzTHJoYTdxcGxreUtCWnlfMkNWbnE1VmN4VVJPQ0h3T2tYQmRlYnNlZFVQbVhhRFlZdkdEbGVoN2FLRWNFd0NfWWJhM3RhdjhvVk1KY0tidVJJbzAyWnNHMnc4Nm8xWGo3YlBXN1I1R05BdmRXTmtSRzU1dzlVOUZXT3JBemFoNnAyWVlfc1RSZHo0UW9NRGFGTUZPVTNweENR?oc=5",
-   "source": "Enfoque Noticias",
-   "type": "news",
-   "expires": "2026-12-26"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Carreteras con Bloqueos Hoy 21 de Diciembre 2026: ¿Dónde Hay Accidentes y Cierres?",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnVfYW9TbzE5Z2lmcFN4QVVjajVSOG1OSWFBeERWanlfN3BsMGNzTklERWlGa0NWa2dnYVJDV0tDekNNa3BDVUE3U0F5VFctMFVDX2JneW1GLTZfVklHUUJUWGZyMEpmc3J6emlQU0FHRXlQeVNUdlIyV1MxajE2VkhLZkFzUXYyQlpqcTJlZnFQTUNleE5EQmtXZ255dThJWnZPckFQTG85elNRbXpiV0IzZWxmUmwtUDdGbWNsWldGUQ?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-26"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Luego de que el gobierno de Claudia Sheinbaum impuso el registro obligatorio de celulares con CURP y comenzaron los bloq",
-   "summary": "Zpráva z médií (španělsky, zdroj El Imparcial). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOMV93U1BDRm93STM4dGI2eDlPYzFoX2daakoyaVp3ZWpBb3VGNTNCSEtIRDNBQ05jUTNsZFoxT3ZTWjJzN0NMazBPaFB0TTRRckRlbTJCa0FwZ09GSDhMNm9US2JrbUJuSHhvYjlocFNmR1gzNS03Q2ZaNEt4V20tR0RGZlg4X0N0eHBBOEtwaVQ2S0hYMWR5TnFod0N1WmxYVU1rbDZLT01qUDctR0ZkVjFxY01KWjZYNGNhbFpzbFZVT1ZBcjZiLUJBMFpBdmI4NGRsYmZvaVNaNkhsU19WVVVYVjh3MGNKNFZZQUM3V0lzclRiYWRqYVhYRlhod2UyR0c3VmJFVWcwQlN2dmZWTVBNUTVzZXc3RzN3WWxkNmNob1g4eTZaYXotWS1kTlJxNzhYOU04aVFTeTA4c0Zlc2t0NndrdUI2T1RXamNKM0RhbzBMVHV0UkgzTGpYSUlmd3hWYTBQVGgtSnExa2d1ZGozazBEbmNla29fMGhwdWVWREJUd29mQmVZYkIyQkk3N3BfVGxQNW1wcS1qQ19z0gG6A0FVX3lxTFBXUkhaSW5CeFdHVzc5MXJ6MTNnTEpqSUU2bFF4SHdzT1g1cVFocG5JOVM5cWhsdnAtcUNPOFRXVm0xZkFldFpwRzFZMEZQcDFzTEhJRzUtN1NNcEhxdXFaLTJyLXQwT1JnUEpZR0t6Zkl0eFVLSVBPc3MxMGw5NHpsRVJQdm9YUzc1XzVPd2dRa1FZcVZrdlhuQkZUOFpfTlRaci1vYlZ0b3pCdGFOZ3Iwd3NjQmZ2eHQtUXpDNFZnaUZOeWdDOUxaN3FPdmo0bE1CNWJmYTNVWWk1dTNuZnJEbjZoTmxyMWM1QUdkR1lmdU14ZG96el9peHBjbldGQnZxYkQzSkJKWWpQa0NGM3dLZV9vR1pZRmNodXlCM0VmTzJZTDJMV01fWUIwMmJYQ1VFaHlWam9ndDFfaVBoTHgzYnZpci1tS1B3cUktMHV5dEJPd3VpaTN5MlZZOHRGam04aXViUWZReVZoZTQwc25kQ01fMkQzLUw0bExUM2t2SzdhWDZucEtKQ0VtTjZCZGpUT2UtYmU3bHczUFY0MWVTQmRSZnVocGtHS2RDc1ZuejFZWXFmTVBEMWc?oc=5",
-   "source": "El Imparcial",
-   "type": "news",
-   "expires": "2026-12-26"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "ONU se encamina a nombrar este lunes a una secretaria general interina ante bloqueo para elegir sucesor de Guterres",
-   "summary": "Zpráva z médií (španělsky, zdroj El Observador CR). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNEZhT1ZEVGViS0p0ckExQmstOW52OVZTMkp4aU51RWtOOExZdlBmMmFyTVNtOTBWbGdUV1BxcFhDMC1oLU13YWdIdVJGZGNLVVRoVWxuZ1BsUlBfV2JQTVZ3cXYzdDdkU3AzbjRMbmphRUJsRnJmSXJ0emFBTkxmLXctQUx6TnBUX1VnWUY5eUtzZw?oc=5",
-   "source": "El Observador CR",
-   "type": "news",
-   "expires": "2026-12-26"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Descarta FAAPAUAEM huelga, opta por conciliación",
-   "summary": "Zpráva z médií (španělsky, zdroj El Valle). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhqeTN1M2VrRi1lalJlTzJkM0FKc0FTT2RoRzhaeVpCcjUtNjd1S1RyWmhheGpvMGF2enY5S2hLVk1GRUwyTHExQmVwaGF1NmJkYUNwUGF4X0ktczQtQmRwSjJNSkZvemhpYjQxMENLQWNIWTJaVHUwWkVFc1NENFFBeVhHUVowX0E?oc=5",
-   "source": "El Valle",
-   "type": "news",
-   "expires": "2026-12-26"
   }
  ]
 }
