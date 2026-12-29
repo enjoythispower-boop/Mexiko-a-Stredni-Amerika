@@ -1,27 +1,53 @@
 {
- "updated": "2026-12-28T13:59:19+00:00",
+ "updated": "2026-12-29T13:23:20+00:00",
  "items": [
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Niña de 12 años cuya desaparición provocó bloqueo en la México-Puebla afirma que se fue con su novio; autoridades mantie",
-   "summary": "Zpráva z médií (španělsky, zdroj julioastillero.com). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-28",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHVsMzFMbXFMbWpLRG1ieUNScTJlUFZEVFBuWUx3TzN3a0VGTkZ3LTh2OVdQYjE5TnhCNFJDZDVfZVNSYm5DVGtHWjdJSGk3WG1KMi00eWZCeUFlUzBMNkNtUmJzVXFqVWxOaDl2VVVFWEM5SWVxdlMyTGY0eEVmRnhicTBweEl1MVc2QVg4OHVKa2FWVTl4cHJpQkk?oc=5",
-   "source": "julioastillero.com",
+   "severity": "info",
+   "title": "EU pide a sus connacionales tomar precauciones ante protestas en su embajada en México",
+   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYWkxcW11NHEwZHNWVUlVZWk0T19SR1ktVE9OMGFjYW1UUzBpc01FWEozTVZyZW1rU21XZTI0MFA4YTRVdlE2Y2w0bDdadVFGeHVtc01aelhWcDNsU2NKZjZVS1d2UFQzVlN2elZRQk5LWnJxNUl0QUpjMHBaZ2hjeFhpenp2RFdQbnpvSHpsOGRiVkRoUFE1LTNZdkVrU2pTaWRJbjFRWmpNRjB0eThYVm9Ma19VTkQ4NkdtZ2JCa3Z0akxTT28xNUxTbDF1RHk1?oc=5",
+   "source": "El Sol de México",
    "type": "news",
-   "expires": "2027-01-02"
+   "expires": "2027-01-03"
   },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "pozor",
-   "title": "Levantan bloqueo en la México-Puebla por desaparición de menor",
-   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
+   "title": "¿Dónde Hay Bloqueo en Carreteras Hoy? Hay Cierre Durante Vacaciones el 29 de Diciembre 2026",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWtWR2tTQlExd0xkRllqZkRoRkdNU3NRcTd3d3ptU1FXNGZzVDZhdWhTWFQxbjdoZDlwM2V4WG4yUjl5NEMwTlZ0dm52Y0hGOHFKYjR6TU03RS1VOUlnQkZzZW5pMm0zN29iaGxQN0FTREI3OENnenRxR3FLR2pPMHk4X0hQZEtvR1FiZlNSaUlhTHVydW5SdkpYYVM0aVk0Tk13YVh2VVNnb2ZjRzI5NXhXWlFfTC1wTGc?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2027-01-03"
+  },
+  {
+   "country": "Salvador",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M5.3 – 86 km SSW of Acajutla, El Salvador",
+   "summary": "Zemětřesení o síle M5.3, hloubka asi 26 km (86 km SSW of Acajutla, El Salvador). Vzdálenost od tvé aktuální zastávky (Antigua): asi 190 km.",
    "date": "2026-12-28",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZHlvQXNzcmJ5ei1WUk9mNDJuZHA2QThwZ0hKWC1lWTlnNzFoMml3am42RmI1a0gxMjNaYWswTzg2U3pvRVdhTlNrbDhtUVg2ZnVaLTlDU3dEUjBMcnV1UW05YlFqMy03X1JZenNoLXNKN3BUSVdPR19Rdm5Hb1FoanV1eXJncGpaZG16MzNqQjdYZndOUDNpV0hLbVhpX2tGdkdoOGJ1OF90YUlkYUJxXzNpeEVwWGtVcHVYa2hhZFhUU3Bw?oc=5",
-   "source": "El Sol de México",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2026-12-31",
+   "lat": 12.89,
+   "lon": -90.18
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "La embajada de EEUU en México alerta sobre manifestaciones cerca de sus sedes en CDMX, Guadalajara y Monterrey",
+   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN0dtd1RFTWVsSjVEWElaWXdiZEN3NEFDeHRvWEJaamU2QlhEX3RybDI4X1U3dmhwMnpXQklXSnZZa1RENEtFOS05ZFVnYlZvTzBwVG1HMzZWaFpJZHZDOTNkbVJaa2RIYWdKV3lDUUhxWW9YREVKckg4VmlWTWMxLVc1bTI3eGlCUGk1eTNlSFhFbXhmbXpvMVU5OE4zUmZzVmE1X3hrY0lDY3hLWXlCVkI0VHZXQUtNbnVJN2NYMjVtWUlfekE2UEZzbzhJSE9sUUFjYmd6bFFfc3oxSENIaUJLQzFhU2fSAYICQVVfeXFMTnp3LW5BWlJ4cllBVUxHS1hKN0hrMXBqVVlSckRURWtndGFRRU1qYklWVVV2MVJ0RmhhLXU0NlpYUHlPZE9NUEtUX1NJWkVpdUJ6d3ZmejZuY1RQbFZab1dhbUMwY3VQeTR2aGI2MXk5elBoUnVpbXFjZkpZYmdHSkExTU1veWs3TXdaWk9ZZXZZanR4M000NjV6QlVhMlR1UDUybTdMMXJGTEQzZmpBcHhqeTVrblM4STN4R2xOSFBKTjFqU3JwVE1iQWwyQlY2OXgxeF85aENmcTJrYmtiQkJRYzBRc1BpMHJYeS1nMTctamxZd19telJtVXU5X0xtSVBR?oc=5",
+   "source": "Infobae",
    "type": "news",
    "expires": "2027-01-02"
   },
@@ -52,14 +78,26 @@
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Protestas contra el gobierno de Israel dejan 31 policías heridos; Netanyahu llama a seguir “luchando”",
-   "summary": "Zpráva z médií (španělsky, zdroj Periódico Síntesis). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-27",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYUg0aUhDbWxDSzA4STVkV1RXQXhrZWhMdlBfSkZ4QUpSZU13OXRSWWE5dTZoNGc4cjlqWEZrSGlGZ2VfU1VSTjN5QW5JNGVud2hFZHVaYTFNY0h1TEUzNlNoQzRZT3VOU2JUMVZXWUpERzdDb1pqLUNieXFhN2NpMU1JdzdvdnVKS2hiTC1QU3UtT09hU2g1Qkx3ZzU2Z3VzelFUbThETFFFWjZvaEJCbi05dUFaekF0ZjV2aG9nYnhqQWJvNDYxMzVR?oc=5",
-   "source": "Periódico Síntesis",
+   "severity": "pozor",
+   "title": "Niña de 12 años cuya desaparición provocó bloqueo en la México-Puebla afirma que se fue con su novio; autoridades mantie",
+   "summary": "Zpráva z médií (španělsky, zdroj julioastillero.com). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHVsMzFMbXFMbWpLRG1ieUNScTJlUFZEVFBuWUx3TzN3a0VGTkZ3LTh2OVdQYjE5TnhCNFJDZDVfZVNSYm5DVGtHWjdJSGk3WG1KMi00eWZCeUFlUzBMNkNtUmJzVXFqVWxOaDl2VVVFWEM5SWVxdlMyTGY0eEVmRnhicTBweEl1MVc2QVg4OHVKa2FWVTl4cHJpQkk?oc=5",
+   "source": "julioastillero.com",
    "type": "news",
-   "expires": "2027-01-01"
+   "expires": "2027-01-02"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Levantan bloqueo en la México-Puebla por desaparición de menor",
+   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZHlvQXNzcmJ5ei1WUk9mNDJuZHA2QThwZ0hKWC1lWTlnNzFoMml3am42RmI1a0gxMjNaYWswTzg2U3pvRVdhTlNrbDhtUVg2ZnVaLTlDU3dEUjBMcnV1UW05YlFqMy03X1JZenNoLXNKN3BUSVdPR19Rdm5Hb1FoanV1eXJncGpaZG16MzNqQjdYZndOUDNpV0hLbVhpX2tGdkdoOGJ1OF90YUlkYUJxXzNpeEVwWGtVcHVYa2hhZFhUU3Bw?oc=5",
+   "source": "El Sol de México",
+   "type": "news",
+   "expires": "2027-01-02"
   },
   {
    "country": "Salvador",
@@ -70,6 +108,18 @@
    "date": "2026-12-27",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUI3dXZ6cXRjLTNqRnByNW5GNlRwMzJCdnZrM0xQczNvWHVKNHJwdkNiZjNTMl9GdFNTcnlMUjVIZmd2WHVjRlNiaFIwMndCSDY1akY2QWdWMkNWSzlydEVwU1hUMkswdWQwX2JmTS1RaVZBcm12MUVRWU9keVN1Z2VQdHNSamRJdlRxRFJrVm91WXRJVlY1WnljWWJNZGs?oc=5",
    "source": "CriptoNoticias",
+   "type": "news",
+   "expires": "2027-01-01"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Protestas contra el gobierno de Israel dejan 31 policías heridos; Netanyahu llama a seguir “luchando”",
+   "summary": "Zpráva z médií (španělsky, zdroj Periódico Síntesis). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYUg0aUhDbWxDSzA4STVkV1RXQXhrZWhMdlBfSkZ4QUpSZU13OXRSWWE5dTZoNGc4cjlqWEZrSGlGZ2VfU1VSTjN5QW5JNGVud2hFZHVaYTFNY0h1TEUzNlNoQzRZT3VOU2JUMVZXWUpERzdDb1pqLUNieXFhN2NpMU1JdzdvdnVKS2hiTC1QU3UtT09hU2g1Qkx3ZzU2Z3VzelFUbThETFFFWjZvaEJCbi05dUFaekF0ZjV2aG9nYnhqQWJvNDYxMzVR?oc=5",
+   "source": "Periódico Síntesis",
    "type": "news",
    "expires": "2027-01-01"
   },
@@ -144,20 +194,6 @@
    "source": "zeta.com.pa",
    "type": "news",
    "expires": "2026-12-31"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M4.9 – 135 km SW of Puerto Madero, Mexico",
-   "summary": "Zemětřesení o síle M4.9, hloubka asi 10 km (135 km SW of Puerto Madero, Mexico). Vzdálenost od tvé aktuální zastávky (Antigua): asi 280 km.",
-   "date": "2026-12-25",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-28",
-   "lat": 13.79,
-   "lon": -93.24
   },
   {
    "country": "Kostarika",
@@ -302,78 +338,6 @@
    "source": "La Razón de México",
    "type": "news",
    "expires": "2026-12-29"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Aeronave militar de EE. UU. inhabilita buque con bandera de Panamá por intentar violar bloqueo a Irán",
-   "summary": "Zpráva z médií (španělsky, zdroj Soy Nueva Prensa Digital). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNenFwVmFlcTFkTnluakJDdjE3VXlvMmRZY0cyNUJwcTRybDdfR2ViN0NVSWhTdHRDU080TWpxQmJoRlF5MHBtZk5JcmpuM19SQVZoS090cW5jZVVXY19EVUkyWGVNQ3NhZlRrMnBMZWhsY25OWVBhWE5YUjRxTGlrWVFRZFJveVJ5SWl3NkpfcE05TklDTlZhanA3Rl94dml2SlZFVU41UGl4Tjd4TzVXa1hPVnE0ckhiMEc4QTc2MGVydUlNclA4TW0yRDNaZGwzbmJCcA?oc=5",
-   "source": "Soy Nueva Prensa Digital",
-   "type": "news",
-   "expires": "2026-12-28"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Gulf of Oman showdown: Panama-flagged ship in flames; US declares war on ships defying blockade",
-   "summary": "Zpráva z médií (anglicky, zdroj Mid-Day). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMFpaYXlkZjhjT3NCazVfUmFsNnB6T1d0eDRrTmx4N3RYTG51OGI1RDVVTVd0UDRZV2JhaWE2Z0ZoRnZyQlBaNEFOeWVzclRVRnM0Q2V0OGZRZW5wTHkxM2g4eFNhR1RPZXV6Q2owUHZEeDQxd0REOXREVzNpZmU4RUJRNW5oZ3dSOG5VMkEwdEIyN0gwU2dnOGxud2YxTVZIRW1iSWM5VGJhT05tb3A5MGluajRKYTZYRWcwaHoxcXl1MExiZUVtSmxSSXN0aHl2RDA3bGFwM0VDQmVrc19rSw?oc=5",
-   "source": "Mid-Day",
-   "type": "news",
-   "expires": "2026-12-28"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "MILENIO. . 🔴 En el Estado de México, se reportaron bloqueos carreteros y quema de vehículos que provocaron afectaciones ",
-   "summary": "Zpráva z médií (španělsky, zdroj Facebook). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeDBaSmN6TTJlQWQwQjlHUGxVaWJ5RFhiM1JZaXdwRFBXUHVEZGU1bGdBdm5uWEVibEZsXzZxdS1RQjJmcE9nYkwyUTFIOGQ0bEFoZmVxeHVGVWJQY2k3YmNZMFJfWjdsXzM5dzBLNktnNHJBLXZTVFNEd2FqVFE4RGN2SUw4bGZnYU96TVg1NFFyYTA4RHpsa3I5MzUzWWtQQkc4eC1nRDBGTl8xRmgwUUFvUnNQX3VHN2FsdHc5TWdvY0pFUU93S1ZhSXMzZjBZem9WMzl4ekU4VmV0VVRjSEpCQjBQaXZTV3c?oc=5",
-   "source": "Facebook",
-   "type": "news",
-   "expires": "2026-12-28"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Caen 27 “halcones” de La Familia Michoacana; hacen quemas y bloqueos",
-   "summary": "Zpráva z médií (španělsky, zdroj El Universal). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNU1HTEpDV29LaFRlM3l1SlBKaEFhVi1ac0VkYzJHUmJIWERtczJWWFVpckVoUWlxMnVLZ3dpVThQNWp3bWFuWE43d1RBLUlTalNrdi1QSDdwUXFYRXZ6WUZrQlZMSzdkVDlZaUMxWVFteW9aVnBnOTBJcVhtWnZtX2JOYS1WYy0xQ2lZR05jY1JvV0k1bkR5R3V6c01IMzl0M2hNVEphQQ?oc=5",
-   "source": "El Universal",
-   "type": "news",
-   "expires": "2026-12-28"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Hubo siete bloqueos en la CDMX la semana pasada",
-   "summary": "Zpráva z médií (španělsky, zdroj El Sol de México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ3J6QkhsbDl6OFI2VUpHT3o2cnQzQlgyOVZBdWZoa0JRRTlNZG94ZXNqM2xhaGxNcmREejNxcmJCaWFpUTc4UDZIajlRdE0zUDNSWkZqQXBTczB0MmR6SHlJRGxURmN6SFZZUVdtN2ZJd18wZVhvcV8tenNkUkhDcl9GOEsxX2dFMkFBZXhqQWI4M2hUS3lNWm5EZFFSek9mVWNJNnBrNDFuQ1k?oc=5",
-   "source": "El Sol de México",
-   "type": "news",
-   "expires": "2026-12-28"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "US forces disable Panama-flagged ship attempting to breach Iran blockade",
-   "summary": "Zpráva z médií (anglicky, zdroj Türkiye Today). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejBWYkhLU1hJYk1FQkMwZFhJSW1uanZLQ2dOcTRYZEZOZlJHUUZBUFRQcUFQY2VLb3RFQVlPbzR1U2o1OVhPS1ZUaVY1REduWnN0MkRWdkU4RWEyUzBRNzZNZ3B2djJHQWd1QW1fQkdHVVdsczAwREpGMUg5T0pYUWxOMzQ2QTNXUG1RWHpLN0dCemlRR2lVeXBsZWJwN01VY0R1U0RFNVdpVXdTUERtOU5QVVNnVTQ?oc=5",
-   "source": "Türkiye Today",
-   "type": "news",
-   "expires": "2026-12-28"
   }
  ]
 }
