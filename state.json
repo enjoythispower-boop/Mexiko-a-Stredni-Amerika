@@ -1,6 +1,6 @@
 {
  "cur": "s55ffcq",
- "upd": 1798635070455,
+ "upd": 1798635125564,
  "stops": [
   {
    "id": "s1",
@@ -957,6 +957,13 @@
    "date": "2026-12-30",
    "cap": "",
    "f": "photos/pqbp0d0mya4vnmi.jpg"
+  },
+  {
+   "id": "poc3hsamya4wuqw",
+   "sid": "s4",
+   "date": "2026-12-30",
+   "cap": "",
+   "f": "photos/poc3hsamya4wuqw.jpg"
   }
  ]
 }
