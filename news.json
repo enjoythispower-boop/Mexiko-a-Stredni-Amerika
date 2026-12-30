@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-29T13:23:20+00:00",
+ "updated": "2026-12-30T12:39:02+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Alertan por CIERRES y BLOQUEOS en estas carreteras HOY miércoles 30 de diciembre | EN VIVO",
+   "summary": "Zpráva z médií (španělsky, zdroj El Heraldo de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaklCRUc4akJXNlh3MGhBYXJHc0tXQXBKSnZDVjBuWkZDT0J4TVNjaThSeFpJRzlyQUJGZ1U4TjJhdXJPMXdUQVpqT1lnci1nVVMyTEg5c09LRndnbGNRNlduYzhiNy1NNHE4RDZoY0xYaVVWQW03OEVTcXgwX3hqUDBnbDNxNW1kbFNNdlJxT0stNFg2TWFfbGpjUW4tX0NvSWw1UGJrN1hqZTlEdGluZnFOOVNXdGRpZ3c0NE1IQm03M2trekJuUmFzZzRPTnpselA0SHVWbzNETW16a1JnajlKSENQaW8?oc=5",
+   "source": "El Heraldo de México",
+   "type": "news",
+   "expires": "2027-01-04"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Sector pesquero advierte protestas tras suspensión de reuniones con MiAmbiente",
+   "summary": "Zpráva z médií (španělsky, zdroj CRÍTICA). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVEt2NmJxMDVWWm5KSTdGSkhqeVVfdXBMR2ZQTzZBT2d5TjZDZXNjS210ZGlGdG9HYXpnUUx5bTc4N2N6RHJPNmV3Y0U5dkhaQnplenNFQVB2ZEgwZEtaQWQwWmNRZGdyY2xmUHd0U2djLWZXQXZSeFZCWjJiV09hVlcxOG0wdVVFYWZQRGZVMl96NnU0bVZZeU91cHJBZDBvRmNyUDZxaUUtYWMxY1RBUW52bk1tcDJSUFlpNHJR0gHDAUFVX3lxTE5pSVpmSEtBQVgxX05WY0kyc1c2cnRtdC1lSHRrM2piQVdGOHZpT0tsWEtxTG45R0JMQ1hEYnQ2UWNCdHBqaHlnWVVwOTZZOWhIR2tIeUxLaEpFQWctNnM0cmVKRGxMZjB2czJhZHhkb1RtYVd4V2dDLUw4T0I0bHlLcFlxcjgxd2RnQVlaejhPNVFlSTMyTnFXVG5iZFJGLTkxTFpmeDhkVHRFaUUtS2VaQ2JjSF9YMzFTTFUxY3RtTkhsRQ?oc=5",
+   "source": "CRÍTICA",
+   "type": "news",
+   "expires": "2027-01-04"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Siguen protestas en México contra EU",
+   "summary": "Zpráva z médií (španělsky, zdroj Periodismo digital). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MZG53b0hodDNnUTNCR0ZwSXRkM3d0M3c0S2lHNVI4VlJyd1I1SDRRZDA3bmsxSjhJTXlUSDE4czlUZFRrYUtjdzdINUxJUGQyRkZ6MnBjSlhkdDZqYVNZZVhKMlVjQUJPVmV4SW9uTFQ1M1lWWWpN?oc=5",
+   "source": "Periodismo digital",
+   "type": "news",
+   "expires": "2027-01-03"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Protests erupt in Panama over unionist arrests",
+   "summary": "Zpráva z médií (anglicky, zdroj New Age BD). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZG5ZanJEMWZQdmlxb0lnOF8xZV9kY2tYUV9OcFV1SFdEaUc3WEt2UUx0WlQ3ejQ0R0dqa1o3dm91aDV0ZDJyMklTR2hDX1lWaHNhYmt6VmNpdVdUTE5pSUFBTWNXQzVSNFlfRzlBTjA0bm9RbGxLc01BUUlNT0U5OWQzejdPWlNNOGhpS0JqbFJKeUZGOUJSWXR3?oc=5",
+   "source": "New Age BD",
+   "type": "news",
+   "expires": "2027-01-03"
+  },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
@@ -30,7 +78,7 @@
    "category": "Přírodní katastrofa",
    "severity": "info",
    "title": "Zemětřesení M5.3 – 86 km SSW of Acajutla, El Salvador",
-   "summary": "Zemětřesení o síle M5.3, hloubka asi 26 km (86 km SSW of Acajutla, El Salvador). Vzdálenost od tvé aktuální zastávky (Antigua): asi 190 km.",
+   "summary": "Zemětřesení o síle M5.3, hloubka asi 26 km (86 km SSW of Acajutla, El Salvador). Vzdálenost od tvé aktuální zastávky (Atitlán): asi 220 km.",
    "date": "2026-12-28",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
    "source": "USGS",
@@ -60,18 +108,6 @@
    "date": "2026-12-28",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ia29YaWg5WGZsMzZHM0lIUDM5MTN3RkNyVF9hS05RVnRPTGJLS0xvRTZuaFk1bE93cXBWM2NFSktraWRSa256bU5rTWZMMWFxdk1NLUpuMWRXY3I0em5wenRSdUc3NVljN25pOFJlTHRRMTA?oc=5",
    "source": "The Tico Times",
-   "type": "news",
-   "expires": "2027-01-02"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Protests erupt in Panama over unionist arrests",
-   "summary": "Zpráva z médií (anglicky, zdroj New Age BD). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-28",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2WF9UWGNTbXNZbVd2TEFLOVVuVmd1QUt4NFE1VjFGZTZzNXA5OERRbDNqSVN4cmh1UGU1dVZTNzdSS3ctQWVFNy1MNkRqbjMzai1yY0VzOVQxc2RRRnhOOEt3OVphYV9wTHhOb1hRMmo?oc=5",
-   "source": "New Age BD",
    "type": "news",
    "expires": "2027-01-02"
   },
@@ -254,90 +290,6 @@
    "source": "El Heraldo Oaxaca",
    "type": "news",
    "expires": "2026-12-30"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "La ONU nombra a su primera secretaria general, interina, sin resolver el bloqueo sucesorio",
-   "summary": "Zpráva z médií (španělsky, zdroj En Segundos Panama). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdW10STNfYzhzVWZFMWhxZktUY2lDNXJSd3MtR1Q5RDhKd2hLWTlIMk9vQ3YycDhlRVNPSWZncm94TmRyRlRnSG1pT3lLV1lTWnllZXpPVjh4YkV5WVZUb0c4UTctNzUyUmZHd2JNWXJ0cmZ4aHN0c3JYcFNJejdwUnh2c1FSNDVvemhmWHVBMVdmbFRkSHRfSjN1eDVveUVla0tCems1Q0syRXV1S2hYOThYQjBFckZ3bUo1X0xBRnB0WUpo?oc=5",
-   "source": "En Segundos Panama",
-   "type": "news",
-   "expires": "2026-12-29"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "México se pronuncia ante la primera mujer al frente de la ONU: alarma por el bloqueo y exige relevo latinoamericano",
-   "summary": "Zpráva z médií (španělsky, zdroj Infobae). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTEtaODBCRzUtLVhWby14Z1ktLVdvV1pkTTdqbC1wdUxzRi1DSG1OZldBX19RbHlwVnZNTTVZbFBwU1U5b1ZPcHdtQTJfUXlrcU92RXBwZDRLWXliSWpodF9UVWJCU0NEQmJQUHpsZDhleVoxeEl2enNFMHo5MWFVajc0Njk5R05WSHR4SWFmY2UwZnZzNHpCd1Y0MGlHOXlKbklRcGtBZXlPZThmZXdBbWhYN3pxWmJSXzF1b2laWTFtSmpVR01IYUkxbFJxMWMtNzBQZDg5RFk5UEVCRTBNWTdWZHBSTDVVZ2xGazdB0gGIAkFVX3lxTE9EVUI1c05OM1RmNF9pWmo5c20tWl9UdW13bEVKdG5oWGlDbzVTaFJienkxRzcwWDZaMjVRZGpKV2ZILUF6cmlpLTBvYkQyOVBLbC1sd1MxaVVEZllnOGlxYjZ3SEQySUk1T0h5NUFZWGtnZlBKNjVxRUlVRk1tNFJZZmgxbjZiVUUta3I4UHlycHdIcVlHRkNXTjI5eHBoZlJ3SDViOFFNNFgzckZyWmVxYl9IcjN4aE9MWEU5OFV3M0syYmFCaERLTGVLVzB5RHNJUG40clZERmZ6X003QmI5ajhUU2NUMW81QldfOUgzekJ0MzkzcjJobFlIQmluRzMyeUpuQ2tpSg?oc=5",
-   "source": "Infobae",
-   "type": "news",
-   "expires": "2026-12-29"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Colapsa la zona norte de Oaxaca capital por protestas de trabajadores de Salud",
-   "summary": "Zpráva z médií (španělsky, zdroj Enfoque Noticias). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYWhjY19aVGd0QmpacU95TWhJRVRqVXJwdlNPT2JFWlRiR2xzX21OMmhxRG9nMGt1b1Z4a2NsRXRBWmNDTHh0eU8wSmJzLXl6VVkwNXNsTGlUWkdyQU40N044aGxwSTdhUmFwN0paeWxYRVZIRTdVVnBiLXpWREhuOXExT3dzaEtUWVRlVXViT3MxRkc3MVYwakIyY0xwVXZWZF9hOHNQS0lCaHlQam9jRVg5ZmFBN0NJWkE?oc=5",
-   "source": "Enfoque Noticias",
-   "type": "news",
-   "expires": "2026-12-29"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "EN VIVO Bloqueos carreteras hoy 24 de diciembre: ¿Qué pasa en las autopistas de México?",
-   "summary": "Zpráva z médií (španělsky, zdroj TV Azteca). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHl3Uzlqd2VLVGEyR09aVEY0MzZkXzY0bi1va0wxa19DV2d4QWdZbzIzaWthU3NYdFpMRkVoSUZyMFF5VFVzUTZka2ZwRHpmbDVDLXMxV000RGNVMXRIa01GMDl4T1NBRVhJTnR2WHB4eW1MeXF2NnRTdVlyaGNRNENSRVB5WUpXZ2VuejE1Ymp6cnlfNHZqZ3RubnVaSTBPcUlHXzctaUtaeGJtYmd4QzFYV1dXdmVsQTh0Z0Z6VlVTR3NsdGc3WWRJU3Nsdw?oc=5",
-   "source": "TV Azteca",
-   "type": "news",
-   "expires": "2026-12-29"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "U.S. Strikes Disable Panama-Flagged Ship Attempting to Evade Iran Blockade",
-   "summary": "Zpráva z médií (anglicky, zdroj The SOFX Report). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTEVVbnNIb0tDRGdjYmgyUFVkQkk1TUhqY0tpc3hTT2l3UXBkeGRiMnVodFVHdGVxZlQwXzdUbU15ZDYtOW96bnBuMTdVLUNOdERaQWtjREVNTDNEd1Uxc1dWX0lVT0Y3TTE5OXhFUHZBUFFPQzhqU1RNeE1pdjhYZE5JYmk1dzYzTHpjRUZhZ1JsbXVybmc1ZjdEQQ?oc=5",
-   "source": "The SOFX Report",
-   "type": "news",
-   "expires": "2026-12-29"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Últimas noticias EN VIVO de los bloqueos que afectan carreteras en México hoy 23 de diciembre",
-   "summary": "Zpráva z médií (španělsky, zdroj TV Azteca). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbFNRcmRkQXBLNzJQVGlibGlaVEkxeXhlTGhpaG52S0NQRVdUYWNzZzlITXFjdU1xdXYyOHc2bHE2MnAtTERma2VkZVB1ZUVBbzZoUE1SWmxCeE11d1cwZGJkMDhBNkxiVkhnYmY4TnE1LWdKWjZjWXVEN3RDNXc4aWxMYmd1bFR3SGxsQWFFUEJVb1hsZjg5a1ltalB1Rk94ZmVzSndPWEkxcU1GTGExak5mTFJGY1NfX3ZmY0tWbjVFNnB3T1JXeEtZdXExMEE?oc=5",
-   "source": "TV Azteca",
-   "type": "news",
-   "expires": "2026-12-29"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Asesinan a líder triqui en Oaxaca; prevén protestas",
-   "summary": "Zpráva z médií (španělsky, zdroj La Razón de México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWoyTm1ERmlOa2NlM3pZUGlQVzF5ZjVFLUdPRm9sM1pYRlhyRzduRTc4NnFPUDhUc2M0VG5uTmNfVG5ZbEpoTGlJRFJSZ0JjOFJZdFMwSnBOYmlub3VzYml0WnEwQlpackVyakM3WUdkZWdlT0ZZRE9sRnF6dWZRbVNZMXlIMnMyUDFrRTJaZmRuU2JWQUFKUGg1RdIBtgFBVV95cUxOcmJHX3F1VVlBNnJYdEdXamM2ejRMOTdxdHpxblJ1UDRwOVhhQ1FTdEcyeXdmeEJTbVhEaS1vZDIwdkhUdzQ0eWFreXdqVHY1LV9KUHZ2NV9PeXh4RGFCZ1ppTTdiZ2FDZ0lEZmY1WnRCZXBWWlFTQnJDcGRkcnMxVGpBR2l5ZHFHaGs0RG9IckZZb0F5YjBZYUpNSldZR0Q2RGo1VzhFQmExcndCdUl5VG02ck00dw?oc=5",
-   "source": "La Razón de México",
-   "type": "news",
-   "expires": "2026-12-29"
   }
  ]
 }
