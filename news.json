@@ -1,15 +1,81 @@
 {
- "updated": "2026-12-30T12:39:02+00:00",
+ "updated": "2026-12-31T12:55:33+00:00",
  "items": [
   {
    "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.7 – 23 km ESE of Flor de Cacao, Mexico",
+   "summary": "Zemětřesení o síle M4.7, hloubka asi 10 km (23 km ESE of Flor de Cacao, Mexico). Vzdálenost od tvé aktuální zastávky (Atitlán): asi 190 km.",
+   "date": "2026-12-31",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2027-01-03",
+   "lat": 16.05,
+   "lon": -90.25
+  },
+  {
+   "country": "Mexiko",
    "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Alertan por CIERRES y BLOQUEOS en estas carreteras HOY miércoles 30 de diciembre | EN VIVO",
-   "summary": "Zpráva z médií (španělsky, zdroj El Heraldo de México). Otevři zdroj pro podrobnosti.",
+   "severity": "info",
+   "title": "Cierra 2026 con protestas en Correos de México por mejores salarios y condiciones dignas",
+   "summary": "Zpráva z médií (španělsky, zdroj Periódico Correo). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUFlpcGZpVDVGR3hBSHdhNTlSbXg4Zk9jNWlUM3ZQNktfa1prWlVZTkNfN3hHYzJxa1AxWnJKcU0wWmZpckdzQUEwa19nYzI1SWxyVF9LczdYRDZ2M3B0S3BaVWxHUjVjN0wxMk52ZU9WT3hOR2ZJVGs2RC12MG9jeDg1aEFGRmExM1lhaXotTUROZGFrT3F4TTlvZ2xPd3lraXl5VU1LdEFucmtCWTZ4SjBsdUpBZW54M2NkMElaemI2VGVZa1VfMU40VGU3emhtT2xTT2hGWmc4OUg4VmZoQ2hR0gHnAUFVX3lxTE9DbERRdDZqYUZGdllvelZPZXV3dTN0cDBPYzZIbHlTUThmaFptNURpN1JxWnI1ZWNuT3lYTEhnYkxUS0tFQWpvVTJHVk9SbFJFNFlJeS12dDlFbmhvRmpVS3Y4YjM1OTI3MlZtYTFpR3pNbXI0UU13QUxvdWVuS2M3MnNYckx1UjE0MDVKa2pXd2dSWnNOYkM3WVRsLVlxR0pvb0dnUTNfV3B6SUJKYlpsQ3lBV00zSkRUMTMxOHd6Uy1TVmlVUzhYUXZEbXNmbEc2RU8yNUJBLUtTdHZLRVJKcC16S1c0OA?oc=5",
+   "source": "Periódico Correo",
+   "type": "news",
+   "expires": "2027-01-05"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Přírodní katastrofa",
+   "severity": "info",
+   "title": "Zemětřesení M4.5 – 5 km N of Ahuehuepan, Mexico",
+   "summary": "Zemětřesení o síle M4.5, hloubka asi 73 km (5 km N of Ahuehuepan, Mexico). Vzdálenost od tvé aktuální zastávky (Atitlán): asi 960 km.",
    "date": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaklCRUc4akJXNlh3MGhBYXJHc0tXQXBKSnZDVjBuWkZDT0J4TVNjaThSeFpJRzlyQUJGZ1U4TjJhdXJPMXdUQVpqT1lnci1nVVMyTEg5c09LRndnbGNRNlduYzhiNy1NNHE4RDZoY0xYaVVWQW03OEVTcXgwX3hqUDBnbDNxNW1kbFNNdlJxT0stNFg2TWFfbGpjUW4tX0NvSWw1UGJrN1hqZTlEdGluZnFOOVNXdGRpZ3c0NE1IQm03M2trekJuUmFzZzRPTnpselA0SHVWbzNETW16a1JnajlKSENQaW8?oc=5",
-   "source": "El Heraldo de México",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2027-01-02",
+   "lat": 18.06,
+   "lon": -99.5
+  },
+  {
+   "country": "Argentina",
+   "category": "Přírodní katastrofa",
+   "severity": "pozor",
+   "title": "Zemětřesení M6.0 – 50 km WNW of San Antonio de los Cobres, Argentina",
+   "summary": "Zemětřesení o síle M6.0, hloubka asi 187 km (50 km WNW of San Antonio de los Cobres, Argentina). Vzdálenost od tvé aktuální zastávky (Atitlán): asi 5050 km.",
+   "date": "2026-12-30",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+   "source": "USGS",
+   "type": "eq",
+   "expires": "2027-01-02",
+   "lat": -23.98,
+   "lon": -66.74
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Las polémicas del 'año horrible' de Ayuso: del fallido viaje a México al escándalo del ático o la huelga educativa",
+   "summary": "Zpráva z médií (španělsky, zdroj elDiario.es). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVURpc18wMUgzN3RQVld1bE16aHFaVmdkdDlRS2QzdV84ZUE5cHZMZnFwUnlDcDlEaGduM1RUUzNrSmxscEFpMC1OZk9Wc1prZGJvUFQ4N01EZlgxOEZLMXhKdUt0MDc4Ymd5VExQRkhpX1R5M3pRTUMzZE9oSWZHeTZ5NFFXTjdaU3QtWXQtUzhXNWp2ZUNBZXR2M2VOb1J2SHJ2VXJhVXFKeDBEbkNuNGRHc2paMVhQdENkcFJwWFlyMjBXeGgzVNIBzgFBVV95cUxOQTlCU2cycjVlX0xSLVZlbzlqVkd4dVRQaGZTdHBXa0wzb2dGd0NWQXpaYnRoTU9uN2pubHdza2JuN2pObmtDQWNra3lLTDM0VHpYZkRNWHo5MHZYVEFQc0VSV0ZQT0psSlRpNmtxb3p0Vm1XT2pBVXhpTnJXMVNoQjFIWlRtcmNmam9PLUNSSEIzR3F4QWxXblNlaks0dldvT1J5eXpwTTFzSlpUcTZRWGZ6dk05TS1TR1ZjSFp3NTZRbllBeW5TUk5renNLUQ?oc=5",
+   "source": "elDiario.es",
+   "type": "news",
+   "expires": "2027-01-04"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Pesca en Coiba: ARAP dice que ya había acuerdos y rechaza huelga",
+   "summary": "Zpráva z médií (španělsky, zdroj CRÍTICA). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb2JZUmZFb2ViWGNSLUJfTUlGZEN0X0JJYzJaTmNQVldtM04zXzBicFdoUmVLQUFvSkRwR3I4ZFg5X2J1RzZUekdncFB4dUNja3BDSmxsVnpOcDNGcl9MQ1ltZ1g2c2dTSDJrdkJ1aXl5dGZ2aTZSSVZLMHh5MWJCYWQwRUNnaEVNN0ctblhTQmpseFBhOXFLRVhYRThvcVZxbUlmajNKYnQzZ9IBrwFBVV95cUxQSmJtY190OTBPcUhnMWhrRG9LNDFDVkhBeG5RdWc0OFdjZmF1aGhvYzRhajJnc05mQjdtY1prLUJKLWh3Q3BsX2tMWGNKZ1owUmFFTkZDSVZMWXM0OVVEOERnR1ZOdzUxRk1JYzdsbUE0VDAtTDJzRUtDRUJpeUgtdTBTZ1FzUEw0Umh0ZGFQaDV6VDVObTljakltR3RBc3dWVVhkQWtYMUJnU2xiS3VJ?oc=5",
+   "source": "CRÍTICA",
    "type": "news",
    "expires": "2027-01-04"
   },
@@ -22,6 +88,18 @@
    "date": "2026-12-30",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVEt2NmJxMDVWWm5KSTdGSkhqeVVfdXBMR2ZQTzZBT2d5TjZDZXNjS210ZGlGdG9HYXpnUUx5bTc4N2N6RHJPNmV3Y0U5dkhaQnplenNFQVB2ZEgwZEtaQWQwWmNRZGdyY2xmUHd0U2djLWZXQXZSeFZCWjJiV09hVlcxOG0wdVVFYWZQRGZVMl96NnU0bVZZeU91cHJBZDBvRmNyUDZxaUUtYWMxY1RBUW52bk1tcDJSUFlpNHJR0gHDAUFVX3lxTE5pSVpmSEtBQVgxX05WY0kyc1c2cnRtdC1lSHRrM2piQVdGOHZpT0tsWEtxTG45R0JMQ1hEYnQ2UWNCdHBqaHlnWVVwOTZZOWhIR2tIeUxLaEpFQWctNnM0cmVKRGxMZjB2czJhZHhkb1RtYVd4V2dDLUw4T0I0bHlLcFlxcjgxd2RnQVlaejhPNVFlSTMyTnFXVG5iZFJGLTkxTFpmeDhkVHRFaUUtS2VaQ2JjSF9YMzFTTFUxY3RtTkhsRQ?oc=5",
    "source": "CRÍTICA",
+   "type": "news",
+   "expires": "2027-01-04"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Alertan por CIERRES y BLOQUEOS en estas carreteras HOY miércoles 30 de diciembre | EN VIVO",
+   "summary": "Zpráva z médií (španělsky, zdroj El Heraldo de México). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaklCRUc4akJXNlh3MGhBYXJHc0tXQXBKSnZDVjBuWkZDT0J4TVNjaThSeFpJRzlyQUJGZ1U4TjJhdXJPMXdUQVpqT1lnci1nVVMyTEg5c09LRndnbGNRNlduYzhiNy1NNHE4RDZoY0xYaVVWQW03OEVTcXgwX3hqUDBnbDNxNW1kbFNNdlJxT0stNFg2TWFfbGpjUW4tX0NvSWw1UGJrN1hqZTlEdGluZnFOOVNXdGRpZ3c0NE1IQm03M2trekJuUmFzZzRPTnpselA0SHVWbzNETW16a1JnajlKSENQaW8?oc=5",
+   "source": "El Heraldo de México",
    "type": "news",
    "expires": "2027-01-04"
   },
@@ -230,66 +308,6 @@
    "source": "zeta.com.pa",
    "type": "news",
    "expires": "2026-12-31"
-  },
-  {
-   "country": "Kostarika",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Infobreves de Escenas | Ainhoa en Costa Rica, Navidad en La Sabana y una huelga apaga la ópera en París -",
-   "summary": "Zpráva z médií (španělsky, zdroj Culturacr.net). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWMXF0eDczbVpiRUhBc3NlbkF1YnpwOWtySlVrcm9sNVNoVDRHYm8xMnpCZnBJd3hETmJvME4yMmdMZDRkTC1yVXBkWXFKbWVXa1Z0MU55M040aURGZHM00gFkQVVfeXFMT1ZRakcwY3h3TVlOV1R2V3VXMERJSmdNbm1ndkdpQWRqNFgzZ3hVLUU1UmplaGIzZjBoeFB6eHVCQkhOUWJZdW1GV2s1MXVUb3JFSHg5eklKSEV5cGY3WF95dnA4UQ?oc=5",
-   "source": "Culturacr.net",
-   "type": "news",
-   "expires": "2026-12-30"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Pescadores mantienen decisión de paro el 5 de enero. Mesa técnica tratará de evitar la huelga",
-   "summary": "Zpráva z médií (španělsky, zdroj Destino Panamá). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0p3R2lZSF96MXhpTHdsenJ1a0EyMTBQRGVBSkxQNHNnbzh3S0JtdjhiY2JfUTMxQ2FFS1JDeVZ3OFBpbXZNUXQycGpSVTVWWDJiOTdqbE5waHRHdFY1aUk1WHNXRTBxVlY4emREcFdSOW96S1lhXzBJcDR5c2J2WThSY3QxRVU5UkhXdlFZdXlIS3dSNXFXSHcyYWpHdzN1NWxTZFVBdGVNV2RrWEI1a3RQNlpOTlpReV91M1RhSnAycGl1dmkzVlln?oc=5",
-   "source": "Destino Panamá",
-   "type": "news",
-   "expires": "2026-12-30"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Marcaron el año mundialista las protestas sociales",
-   "summary": "Zpráva z médií (španělsky, zdroj La Razón de México). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUx5X3JyM2pjT0tjMUF5TExnMTVDVHFPUjVLNXBUUHc4ZVR0LU1JRVNJaWNfVjg3ZnlPWGFoTnBQMEdmejVYdnlDbC10OHgxbDZKSlhsUlNoTTVoQWlIOUU4ZW5sWDlaRmVMUExELTE1RTM1WGpaOGRwQ1BiU2NBOE9TX3hZWllfOTJtRkJrWkJwY0dlbmV0R0dB0gG0AUFVX3lxTE9KOUxwZHlNS3VJVHd6c0I1UVVaOVl3Z3BQUmZGMXRQT2xiTHBrcFFuYUkzQUc0b1BCNXduZUNVNmpabnNaeldmUTFLT0tvN2c3cDRXRnhCUEFpcXN4QUVmYVRDckxmMm90SXJTMHY3dGxwbUJ0UGZXczUwNmVjYTF3TUo4V21CTnFPUTdUcTViQnRhRmplS2ZjdUdqb0xUOXBLN1BwQlo5bjBIOGQ3VG5YeHhlQw?oc=5",
-   "source": "La Razón de México",
-   "type": "news",
-   "expires": "2026-12-30"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "¿Dónde Hay Bloqueo en Carreteras de México Hoy? Así Esta el Tráfico en Vacaciones de Navidad",
-   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjY4OVE0NEJITmxNWTRwdHl0dkJnbDA2aXRTZDNlbnBWUk00M1RYSnJDZzR6aE9KaXdCRmFXQ0FTclpaLUJfazlWRVd2SzFvY2ZQcHdWVVkwcXVEZDhTd25JbThjbkhDam9yLVNJSmI0aDM2eC1NeWZSRmNRcjlheGNNa0JTZUJDV0VQUzI2ZkVTREhvbDlZd0NsTFUydDBzZnNnY05wQXB1SjJoMTM4ZXpwaWM?oc=5",
-   "source": "N+",
-   "type": "news",
-   "expires": "2026-12-30"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Bloqueos en Oaxaca hoy viernes 25 de diciembre: Calles y carreteras afectadas por cierres",
-   "summary": "Zpráva z médií (španělsky, zdroj El Heraldo Oaxaca). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMDJyM0UxaGFpZ1B6OXIzUWxfOXlsNTdrc2dGYnFBLTNCRGdRWm5oVDU2WC0wRUkzTU9SOGFFaUR1bHdwTWdpX1BUUUdSdmlRRF9VUUpZSHBmeDdhMkNfSGRoNkpxNi1WQjVkWllJMEVxU2ZfNktSVU5WRWJSYzhjNVE0TWZMZUdrbWVtT19GTnZSVWJJdTlTbXdNMko3ZlpsaVZzZkNnamY3TUNzUDc1T2tLeWs4QWcyNk8yNFZLbHk?oc=5",
-   "source": "El Heraldo Oaxaca",
-   "type": "news",
-   "expires": "2026-12-30"
   }
  ]
 }
