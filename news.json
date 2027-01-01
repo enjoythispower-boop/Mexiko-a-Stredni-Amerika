@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T12:55:33+00:00",
+ "updated": "2027-01-01T13:28:38+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Lista de Carreteras con Bloqueos en Este Año Nuevo: Reporte de Trafico Hoy 1 de Enero 2027",
+   "summary": "Zpráva z médií (španělsky, zdroj N+). Otevři zdroj pro podrobnosti.",
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0x3SUx3Ni1BUmVneFNKMEtxOGoyMFNPS0JNa0tTeU85S1B3YmtDZUwyYjhnTWlYclE3VS00UUhacVpZOXhsTmlQc3kyNGg5b0h6WUhBUEphYUhhTE5HVWJ5NklYbFBqemNCbXNlTVozZ3NfN2lQUTY2SW0wUV9CWFlkZHFuWlpTeWRVZVZpTEt2ODZwODdsZ1NsRExUc1FrNHBuZVhiZ1JLWkF2VjBLM0hYY0lrR3hpeEh5ODJCQQ?oc=5",
+   "source": "N+",
+   "type": "news",
+   "expires": "2027-01-06"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Transportistas anuncian bloqueo de la México-Tuxpan por ola de asaltos",
+   "summary": "Zpráva z médií (španělsky, zdroj Periódico Ruta). Otevři zdroj pro podrobnosti.",
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGxHdHppc2RuMGxIVl8zYlNlR2dJMnN4TE5CX0RXbUhPMmtlc3Q4ZXhnZG1iSEV3SlJKMU96bkZHRTlDRWpUcHY0TUJDa0E5Ql9ZVkN2aFQwMlVDbkY1QThwRWNQdXlLNUtvLU5MWG04cS03ZU1QeGFEN19OVXEyV1FmYmpiTVljYzJyclZNRjRXVlhCaHItaGNXYzk4aURZeEN3?oc=5",
+   "source": "Periódico Ruta",
+   "type": "news",
+   "expires": "2027-01-06"
+  },
   {
    "country": "Mexiko",
    "category": "Přírodní katastrofa",
@@ -26,6 +50,30 @@
    "source": "Periódico Correo",
    "type": "news",
    "expires": "2027-01-05"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Panama declares emergency amid protests",
+   "summary": "Zpráva z médií (anglicky, zdroj New Age BD). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1naGZiYlhJV3dqZ09PM2prZ0tuV3RvR2hYZ0NCYW9QVlRwV1pNa3hLVDU1SExoaDN6VGlxWHQ1VjlLcUZQM3lkaW1DakFOZWJtS3VLcXdyQnhwUzBSVzJvRHVnX1F0eU9IV3NKaUFCQm5mLWJMQzNlWXZqZUE?oc=5",
+   "source": "New Age BD",
+   "type": "news",
+   "expires": "2027-01-05"
+  },
+  {
+   "country": "Peru",
+   "category": "Cestovní doporučení",
+   "severity": "info",
+   "title": "Britské ministerstvo zahraničí aktualizovalo doporučení (Peru)",
+   "summary": "Co se změnilo: New information about national emergencies declared in response to El Niño (‘ Warnings and insurance’ page). (text ze zdroje v angličtině)",
+   "date": "2026-12-31",
+   "url": "https://www.gov.uk/foreign-travel-advice/peru",
+   "source": "GOV.UK (FCDO)",
+   "type": "adv",
+   "expires": "2027-01-07"
   },
   {
    "country": "Mexiko",
@@ -152,20 +200,6 @@
    "expires": "2027-01-03"
   },
   {
-   "country": "Salvador",
-   "category": "Přírodní katastrofa",
-   "severity": "info",
-   "title": "Zemětřesení M5.3 – 86 km SSW of Acajutla, El Salvador",
-   "summary": "Zemětřesení o síle M5.3, hloubka asi 26 km (86 km SSW of Acajutla, El Salvador). Vzdálenost od tvé aktuální zastávky (Atitlán): asi 220 km.",
-   "date": "2026-12-28",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
-   "source": "USGS",
-   "type": "eq",
-   "expires": "2026-12-31",
-   "lat": 12.89,
-   "lon": -90.18
-  },
-  {
    "country": "Mexiko",
    "category": "Protesty a stávky",
    "severity": "info",
@@ -272,42 +306,6 @@
    "source": "zeta.com.pa",
    "type": "news",
    "expires": "2027-01-01"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Productores de México y Estados Unidos preparan protestas simultáneas para exigir cambios al T-MEC",
-   "summary": "Zpráva z médií (španělsky, zdroj eltiempomx.com). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPXzhWV1RXNUM2SjBPaFFIOFJidEJhRmtMSUJ0VEJVcTZLLWhUMExNZ0ZlSS1GellRcWs1SjhmSUl3QmdhU0lFZVBBZWJCNmttUjVEVkhGcHNnbzJpdF82ZU5kbkYtS2w1cDBydnlpSGZkclUtbmtYVGt5ZHRud0o2cGpDc00xdnVyanQzVFhqVzI2LU02cmdabUw5ZkotZUI1bHlwejE5TlgtWlh4UnNNbVhvTHhOTm1xOEJSdWVDd3dRckVuMlRhekEzaWZZOTdCTmhjSHBR0gHKAUFVX3lxTE9lVEhGVWlUSk96VktDaGJ4eW1xd0xyLXBoS1ZiMlJuQ21yTmh2NG02TlZvS2NTQ2M2NTk3X1dzVTIzNVlsUWJreUd3YjRQSU05TTRkLU5SWHNPWURBWVJ5dEh6Z255ZVJHQTA0UU5RdXFOVDRmcDF1cWxyWHRRNzd1NmdJQ3dzWVU4cFFSMnc0V0gzbmhnYVZ0ZVZvVGFFUE5VdERtcnBITHJIQW5WbnpGbmNPYnZPQ0ktREhuSFF0ODA4dlc0ZkNoOEE?oc=5",
-   "source": "eltiempomx.com",
-   "type": "news",
-   "expires": "2026-12-31"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Productores agrícolas de México y EU amagan con protestas",
-   "summary": "Zpráva z médií (španělsky, zdroj Uniradio Informa). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGktSG9BUHVNRnl1d1BPdkdwOXJkS3BRRUpXTXMtQTR6UWJzZkcybDRVQ2pIT3Q2S3JOUFJMVEtfWHZOM3N0cVNyTWl0OE9TamY4SmFpajB1bDVCN09GWXZpeDlLQlJzc0hlVGRyZ2hPMWVJSEtOdzc1YVVvVm5tM3ItX3dGM2h2RnNuMXBFc2tyUlVLYldFZDZtbmlqUdIBowFBVV95cUxNV0N0YmRnUlFxMjFDSm11N2xwTnJjcFBhcUgxbGdBdDltdVJKLW9yaVNqREdNMDMydVY3MFlTcjhBWVR4VExISXg0anYxdS0wZTdVYm91Wjc0Qlg3NGhLYk94enYydU5CQTFoOFVUMnA3OGo2ME82eDVtRnRXVnlfSThkOFdBMlJKX0ZWSE1lMjRmbXFCZWtoanE4aHZ0SHZwRm04?oc=5",
-   "source": "Uniradio Informa",
-   "type": "news",
-   "expires": "2026-12-31"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-   "summary": "Zpráva z médií (anglicky, zdroj zeta.com.pa). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmN3R3BOREZtTkY0a0lsUl9WSFFkamVfOXZsZkNYMjdpUktTbUpKQ0VSRlBncl93ME9zckdjS3ZRNnZLOFlIWmZuMnRHbGtac3FrNXZRWnU4LTNOYlN3R2pDRG9CWF81aVh1V0k1bF9Mb1NrTFE4NnRNazZfUThpNFROZC12ekQ3MndtU1pYYlAzOFNFSTFuVF9FT0dvMnZBUV95TGlqR1hwU2o0amZQZU5ubWg?oc=5",
-   "source": "zeta.com.pa",
-   "type": "news",
-   "expires": "2026-12-31"
   }
  ]
 }
