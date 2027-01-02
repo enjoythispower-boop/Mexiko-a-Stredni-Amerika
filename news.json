@@ -1,6 +1,54 @@
 {
- "updated": "2027-01-01T13:28:38+00:00",
+ "updated": "2027-01-02T11:59:46+00:00",
  "items": [
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "pozor",
+   "title": "Transportistas anuncian bloqueo de la México-Tuxpan por ola de asaltos",
+   "summary": "Zpráva z médií (španělsky, zdroj Periódico Ruta). Otevři zdroj pro podrobnosti.",
+   "date": "2027-01-02",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGxHdHppc2RuMGxIVl8zYlNlR2dJMnN4TE5CX0RXbUhPMmtlc3Q4ZXhnZG1iSEV3SlJKMU96bkZHRTlDRWpUcHY0TUJDa0E5Ql9ZVkN2aFQwMlVDbkY1QThwRWNQdXlLNUtvLU5MWG04cS03ZU1QeGFEN19OVXEyV1FmYmpiTVljYzJyclZNRjRXVlhCaHItaGNXYzk4aURZeEN3?oc=5",
+   "source": "Periódico Ruta",
+   "type": "news",
+   "expires": "2027-01-07"
+  },
+  {
+   "country": "Panama",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Latest developments: US-Israel strike Iran",
+   "summary": "Zpráva z médií (anglicky, zdroj zeta.com.pa). Otevři zdroj pro podrobnosti.",
+   "date": "2027-01-02",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcG1nQW9FeWJoMmJHM2dpVlFMaVh6SE5kTnJCQ2VvYWRiWkVveTVTaDFmM2JIbC1kNXlCeWJvSjM5Z3RlUmpfLWJyVUFyWXJZWnRBSU9WX091QTRzY1VZZk9TVG85OFc0SjF4SVJseHNpVmYwVkVYY185WXFNVWZrNUVjdEZvZw?oc=5",
+   "source": "zeta.com.pa",
+   "type": "news",
+   "expires": "2027-01-07"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "¿Habrá paro nacional de médicos en México? Esto se sabe de la protesta por los oftalmólogos detenidos",
+   "summary": "Zpráva z médií (španělsky, zdroj PostaMx). Otevři zdroj pro podrobnosti.",
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOajdfdVJZWVFQU2lGclV4bXB3MF9xWHNZR2xlY3NVXzNISURpSzNUeFByTmp4Ym5fZm5FYlNlWVN5VWIxWklfS1o5Zno5SUtmZDA2TkVXeDk1dWFpdkpRYjZldTN6RS0wVmNGU0RENjh6dWVoY3YxTWltRGhaU2duY2pfVW9TWjYtUGlqSV9JSmRmZHV2V3cyeDZiYkRlb3NVSk9BNXgtai0zd1hfWk1abHkwLUFCU0F6eDcwNzRpTV9MWHdjVDBEV1NvV0tKTWptNFBfYXpxckLSAd4BQVVfeXFMTTBlZEgybVZ1eTRuQVhmeDIzTTRwZDVlYmtYeGxaeV9FRm9FZGZ1RmVDdHpsNG1PRFpsMHVIRExaQnFkR2xmMlNQRll2eDBweEtqNEhiYU5ka0RyTFlRdVo4dFVFUENFVHJtY2wxd3dlam5lQXBoVXlabGlGWmo2N29LYXpQSVZEVzJIWkFnX1RLUDE1cTBjMTZUQjBvLW1OMkxvMHRQTUVJd2laTVNEOGVESkNTMnJwZE5vTy1EV3R2QWc0R1lBektpaTBTWlpJWGxrOEFUX1R1cUlZY2h3?oc=5",
+   "source": "PostaMx",
+   "type": "news",
+   "expires": "2027-01-06"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Entre protestas y reclamos: así comienza 2027 para el sector salud",
+   "summary": "Zpráva z médií (španělsky, zdroj Enfoque Noticias). Otevři zdroj pro podrobnosti.",
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXAyOG5MVEkwWTFUa3BSUU40eUtuekNXT3JaVkNzd0dtZHY5eVVZdjZjTjk3OTlmeTFWQkRhSDRBVzFaeWhUTE4tSTlqTVBnZjRnSElMTWdmOHVKV1l1ZVk5bTltTHBNZEU3cUUtQzJoTFB4RTdnZWJhOEFrMWJJOTZ4RmYyN05GTkx3ZVB1dGZ5cTJWTm1SYU9TVkN6eWVZZ1M3Z2pPM1E?oc=5",
+   "source": "Enfoque Noticias",
+   "type": "news",
+   "expires": "2027-01-06"
+  },
   {
    "country": "Mexiko",
    "category": "Protesty a stávky",
@@ -10,18 +58,6 @@
    "date": "2027-01-01",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0x3SUx3Ni1BUmVneFNKMEtxOGoyMFNPS0JNa0tTeU85S1B3YmtDZUwyYjhnTWlYclE3VS00UUhacVpZOXhsTmlQc3kyNGg5b0h6WUhBUEphYUhhTE5HVWJ5NklYbFBqemNCbXNlTVozZ3NfN2lQUTY2SW0wUV9CWFlkZHFuWlpTeWRVZVZpTEt2ODZwODdsZ1NsRExUc1FrNHBuZVhiZ1JLWkF2VjBLM0hYY0lrR3hpeEh5ODJCQQ?oc=5",
    "source": "N+",
-   "type": "news",
-   "expires": "2027-01-06"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Transportistas anuncian bloqueo de la México-Tuxpan por ola de asaltos",
-   "summary": "Zpráva z médií (španělsky, zdroj Periódico Ruta). Otevři zdroj pro podrobnosti.",
-   "date": "2027-01-01",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGxHdHppc2RuMGxIVl8zYlNlR2dJMnN4TE5CX0RXbUhPMmtlc3Q4ZXhnZG1iSEV3SlJKMU96bkZHRTlDRWpUcHY0TUJDa0E5Ql9ZVkN2aFQwMlVDbkY1QThwRWNQdXlLNUtvLU5MWG04cS03ZU1QeGFEN19OVXEyV1FmYmpiTVljYzJyclZNRjRXVlhCaHItaGNXYzk4aURZeEN3?oc=5",
-   "source": "Periódico Ruta",
    "type": "news",
    "expires": "2027-01-06"
   },
@@ -38,18 +74,6 @@
    "expires": "2027-01-03",
    "lat": 16.05,
    "lon": -90.25
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Cierra 2026 con protestas en Correos de México por mejores salarios y condiciones dignas",
-   "summary": "Zpráva z médií (španělsky, zdroj Periódico Correo). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-31",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUFlpcGZpVDVGR3hBSHdhNTlSbXg4Zk9jNWlUM3ZQNktfa1prWlVZTkNfN3hHYzJxa1AxWnJKcU0wWmZpckdzQUEwa19nYzI1SWxyVF9LczdYRDZ2M3B0S3BaVWxHUjVjN0wxMk52ZU9WT3hOR2ZJVGs2RC12MG9jeDg1aEFGRmExM1lhaXotTUROZGFrT3F4TTlvZ2xPd3lraXl5VU1LdEFucmtCWTZ4SjBsdUpBZW54M2NkMElaemI2VGVZa1VfMU40VGU3emhtT2xTT2hGWmc4OUg4VmZoQ2hR0gHnAUFVX3lxTE9DbERRdDZqYUZGdllvelZPZXV3dTN0cDBPYzZIbHlTUThmaFptNURpN1JxWnI1ZWNuT3lYTEhnYkxUS0tFQWpvVTJHVk9SbFJFNFlJeS12dDlFbmhvRmpVS3Y4YjM1OTI3MlZtYTFpR3pNbXI0UU13QUxvdWVuS2M3MnNYckx1UjE0MDVKa2pXd2dSWnNOYkM3WVRsLVlxR0pvb0dnUTNfV3B6SUJKYlpsQ3lBV00zSkRUMTMxOHd6Uy1TVmlVUzhYUXZEbXNmbEc2RU8yNUJBLUtTdHZLRVJKcC16S1c0OA?oc=5",
-   "source": "Periódico Correo",
-   "type": "news",
-   "expires": "2027-01-05"
   },
   {
    "country": "Panama",
@@ -74,6 +98,18 @@
    "source": "GOV.UK (FCDO)",
    "type": "adv",
    "expires": "2027-01-07"
+  },
+  {
+   "country": "Mexiko",
+   "category": "Protesty a stávky",
+   "severity": "info",
+   "title": "Cierra 2026 con protestas en Correos de México por mejores salarios y condiciones dignas",
+   "summary": "Zpráva z médií (španělsky, zdroj Periódico Correo). Otevři zdroj pro podrobnosti.",
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUFlpcGZpVDVGR3hBSHdhNTlSbXg4Zk9jNWlUM3ZQNktfa1prWlVZTkNfN3hHYzJxa1AxWnJKcU0wWmZpckdzQUEwa19nYzI1SWxyVF9LczdYRDZ2M3B0S3BaVWxHUjVjN0wxMk52ZU9WT3hOR2ZJVGs2RC12MG9jeDg1aEFGRmExM1lhaXotTUROZGFrT3F4TTlvZ2xPd3lraXl5VU1LdEFucmtCWTZ4SjBsdUpBZW54M2NkMElaemI2VGVZa1VfMU40VGU3emhtT2xTT2hGWmc4OUg4VmZoQ2hR0gHnAUFVX3lxTE9DbERRdDZqYUZGdllvelZPZXV3dTN0cDBPYzZIbHlTUThmaFptNURpN1JxWnI1ZWNuT3lYTEhnYkxUS0tFQWpvVTJHVk9SbFJFNFlJeS12dDlFbmhvRmpVS3Y4YjM1OTI3MlZtYTFpR3pNbXI0UU13QUxvdWVuS2M3MnNYckx1UjE0MDVKa2pXd2dSWnNOYkM3WVRsLVlxR0pvb0dnUTNfV3B6SUJKYlpsQ3lBV00zSkRUMTMxOHd6Uy1TVmlVUzhYUXZEbXNmbEc2RU8yNUJBLUtTdHZLRVJKcC16S1c0OA?oc=5",
+   "source": "Periódico Correo",
+   "type": "news",
+   "expires": "2027-01-05"
   },
   {
    "country": "Mexiko",
@@ -246,66 +282,6 @@
    "source": "El Sol de México",
    "type": "news",
    "expires": "2027-01-02"
-  },
-  {
-   "country": "Salvador",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "El Salvador y Estados Unidos aún no ponen en marcha el intercambio fiscal del CARF",
-   "summary": "Zpráva z médií (španělsky, zdroj CriptoNoticias). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-27",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUI3dXZ6cXRjLTNqRnByNW5GNlRwMzJCdnZrM0xQczNvWHVKNHJwdkNiZjNTMl9GdFNTcnlMUjVIZmd2WHVjRlNiaFIwMndCSDY1akY2QWdWMkNWSzlydEVwU1hUMkswdWQwX2JmTS1RaVZBcm12MUVRWU9keVN1Z2VQdHNSamRJdlRxRFJrVm91WXRJVlY1WnljWWJNZGs?oc=5",
-   "source": "CriptoNoticias",
-   "type": "news",
-   "expires": "2027-01-01"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Protestas contra el gobierno de Israel dejan 31 policías heridos; Netanyahu llama a seguir “luchando”",
-   "summary": "Zpráva z médií (španělsky, zdroj Periódico Síntesis). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-27",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYUg0aUhDbWxDSzA4STVkV1RXQXhrZWhMdlBfSkZ4QUpSZU13OXRSWWE5dTZoNGc4cjlqWEZrSGlGZ2VfU1VSTjN5QW5JNGVud2hFZHVaYTFNY0h1TEUzNlNoQzRZT3VOU2JUMVZXWUpERzdDb1pqLUNieXFhN2NpMU1JdzdvdnVKS2hiTC1QU3UtT09hU2g1Qkx3ZzU2Z3VzelFUbThETFFFWjZvaEJCbi05dUFaekF0ZjV2aG9nYnhqQWJvNDYxMzVR?oc=5",
-   "source": "Periódico Síntesis",
-   "type": "news",
-   "expires": "2027-01-01"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "M3.1 earthquake strikes near Bocas del Toro, Panama",
-   "summary": "Zpráva z médií (anglicky, zdroj cedarnews.net). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-27",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMERxLUY0QkVLRVNPSWViMHpwRUhjUHVHRDJWRDNMUWljTWEzZDNDTjI4dFVWTmNOUlplWlh3QmFUNzJHOFdRTTBBRk8ta2dMRnJ3aW1CVW1BQmc4cG1zNktfLUg4UjRuNGQtLWtZTVdBczFyZTNwTDVmUHRacmJtYnlpTUNocWFxV1JNeWNwUG5JOUhHQWc?oc=5",
-   "source": "cedarnews.net",
-   "type": "news",
-   "expires": "2027-01-01"
-  },
-  {
-   "country": "Mexiko",
-   "category": "Protesty a stávky",
-   "severity": "info",
-   "title": "Protestas médicas y menos del 3% DEL PIB: estos son los pendientes del sistema de salud en México",
-   "summary": "Zpráva z médií (španělsky, zdroj NTN24). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-27",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd2RsWjFLSWIxZXM5ZnhmOHdGXzdMWTZxZUpKWTRDelJGRHpsbFhnLW1jd3BjR0N4WUVheXh2QjNzLTVzb3M0OHoxUkZkWkV6SUVBenJZcUVERDZFSDNGaF9NeENuX01uNF9EM1d2UkVqM3JLVmRCNXlPS0doNGtmaGU0eTByMkdtanY3dEY0MFVMS1R1ZzJwMi11MTgxMEx4c2xKSFhFeW5TQ05LOWQ3Y0hvbmluNDdrNmdQQnlmcElsQmVpbFhqM0g0Z0FYQlVZRE1Kdk1TOEo5YlNr0gHcAUFVX3lxTE54WVVqTTBRdko3RkRUaFo4MXhWQ2VkMnhkQXFtanFYZHZWQU1OZHdXNFNrSjBRM1FVUVRucGRZNVFDT201aTV1SWdlQUEzOWhQMHFORGhrUjJtUzN2Y0dCeXRzdnVlYnRyU19iWWhGRkVoWnliUVAwMHEwOVUzWDdndTUtWVVvTkwtYTh4c21HMWFPYnY3X1pSWE5CZEpNeTVUcEZVYjhQRFM5QWNDUHB3c2dCTUlxNVNJWjFOY3dRQ0JsZjdKaFRIb3VhMUpuakRmc25OcnpIXzFqTWc?oc=5",
-   "source": "NTN24",
-   "type": "news",
-   "expires": "2027-01-01"
-  },
-  {
-   "country": "Panama",
-   "category": "Protesty a stávky",
-   "severity": "pozor",
-   "title": "Thousands rally against Israel's new govt, sparking clashes with police",
-   "summary": "Zpráva z médií (anglicky, zdroj zeta.com.pa). Otevři zdroj pro podrobnosti.",
-   "date": "2026-12-27",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVnhZMnZZc3lPRDhISjZ4OGhLeWtGTkRWdl9BQVhJZ3QtdzJZcGtWNkdUUktxSHo5Vk9JdFNsOUhnQ28wWDNoQm1PNVBVM0FYWmFjb2FKSGZXMHdUaE1SNTlUZGhaLU1nQ2ZyMGFDVVlZckk0UFZvV1dXWEdnX015UExoZkhwMXRrXzNXa0VuVFpEWEpjSWdtNHRoRzVuODNqSHpla05PQ3VZUlU?oc=5",
-   "source": "zeta.com.pa",
-   "type": "news",
-   "expires": "2027-01-01"
   }
  ]
 }
